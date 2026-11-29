@@ -98,6 +98,7 @@ Official product pages for every LIVTRA device.
   - [ITG Harmonizer](https://github.com/isamutheguitar/Resona-ITG-Harmonizer) — Diatonic harmonizer in four scales with 32 preset slots and a web preset editor, DSP v1.0.0 and App v1.1.0.
   - [ITG Drop](https://github.com/isamutheguitar/Resona-ITG-Drop) — Low-latency polyphonic drop tuning, with an algorithm spec PDF, DSP v0.5.0 and App v0.5.1.
   - [ITG Chaos Freeze](https://github.com/isamutheguitar/Resona-ITG-Chaos-Freeze) — Polyphonic spectral-freeze sustainer with granular pad and destroy modes, DSP v0.5.0 and App v0.5.1.
+  - [ITG Strobo Tuner](https://github.com/isamutheguitar/Resona-ITG-Strobo-Tuner) — Strobe tuner claimed accurate to ±0.1 cent, with a Peterson-style negative LCD and six offset presets (DSP v1.0.0, App v0.6.0).
 
 ## Manuals
 
