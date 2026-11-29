@@ -1219,6 +1219,10 @@
   - [Site](https://ghostline-bit.github.io/ghostline-station/) — Online installer (the fm1_open workbench).
   - [Code](https://github.com/ghostline-bit/ghostline-station) — Source, install guide and releases.
 - [COASTLINE](https://github.com/rogerkl/coastline) — MPL-2.0 firmware on fm1-base with four West Coast mono voices inspired by the Make Noise 0-Coast (tuned to measurements of a real one), eight polymetric step-sequencer lanes, a patch matrix and Perform and Macro pages; runs on the FM-1 since 28 November 2026 according to the README. No release yet. AI-assisted (CLAUDE.md).
+- [Resonate](https://github.com/Kayman18/Resonate) — Physical-modelling instrument by genAMB's author, on fm1-base: four-voice pluck, modal and string patches plus a monophonic Elements engine for bowed, blown and struck sounds (after Mutable Instruments Rings and Elements), 34 factory sounds, Valeton GP-5-inspired delays and reverbs, a six-page sequencer and four LFOs. v1.0: a full M-Flasher image for the first install (it overwrites boot and settings areas) and `.fwsc` updates. Component notices are in the source, but **no top-level licence is declared**.
+- **OBSCURA LINE** — GPL-3.0 train adventure game built around the FM-1's keys, knobs and sound: driving, mechanical puzzles, synth jams and rhythm games on a synthwave loop, in English and Japanese editions. v1.1, also on The Firmware Hub.
+  - [Site](https://mammothcheese.github.io/obscuraline/guide.html) — Guide, and the [game in the browser](https://mammothcheese.github.io/obscuraline/play.html).
+  - [Code](https://github.com/MammothCheese/obscuraline) — Source repository and releases.
 - **FM1 Editor & Librarian** — Browser-based voice editor and patch librarian: edits all standard DX7 parameters plus the FM-1's effects chain, manages up to 10 custom banks alongside a catalog of 65 DX7 banks, and transfers patches or full banks over MIDI SysEx. No install required (Web MIDI, Chrome/Edge/Opera/Firefox).
   - [Site](https://fm1-editor.com/) — Live editor and librarian.
   - [Code](https://github.com/benny-sparra/fm1-dx7-patch-importer) — Source repository (also covers backups of all banks, duplicate-patch search, operator-level editing, an effects-chain editor, and `.syx`/`.zip` export; it can also write patches to FM-1+VA).
@@ -1348,6 +1352,10 @@
 - **fm1-mobile-emu** — The FM-1 on your phone: real firmwares (X0X, Felucca, SLOOP, FiMba-1, Melodee, AMB-1, and more) compiled to WebAssembly behind a touch panel.
   - [Site](https://hb3p8.github.io/fm1-mobile-emu/) — Browser app.
   - [Code](https://github.com/hb3p8/fm1-mobile-emu) — Source repository.
+- [sim FM-1](https://github.com/nuipoher1/sim-FM-1) — Russian-language FM-1 emulator for the iPhone (iOS 16 or later) with a touch keyboard and a firmware catalogue, opening on SLOOP 2.8.5; v1.3.1 `.ipa` sideloaded with Sideloadly, with a Russian PDF guide. Written with OpenAI Codex according to its description; **no licence declared** for the app (third-party licences are included).
+- **FM-1 Studio** — Offline keyboard-practice workstation in the browser for the FM-1 and SLOOP: an original four-section arrangement (chords, bass, arpeggio, lead, drums) plus editable song drafts, a song library with JSON import and export. No licence declared, no release. AI-assisted (AGENTS.md).
+  - [Site](https://cbatatinha.github.io/fm-1-studio/) — Hosted app.
+  - [Code](https://github.com/CBatatinha/fm-1-studio) — Source repository.
 - **Pocket Six** — Free six-operator FM synth for the browser, inspired by the FM-1 and the DX7, that loads DX7 banks; it runs on a phone or computer without the hardware.
   - [Site](https://nokill-pedal-co.github.io/pocket-six/) — Play it in the browser.
   - [Code](https://github.com/nokill-pedal-co/pocket-six) — Source repository.
