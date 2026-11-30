@@ -28,6 +28,7 @@
 ## Reverse Engineering
 
 - [cuvave-midi](https://github.com/pferreir/cuvave-midi) — Early-stage Rust project reverse-engineering the SysEx MIDI protocol used by the Cuvave Cube Baby platform, documenting a memory map covering presets, USB loopback settings, IR cabinet slots, and RAM/ROM parameter storage; targets the base Cube Baby firmware family shared with the Cube Baby AC.
+- [Cube Baby Research](https://github.com/GabrielPPeres/cube-baby-lab) — Portuguese-language experimental reverse-engineering bench for the original (guitar) Cube Baby: documents and replays the USB-MIDI SysEx protocol offline, models the A/B/C preset banks, and includes a local editor with backup and hex inspection plus 32 tests that need no hardware; Bluetooth control is not supported. No licence, no release; not stated to work with the Cube Baby AC.
 
 ## Community and Reviews
 
