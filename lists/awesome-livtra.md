@@ -99,6 +99,7 @@ Official product pages for every LIVTRA device.
   - [ITG Drop](https://github.com/isamutheguitar/Resona-ITG-Drop) — Low-latency polyphonic drop tuning, with an algorithm spec PDF, DSP v0.5.0 and App v0.5.1.
   - [ITG Chaos Freeze](https://github.com/isamutheguitar/Resona-ITG-Chaos-Freeze) — Polyphonic spectral-freeze sustainer with granular pad and destroy modes, DSP v0.5.0 and App v0.5.1.
   - [ITG Strobo Tuner](https://github.com/isamutheguitar/Resona-ITG-Strobo-Tuner) — Strobe tuner claimed accurate to ±0.1 cent, with a Peterson-style negative LCD and six offset presets (DSP v1.0.0, App v0.6.0).
+- [TOiRE-76_Resona](https://github.com/KianaMirayi/TOiRE-76_Resona) — GPL-3.0 1176-style FET compressor and limiter for the Resona Box (Chinese and English README), ported from the author's TOiRE-76 VST3 plugin: 4× oversampled grey-box model, attack and release steps, ratios up to all-buttons mode, parallel MIX and a live gain-reduction VU meter on a single page. No release: build with the Resona SDK. AI-assisted (`CLAUDE.md`, `AGENTS.md`).
 
 ## Manuals
 

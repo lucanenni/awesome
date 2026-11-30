@@ -41,6 +41,7 @@
   - [Site](https://skyggedans.github.io/SonicMaster/) — Browser version and downloads.
   - [Code](https://github.com/Skyggedans/SonicMaster) — Source repository.
 - [SonicMaster for iOS (CFW fork)](https://github.com/Gchapolin/SonicMaster) — MIT fork of SonicMaster that adds a native iOS/iPadOS app talking to the pedal over Bluetooth LE (Safari has neither Web MIDI nor Web Bluetooth) and brings over the community CFW's features. No release; **AI-assisted** (commit history includes Claude co-authored commits).
+- [Sonicake Master+](https://github.com/ekasatriabahari/sonicakemasterplus) — MIT React Native Android editor for the Pocket Master over USB MIDI and BLE MIDI, with effect definitions and SysEx handling imported from SonicMaster and an optional TONE3000 login for downloading NAM and IR files. No release: build the APK yourself.
 - **Pocket Master Web-AI** — Unofficial browser editor over USB and Bluetooth (installable, works offline after the first visit; Portuguese and English): all 9 blocks with chain order, undo/redo and A/B compare, read/write/rename/copy presets and `.prst` import/export, full backup of the 50 presets as a ZIP, user IR upload, tuner, drums, looper, a stage mode with large buttons and setlists, and AI-assisted tone creation (with your own Gemini, Groq, Claude or OpenAI key) plus NAM/TONE3000 matching.
   - [Site](https://josepedrorocha-star.github.io/pocket-master-web-ai/) — Live app.
   - [Code](https://github.com/josepedrorocha-star/pocket-master-web-ai) — Source repository.
