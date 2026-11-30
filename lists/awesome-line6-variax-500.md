@@ -28,6 +28,7 @@
 - [Just got an old Variax. What software do I use in 2022?](https://line6.com/support/topic/64233-just-got-an-old-variax-what-software-do-i-use-om-2022-to-play-with-it/) — Recent community answer on the current state of the legacy toolchain.
 - [Variax Workbench manual](https://www.vguitarforums.com/smf/index.php?topic=14452.0) — Copy of the original Workbench manual hosted on VGuitar Forums.
 - [Vettaville Workbench FAQ](https://www.vettaville.nl/vvworkbench5.htm) — Long-running Dutch fan site with Workbench FAQs and notes.
+- [Variax Workbench (Rust)](https://github.com/guirossibrum/VariaxWorkbench) — Independent offline editor and reverse-engineering toolkit in Rust for the original (first-generation) Variax and the PODxt Live: inspect, edit tuning and pickups and save copies of Variax presets, from a GUI or CLI. Its first target is a Variax 600 over VDI with a PODxt Live on Linux; hardware access is still locked, so it works on files only. Support for the Variax 500 is not stated in the project and has not been tested. No licence, no release.
 - [Line 6 Variax Workbench (Sound On Sound review)](https://www.soundonsound.com/reviews/line-6-variax-workbench) — Contemporary review of the original software.
 - [Line 6 Intros Free Variax Workbench Software (Synthtopia)](https://www.synthtopia.com/content/2005/08/28/line-6-intros-free-variax-workbench-software/) — 2005 announcement of the free Workbench.
 
