@@ -100,6 +100,7 @@ Official product pages for every LIVTRA device.
   - [ITG Chaos Freeze](https://github.com/isamutheguitar/Resona-ITG-Chaos-Freeze) — Polyphonic spectral-freeze sustainer with granular pad and destroy modes, DSP v0.5.0 and App v0.5.1.
   - [ITG Strobo Tuner](https://github.com/isamutheguitar/Resona-ITG-Strobo-Tuner) — Strobe tuner claimed accurate to ±0.1 cent, with a Peterson-style negative LCD and six offset presets (DSP v1.0.0, App v0.6.0).
 - [TOiRE-76_Resona](https://github.com/KianaMirayi/TOiRE-76_Resona) — GPL-3.0 1176-style FET compressor and limiter for the Resona Box (Chinese and English README), ported from the author's TOiRE-76 VST3 plugin: 4× oversampled grey-box model, attack and release steps, ratios up to all-buttons mode, parallel MIX and a live gain-reduction VU meter on a single page. No release: build with the Resona SDK. AI-assisted (`CLAUDE.md`, `AGENTS.md`).
+- [TOiRE-TuneBoost](https://github.com/KianaMirayi/TOiRE-TuneBoost-Resona) — GPL-3.0 two-page algorithm pack for the Resona Box (Chinese and English README), by the author of TOiRE-76: a full-screen chromatic tuner and a three-voice clean boost, switched with SELECTOR (the tuner engine is bypassed on the boost page), both with bit-identical dry passthrough and click-free 10 ms transitions. No release. **AI-assisted** (`CLAUDE.md` and `AGENTS.md` in the repository).
 
 ## Manuals
 
@@ -117,6 +118,7 @@ Official product pages for every LIVTRA device.
 - [LIVTRA SKYTUNER – Poly Tuner / Oscilloscope / Spectrum Analyser (VGuitar Forums)](https://www.vguitarforums.com/smf/index.php?topic=40242.0) — Community thread on the SKYTUNER; the poster reports that its manual describes spectrum analyzer and oscilloscope views (unverified, no review yet).
 - [NexFoot by Livtra (rockboard PedalPedia)](https://www.rockboard.de/en/pedalPedia/Livtra/NexFoot/8754633219/) — Spec sheet for the NEXFOOT.
 - [Livtra Mosaic specs (Stompbox Garden)](https://www.stompboxgarden.com/gear/pedal/17848/livtra-mosaic) — Spec sheet: headphone output, Bluetooth audio and MIDI, mobile and desktop editing, built-in battery.
+- [altstrument](https://altstrument.org/) — Directory of custom firmware and tools for music hardware, including LIVTRA devices.
 
 ## Videos
 

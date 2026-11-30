@@ -43,6 +43,7 @@
 - **MD-Modules** — GPL-3.0 MD|442, MD|187 and MD|888 drum machines by Mathew (NEST Group), built as patches on the X0X firmware, with `.fwsc` builds for the SMK-37 Elite and Pro (and the FM-1). AI-assisted.
   - [Site](https://music.nestgroup.space/md442/) — Browser version and downloads.
   - [Code](https://github.com/mathewdunn89-ggw/MD-MODULE) — Source repository and [releases](https://github.com/mathewdunn89-ggw/MD-MODULE/releases).
+- [Mini Maestro](https://github.com/Silveran/mini-maestro) — GPL-3.0 piano-tutor firmware (v0.5, English and French) for the SMK-37 Elite and the FM-1: 16 familiar melodies to hear and then learn one phrase at a time, with four play modes. It replaces the factory playing modes; the Elite build was tested on a physical SMK-37 Elite, including switching back to another firmware. Installs with M-Flasher.
 - **Skiff** — Six-track groovebox firmware (fourteen synth and drum engines, 64-step sequencer, scenes, browser editor) with a dedicated SMK-37 Pro build since 1.4: the 16 pads become the step grid, the four faders a mixer, MIDI OUT with clock. Same installer picks the keyboard build; the Elite and MKE-P37 builds were reported as not yet tried on hardware.
   - [Site](https://illuminus5.github.io/skiff/) — Project page.
   - [Code](https://github.com/illuminus5/skiff) — Source repository, with SMK37.md install notes.
@@ -199,6 +200,7 @@
 - [Heise: MIDI keyboard with DX7 emulation](https://www.heise.de/en/background/MIDI-keyboard-with-DX7-emulation-M-VAVE-SMK-37-Pro-tested-10503740.html) — In-depth hands-on test of the SMK-37 platform.
 - [Equipboard overview](https://equipboard.com/items/m-vave-smk-37-elite) — Specs summary and where-to-buy listing.
 - [The Firmware Hub: SMK-37 Pro](https://thefirmwarehub.com/smk37/) — Catalog page of community firmware for the SMK-37 Pro and Elite.
+- [altstrument](https://altstrument.org/) — Directory of custom firmware and tools for music hardware (480 devices), including the SMK-37 Pro and Elite.
 - [m-store](https://github.com/jvitkauskas/m-store) — MIT files behind the on-device store for the SMK-37 and FM-1: open-source firmwares mirrored from their authors' tagged GitHub releases with a signed catalogue per model.
 - [SMK37 Firmware Drawer (Korean)](https://thegreatcjpark.github.io/SMK37-Firmware-Drawer/) — GPL-3.0 PWA catalogue that checks and installs the existing public SMK-37 and FM-1 packages (plus sloopDX experimental ports), keeps backups and offers a Windows download helper for +VA builds; Android USB installation is unverified ([source](https://github.com/THEGREATCJPark/SMK37-Firmware-Drawer)).
 - [learn-mvave](https://strawndri.github.io/learn-mvave/) — Interactive step-by-step guide for learning the SMK-37 Pro (or SMK-25) from zero, with a drawing of the keyboard that lights up and every manual feature (arpeggiator, scales and chords, note repeat, built-in sounds, sequencer) playable in the browser. [Source](https://github.com/strawndri/learn-mvave); no licence declared.

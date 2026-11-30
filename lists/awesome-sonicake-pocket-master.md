@@ -86,6 +86,7 @@
 - [SONICAKE Pocket Master Review (2025) — Tone Authority](https://www.toneauthority.com/%F0%9F%8E%B8-sonicake-pocket-master-review-2025-tiny-pedal-huge-possibilities/) — Review focused on everyday usability: overdrive/distortion for classic rock and light metal, delay/reverb for ambient and indie tones, and headphone-based silent practice.
 - [The Complete SONICAKE Guide — Tons of Tones](https://tonsoftones.com/sonicake-guide/) — Guide to exporting and backing up presets with Sonicake Manager and SONICLINK, and loading IRs and clones.
 - [Steel Guitar Forum: Sonicake Pocket Master](https://bb.steelguitarforum.com/viewtopic.php?p=3260094) — Community discussion of the pedal.
+- [altstrument](https://altstrument.org/) — Directory of custom firmware and tools for music hardware, including the Pocket Master.
 - [HAGIWO XOX groovebox CFW (note.com, Japanese)](https://note.com/solder_state/n/n8694082ca1a7) — Write-up of a proof-of-concept custom firmware by HAGIWO: a 16-step acid synth and a techno rhythm machine on the Pocket Master's three buttons and encoder. Not distributed (Sonicake's terms exclude damage from modifications), edits cannot be saved, and the original multi-effects `.bin` can be written back to restore the stock function.
 
 ## Demo and Tutorial Videos
