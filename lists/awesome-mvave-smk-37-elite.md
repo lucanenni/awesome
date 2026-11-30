@@ -37,6 +37,12 @@
   - [Code](https://github.com/bunglesociety/modular-landscape) — Source repository and releases.
 - [PLUMB](https://github.com/jaak-stjaaques/Plumb) — GPL-3.0 pendulum-wave sequencer firmware with v0.3 `.fwsc` builds for the SMK-37 Pro, Elite and MKE-P37 (and the FM-1). **Not yet tested on real hardware**; **AI-assisted** (commit history includes Claude co-authored commits).
 - [WASWAN Synth](https://github.com/verner-becker/waswan-synth) — GPL-3.0 web synthesizer and DAW (Portuguese) built on SMKSYNTH's DSP, kept unchanged as a submodule, with AudioWorklet, MIDI learn and playing from the SMK-37 Pro; runs as a local simulator, with a 49-page PDF manual. No release; AGENTS.md in the repository, so it is likely **AI-assisted**.
+- **Loupe** — GPL-3.0 8-track MIDI looper firmware for the SMK-37 Elite and Pro, with per-track lengths and quantize, overdub/undo, a two-oscillator VA from Felucca's engines and a synthesized drum kit. Early development: the looper core runs only in the browser emulator and nothing is installable on a keyboard yet. AI-assisted.
+  - [Site](https://marius-tarceatu.github.io/loupe/) — Browser emulator (Chrome or Edge, Web MIDI).
+  - [Code](https://github.com/marius-tarceatu/loupe) — Source repository.
+- **MD-Modules** — GPL-3.0 MD|442, MD|187 and MD|888 drum machines by Mathew (NEST Group), built as patches on the X0X firmware, with `.fwsc` builds for the SMK-37 Elite and Pro (and the FM-1). AI-assisted.
+  - [Site](https://music.nestgroup.space/md442/) — Browser version and downloads.
+  - [Code](https://github.com/mathewdunn89-ggw/MD-MODULE) — Source repository and [releases](https://github.com/mathewdunn89-ggw/MD-MODULE/releases).
 - **Skiff** — Six-track groovebox firmware (fourteen synth and drum engines, 64-step sequencer, scenes, browser editor) with a dedicated SMK-37 Pro build since 1.4: the 16 pads become the step grid, the four faders a mixer, MIDI OUT with clock. Same installer picks the keyboard build; the Elite and MKE-P37 builds were reported as not yet tried on hardware.
   - [Site](https://illuminus5.github.io/skiff/) — Project page.
   - [Code](https://github.com/illuminus5/skiff) — Source repository, with SMK37.md install notes.

@@ -37,6 +37,7 @@
   - [Code](https://github.com/mojotechnical/felucca-canvas) — Source repository.
 - [SLOOP](https://github.com/isod89/sloop-fm1) — 3dSam's free, open-source (GPL-3.0) live groovebox firmware based on Felucca (v2.8.5, beta): four tracks (three synths plus a drum machine), twelve synthesis engines (including physical models and six-operator FM with DX7 patches), 153 sounds, 37 drum kits, three user sample slots, punch-in FX, ratchets, note repeat, one-key chords, live song sections A–D, and a web editor. Install from Chrome/Edge with the [web installer](https://isod89.github.io/sloop-fm1/) or the `.fwsc` files in the [releases](https://github.com/isod89/sloop-fm1/releases); recovery from a failed install needs [FM-1-transporter](https://github.com/kurogedelic/FM-1-transporter). ([Synth Anatomy coverage](https://synthanatomy.com/2026/10/3dsam-sloop-custom-firmware-turns-m-vave-fm-1-into-a-4-track-groovebox.html))
   - [SLOOP Gently](https://github.com/slowphase/sloop-gently) — Free illustrated beginner's handbook for SLOOP 2.8.4 (A4 and iPad mini PDFs, v0.9 preview). Not yet worked through on a physical FM-1; custom licence file.
+  - [SLOOP FM-1 Beat Lab](https://github.com/mateusz-michalik/beatlab-fm1) — MIT 48-page illustrated A4 manual for kids and beginners on SLOOP 2.8.5, LEGO-style, with beat recipes and missions (PDF v1.0.2 in the releases); not every page has been checked on a real FM-1 yet.
 - **SHRUB** — Steve Duda's "stripped-down Serum" for the FM-1 (beta; copyright Xfer Inc., all rights reserved, so not open source): wavetables in 3D, Serum envelopes and filters, LFOs, an effects rack, scales, an algorithmic arpeggiator and a motion sequencer. It installs from the browser over USB, and a browser editor plays SHRUB without an FM-1. A VST3 version is announced ("downloads coming soon").
   - [Site](https://shrub.audio/) — Project page.
   - [Install](https://shrub.audio/editor/install) — Browser installer.
@@ -1244,6 +1245,36 @@
   - [Code](https://github.com/tnn1t1s/breakage) — Source repository and releases.
 - [CLEPSYDRA](https://github.com/jaak-stjaaques/Clepsydra) — GPL-3.0 percussion-only drum machine of six "dripping taps" driven by the logistic map: each tap's FLOW moves it from straight time through swing and grooves into chaos while keeping its pulse, with eleven synthesised drums, held FLOOD/STILL/HUSH moves and a REC loop freeze. The author states it has not been tested on a real FM-1 yet; no release (build from source). AI-assisted (Claude commits).
 - [MicroPython for the M-VAVE FM-1](https://github.com/HowManyOliversAreThere/micropython-mvave-fm1) — MIT MicroPython port that keeps M-VAVE's FM1 Open engine running and adds a REPL over USB MIDI SysEx (with an `mpremote-midi` package), `fm1` and `synth` modules and a 64 KiB filesystem; the stock screen UI is replaced by a status screen. The author states it has never run on a real FM-1 (emulator only), it moves projects and samples in flash and cuts sample storage by 128 KiB, so back up the whole flash first. No release.
+- **HMS Ouroloops** — GPL-3.0 Boss-inspired loop station in which the phone does the work and the FM-1 is the controller, second screen and audio output: three microphone loop tracks (record, overdub, undo/redo), a 16-step drum track with rock and 808-style kits, per-track delay, reverb, chorus and bitcrusher, and WAV mix or stem export; German and English interface, Chrome on Android or a computer. AI-assisted; no tagged release (the firmware is flashed from the project's own page).
+  - [Site](https://brotschuh.github.io/ouroloops/) — The phone app and the firmware flash page.
+  - [Code](https://github.com/brotschuh/ouroloops) — Source repository.
+- **PO-77** — GPL-3.0 drum-machine firmware inspired by the PO-12 and Elektron boxes, on fm1-base: 11 synthesized instruments on the black keys, 16 patterns of 16 steps with chains, parameter locks and micro-timing, and a Performance Mode that records the effects you play onto the steps. Version 0.1, tested only in the simulator and emulator, not yet on hardware. AI-assisted.
+  - [Site](https://tutelws.github.io/PO-77/) — Browser installer.
+  - [Code](https://github.com/tutelws/PO-77) — Source repository.
+- **VizardFM** — MPL-2.0 audio-reactive visual synth and VJ controller: nine visual engines plus custom GLSL shaders run on the FM-1's screen, mirrored at 1080p/4K by a self-hosted browser "sister" app with shader editing and MP4 recording (v0.4.1).
+  - [Site](https://vizardfm.com) — Project page, web flasher and [browser playground](https://vizardfm.com/playground).
+  - [Code](https://github.com/grownseed/vizardfm) — Source repository and [releases](https://github.com/grownseed/vizardfm/releases) (`.fwsc` and Python installer).
+- **NightClaw** — GPL-3.0 "dinosynth" firmware built on NACHTFAHRT, DUB-1 and AMB-1 (by way of Felucca, X0X and FoMni), with CC BY-SA taiko samples. The repository holds only the generated installer site, the `.fwsc` and the full corresponding source tarball.
+  - [Site](https://fantasmoslam.github.io/NIghtClaw-FM1-Installer/) — Browser installer.
+  - [Code](https://github.com/fantasmoslam/NIghtClaw-FM1-Installer) — Installer repository with the source archive.
+- **Medieval Monsters Sounds** — MPL-2.0 medieval-bestiary groovebox: the screen is an illuminated folio whose margin beasts play shawm, hurdy-gurdy, psaltery, bells, tabor and a sung Latin chant (alongside the SID chips), with per-step sound locks and eight effects; Portuguese README too. AI-assisted; no tagged release.
+  - [Site](https://saulofilho.github.io/medieval-monsters-sounds/) — Project page, browser emulator, installer and manager.
+  - [Code](https://github.com/saulofilho/medieval-monsters-sounds) — Source repository.
+- **Artifacts** — Chord-and-reverb instrument firmware (nine sounds, 45 progressions, in-key chords), offered as a public beta (firmware v25) with a Web MIDI installer, cheat sheet and a ZIP that bundles source and licences. The author notes that hardware installation of v25 and Windows testing are still pending; no licence file at the top of the repository.
+  - [Site](https://jsamdonnelly.github.io/artifacts-fm1/) — Download page and installer.
+  - [Code](https://github.com/JSamDonnelly/artifacts-fm1) — Repository of the download site.
+- **TWISTER (TWISTFM per M-VAVE FM-1)** — GPL-3.0 development firmware (Italian documentation) inspired by the OPL3 sound of Twisted Electrons' TWISTfm, on fm1-base: 8 voices with a 4-operator and a 2-operator FM layer, the eight OPL3 waveforms, a 15-mode filter per voice and a distortion/phaser/tape-echo/reverb chain. Unofficial and not affiliated with Twisted Electrons; builds come from GitHub Actions, no tagged release.
+  - [Site](https://8blend.github.io/twistfm-fm1/) — Project page and browser installer (which can also restore M-VAVE's firmware).
+  - [Code](https://github.com/8blend/twistfm-fm1) — Source repository.
+- **TAWA** — MPL-2.0 generative free-party techno machine (hardtek, tribe, tekno, acid) built on LOAF BREAKER: a kick, rolling bass and 303 line generated from a seed that evolve on their own, with an autopilot that builds and drops every 64 bars. Version 0.1, tested only in fm1-base's simulator. AI-assisted.
+  - [Site](https://gothfeetenjoyer.github.io/TAWA-for-the-FM-1/) — Browser installer.
+  - [Code](https://github.com/gothfeetenjoyer/TAWA-for-the-FM-1) — Source repository.
+- **MD-Modules** — GPL-3.0 drum machines by Mathew (NEST Group): MD|442 techno/house, MD|187 90s hip-hop and MD|888 hard techno, with analogue-style drums, acid bass, dub chords, a sampler, 16 steps, scenes and song mode; CC0 sample packs. Hardware builds cover the FM-1 and the SMK-37 Elite and Pro. AI-assisted.
+  - [Site](https://music.nestgroup.space/md442/) — Browser version and downloads.
+  - [Code](https://github.com/mathewdunn89-ggw/MD-MODULE) — Source repository and [releases](https://github.com/mathewdunn89-ggw/MD-MODULE/releases) (`.fwsc` for FM-1 and SMK-37).
+- [REEL-1](https://github.com/rubenbass/fm1-reel1) — MPL-2.0 tape-reel sampler on fm1-base: audio played into the FM-1 over USB is recorded to a reel, cut into splices and replayed as four drifting tracks (tape or grain pitch), with a sequencer, arpeggiator, delay, freezable reverb, graphic EQ and full backup (4.0, `.fwsc` in the releases). AI-assisted.
+- [Rootsystem](https://github.com/fwembu/rootsystem) — GPL-3.0 sound system grown from Groundkeeper: a phone plays into the FM-1 as a USB sound card, the black keys cast effects on the music and Groundkeeper's garden plays on top in key and tempo. Version 0.1, a test build not yet tried on the device.
+- [WOODSHED](https://github.com/donkthelonk/woodshed-fm1) — GPL-3.0 guitar-practice firmware on Felucca: drum grooves, backing chords and a drone to play over, plus timing tools. Beta, not yet tested on FM-1 hardware; no release. AI-assisted.
 - **FM1 Editor & Librarian** — Browser-based voice editor and patch librarian: edits all standard DX7 parameters plus the FM-1's effects chain, manages up to 10 custom banks alongside a catalog of 65 DX7 banks, and transfers patches or full banks over MIDI SysEx. No install required (Web MIDI, Chrome/Edge/Opera/Firefox).
   - [Site](https://fm1-editor.com/) — Live editor and librarian.
   - [Code](https://github.com/benny-sparra/fm1-dx7-patch-importer) — Source repository (also covers backups of all banks, duplicate-patch search, operator-level editing, an effects-chain editor, and `.syx`/`.zip` export; it can also write patches to FM-1+VA).
@@ -1274,6 +1305,9 @@
 - **FM-1 Easy Guide** — Plain-words beginner's guide to the FM-1 written because the official manual is hard to read and predates the V15 sequencer changes: one-page lessons on every button, first sounds, loops, and beats, plus an interactive follow-along demo.
   - [Site](https://pingywon.github.io/fm1-easy-guide/) — Project page with the 31-page PDF guide and [interactive demo](https://fm1-demo.pingywon.workers.dev).
   - [Code](https://github.com/pingywon/fm1-easy-guide) — Source repository.
+- **FM-1 Walkthrough** — Step-by-step trainer that builds one signature sound from a blank voice for each of four songs, showing the screen captured from stock V16 in fm1-emu, the controls to touch and an audio clip; the phone version works offline. No licence; AI-assisted.
+  - [Site](https://considrew.github.io/fm1-trainer/) — Desktop trainer, and the [FM-1 Pocket Trainer](https://considrew.github.io/fm1-trainer-mobile/) phone app.
+  - [Code](https://github.com/considrew/fm1-trainer) — Source repository ([phone version](https://github.com/considrew/fm1-trainer-mobile)).
 - [fm1-emulator](https://github.com/simonjohansson/fm1-emulator) — Rust desktop emulator that runs FM-1 firmware images (`.fwsc`, `.elf`, `.bin`) without a real device.
 - **fm1-emu** — Emulator of the FM-1's CPU, screen, keys, knobs, and audio that runs community firmwares unchanged in the browser or natively, to try a firmware before installing it or to write one without the hardware.
   - [Site](https://joakimeriksson.github.io/fm1-emu/) — Browser emulator.
@@ -1509,6 +1543,7 @@
 - **Jambox FM-1** — FoMni fork for jamming.
   - [Site](https://raydnoper.github.io/fm1-jambox/) — Project page.
   - [Code](https://github.com/RayDNoper/fm1-jambox) — Source repository.
+  - [Jambox with sounds built in](https://github.com/ceritium/fm1-jambox-sounds) — GPL-3.0 build of Jambox 0.8.1 with 64 DX7 sounds selectable on the device, with its own [installer page](https://ceritium.github.io/fm1-jambox-sounds/) (release `0.8.1-sounds1`). AI-assisted.
 - **Orange Cat** — Melodee 1.4.5-based custom firmware.
   - [Site](https://seattleuser0.github.io/OrangeCat/) — Project page.
   - [Code](https://github.com/seattleuser0/orangecat) — Source repository.
@@ -1663,6 +1698,8 @@
 - [Firmware update guide (Medium)](https://medium.com/@shelvindatt02/how-to-update-the-firmware-on-your-m-vave-fm-1-synthesizer-7bc4ea2c3bd5) — Step-by-step walkthrough of the M-UPGRADE SysEx firmware update process.
 - [FM-1 firmware tracker (fwradar.com)](https://fwradar.com/p/m-vave-fm-1) — Firmware version history and changelog tracking for the FM-1.
 - [fm1-rust](https://github.com/fm1-rust/fm1-rust) — Bare-metal Rust board support package for the FM-1 (`fm1` crate: CPU0 of the JieLi AC791N, `embedded-hal` 1.0, no allocator), built on Julius Vitkauskas's `fm1-blink-rust` proof of concept; blink, display and tone examples observed on an FM-1 with M-Bootloader 2.4. Builds firmware with the community pi32v2 toolchain. **AI-assisted** (commit history includes Claude co-authored commits).
+- [fm-1-pattern-upload](https://github.com/EternalNooblet/fm-1-pattern-upload) — GPL-3.0 research and tool for loading sequencer patterns into an FM-1 that keeps M-VAVE's V16: it decodes the `SEQ64` flash bank, patches a pattern, rewrites both CRC32s and writes only those sectors; tested end-to-end in fm1-emu and against a simulated device rather than reported on hardware.
+- [Amiga-FM1](https://github.com/mattankers/Amiga-FM1) — MIT first stage of an FM-1 emulator for 68k Amigas (PiStorm, Vampire): it runs the first 46.7 million instructions of a real firmware in step with fm1-emu, with no screen, sound or controls yet.
 
 ## Community and Reviews
 
