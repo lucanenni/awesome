@@ -101,6 +101,9 @@ Official product pages for every LIVTRA device.
   - [ITG Strobo Tuner](https://github.com/isamutheguitar/Resona-ITG-Strobo-Tuner) — Strobe tuner claimed accurate to ±0.1 cent, with a Peterson-style negative LCD and six offset presets (DSP v1.0.0, App v0.6.0).
 - [TOiRE-76_Resona](https://github.com/KianaMirayi/TOiRE-76_Resona) — GPL-3.0 1176-style FET compressor and limiter for the Resona Box (Chinese and English README), ported from the author's TOiRE-76 VST3 plugin: 4× oversampled grey-box model, attack and release steps, ratios up to all-buttons mode, parallel MIX and a live gain-reduction VU meter on a single page. No release: build with the Resona SDK. AI-assisted (`CLAUDE.md`, `AGENTS.md`).
 - [TOiRE-TuneBoost](https://github.com/KianaMirayi/TOiRE-TuneBoost-Resona) — GPL-3.0 two-page algorithm pack for the Resona Box (Chinese and English README), by the author of TOiRE-76: a full-screen chromatic tuner and a three-voice clean boost, switched with SELECTOR (the tuner engine is bypassed on the boost page), both with bit-identical dry passthrough and click-free 10 ms transitions. No release. **AI-assisted** (`CLAUDE.md` and `AGENTS.md` in the repository).
+- **audio-events-midi** — Web app (installable PWA) that plays backing-track audio files and fires MIDI events at set points over BLE or USB, mainly to switch presets during a song. v2.0.0 added the NANOCORE (padded preset numbers 01-64) alongside other multi-effects, and can drive several devices at once; the author notes that USB + BLE and SysEx combinations have had little testing.
+  - [Site](https://hnikolov.github.io/audio-events-midi/) — Hosted web app.
+  - [Code](https://github.com/hnikolov/audio-events-midi) — Source repository.
 
 ## Manuals
 
