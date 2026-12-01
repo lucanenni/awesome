@@ -460,6 +460,16 @@
   - [Site](https://jartificer.github.io/fm1-trax/) — Emulator, installer and editor.
   - [Code](https://github.com/jartificer/fm1-trax) — Source repository.
 - [FM1-CPC-Tracker](https://github.com/CPC-CrackY/FM1-CPC) — GPL-3.0 experimental firmware (v0.1 `.fwsc` in the releases, derived from FM1-TRAX) that emulates the YM2149F / AY-3-8910 sound chip of the Amstrad CPC, Atari ST and ZX Spectrum 128K, with an Arkos Tracker 3-style pattern tracker played from the FM-1's keys and knobs; songs export to YM6 and convert to Arkos Tracker 3. Tutorials in English, Spanish and French. **The author states it has not been tried on a real FM-1 yet** (tested only in a host simulator); no warranty, back up first.
+- **JamesOS** — GPL-3.0 groovebox firmware by Aaron Grando (Gjelly), v1.0 build 3539 with `.fwsc` packages, source tarball and SHA256SUMS in the releases: polyphonic Plaits synths, a drum kit, a sequencer and a song arranger, plus a browser Project Editor and a command line that edit a song while it plays. JamesOS-K brings it to SMK-37 family keyboards such as the SMK-37 Pro. Independent, not an M-VAVE firmware.
+  - [Site](https://gjelly.com/JamesOS) — Install, manuals and what's new.
+  - [Code](https://github.com/aarongrando/JamesOS) — Source and releases.
+  - [Command line](https://github.com/aarongrando/jamesos-cli) — GPL-3.0 `jamesos` command line (JCP control protocol).
+- **PETAL** — GPL-3.0 firmware (v0.4.5 installer zip per the README; no GitHub release at the time of writing) that makes the FM-1 an Ableton Live 12 controller over USB or Bluetooth MIDI: transport, the selected device's knobs with parameter names on screen, track and scene launch, key and tempo sync, plus chords, bass and drums on their own channels; needs a Remote Script in Live. AI-assisted.
+  - [Code](https://github.com/killerboof/petal-fm1) — Source, build and setup guide.
+- **CalmVave** — Fork of M-VAVE's official open firmware (FM1 Open V14) with a hidden "Calmy Jane" mode, entered by holding OCT- and OCT+ for a second: ACID (303-style bass), NEON (supersaw), FOLD (wavefolder) and strings engines plus a groovebox step sequencer; otherwise it behaves as the stock firmware. GPL-3.0 with an additional linking permission, and the proprietary SDK binaries keep their own terms (`THIRD_PARTY.md`). No release: build from source (`build.bat`). AI-assisted.
+  - [Code](https://github.com/CalmyJane/CalmVave) — Source repository.
+- **DRѺNE** — GPL-3.0 dark ambient drone synth firmware on Dinghy (seven engines, reverb with FREEZE, ABYSS and DOOM), with a `.fwsc` in the repository and a browser demo. **Work in progress: so far it has run only in the emulator and as a VST3 plugin, not on a real FM-1.** No release; AI-assisted.
+  - [Code](https://github.com/MatejGyarfas/drone-fm1) — Source, package and emulator link.
 - **FORMALFRED (fmfm)** — Generative sequencer firmware with four lanes (Euclidean rhythms, cellular automaton, ratchets, walks and chord sources), 199 sounds and a seven-look interface, built on the Dinghy codebase with its sequencing logic proved in Lean 4. The author states that nobody has listened to it on hardware yet; browser simulator and web installer on the site.
   - [Site](https://mpancia.github.io/fmfm/) — Web installer and browser simulator.
   - [Code](https://github.com/mpancia/fmfm) — Source repository.
@@ -792,6 +802,7 @@
   - [Code](https://github.com/rosen-wav/more-chords-M-VAVE-FM-1-Custom-Firmware) — Source repository.
 - [Loom FM-1](https://github.com/Co-oscillator/Loom-FM-1) — Five-track polyphonic synthesizer, sampler, and groovebox firmware with a five-track mixer, sample-tape scrub, and a granular cloud.
 - [FRASIL](https://github.com/styvesgoupil/frasil) — Ambient drone and texture firmware ("drone textures frozen in motion"), documented in English and French; its listed project page returned 404 when checked.
+- [LUMEN](https://github.com/tronciraffaele-ops/lumen-fm1) — MPL-2.0 firmware (v1.0.2 `.fwsc`; also on [The Firmware Hub](https://thefirmwarehub.com/firmware/lumen/)) forked from FRASIL by way of NOCTIS-BT, for drone, ambient, minimalism, glitch and acid: a lighter drum engine, ACID, ACID SQ and FUZZ sounds on every track, an arpeggiator on the lead, minimalist arpeggio modes, two new drum kits and a big roller to pick presets by name. Scenes made with NOCTIS-BT load unchanged. Not affiliated with M-VAVE or FRASIL; install at your own risk. AI-assisted.
 - **Haave** — Simple dreamy ambient firmware for live meditation, a sibling of Drift (a Felucca fork).
   - [Site](https://thebrodi.github.io/fm1-haave/) — Project page.
   - [Code](https://github.com/thebrodi/fm1-haave) — Source repository.
@@ -1048,6 +1059,7 @@
 - **FM-1 Multiverse** — Collection of 25 audiovisual instrument projects by one author (GPL-3.0-only): 21 source-backed browser editions and 20 FM-1 `.fwsc` packages, with `FIRMWARE-REGISTER.csv` and `SHA256SUMS.txt`. The README says four projects still await matching source and that the author reports physical-device tests while the repository session itself did not repeat them; optional paid downloads and donations support the work.
   - [Site](https://matiasg-rgb.github.io/fm1-multiverse/) — Browser editions and catalog.
   - [Code](https://github.com/matiasg-rgb/fm1-multiverse) — Packages, sources and registers.
+  - [Combined firmware](https://github.com/matiasg-rgb/fm1-multiverse-combined) — GPL-3.0 v1.0.0 `.fwsc` packages that put ten of the instruments in one firmware (Vol. 1) and two more in a second (Vol. 2), picked at power-on; tested on a real FM-1 and in fm1-emu, per the README.
 - [FM1 Pocket Tutor](https://github.com/wellingtonsaam/fm1-pocket-tutor) — GPL-3.0 study firmware (v0.1 `.fwsc`, derived from fm1-dock) where the 27 keys light up to show where to play: notes, scales, chords and chord progressions of real songs, guided by a lesson page in Chrome (Web MIDI; Portuguese, English, Spanish) and the FM6 6-operator sound module. Bluetooth MIDI is announced for a later version. **AI-assisted** (commit history includes Claude co-authored commits).
 - [LOOPHEADS](https://github.com/jaak-stjaaques/LOOPHEADS-public) — GPL-3.0 four-tape looper firmware (v0.1.2 `.fwsc` with SHA256SUMS): each tape loops at its own length and plays through its own Karplus–Strong sound, with overdub, stretch, mute, and per-tape edit and envelope menus.
 - [Castletunia](https://github.com/provostprovost/castletunia) — GPL-3.0 generative dungeon-synth and 16-bit RPG battle soundtrack firmware built on Dinghy (formerly Fantasia; v1.0.2 release with SHA256SUMS, including builds for the SMK-37, SMK-37 Elite and MKE): a three-member party plays your phrases against a Stage Boss over nine fantasy stages, with spells and macro encoders. The README says it was built and tested on the original FM-1; **AI-assisted** (commit history includes Claude co-authored commits).
@@ -1336,6 +1348,7 @@
   - [Site](https://joakimeriksson.github.io/fm1-emu/) — Browser emulator.
   - [Code](https://github.com/joakimeriksson/fm1-emu) — Source repository.
   - [Technical report (PDF)](https://joakimeriksson.github.io/fm1-emu/fm1-emu-report.pdf) — 8-page report by Joakim Eriksson (13 October 2026) on recovering the undocumented pi32v2 CPU of the JieLi AC791N from firmware images and building the emulator in five days, before validation on hardware.
+- [FM-1 Room](https://mtyas.github.io/fm1-room/) — MIT browser app ([source](https://github.com/mtyas/fm1-room)) with a 3D room of 4 to 16 virtual FM-1s running real firmware in fm1-emu on one clock into one mixer (three-band EQ, reverb, delay), playable from a computer, tablet, phone or VR headset, with hardware MIDI routing and saved sessions. AI-assisted.
 - [FM-1 Screen Reader](https://charlesvestal.github.io/fm1-reader/) — Page that speaks what the FM-1's screen says (pages, knobs as they turn, messages, help, lists, steps) with its own voice or through VoiceOver, NVDA, JAWS, or TalkBack; the supporting firmwares send their screen words over USB ([source](https://github.com/charlesvestal/fm1-reader)).
 - [fm1-firmware-patcher](https://github.com/czietz/fm1-firmware-patcher) — Binary patches for the stock V15 firmware (e.g. Dexed-accurate detune); unofficial, so back up first.
 - **fm-static** — Web page that installs a `.fwsc` firmware on an FM-1 whose MIDI port has a different name on your computer, where the usual updaters cannot find it.
@@ -1484,6 +1497,7 @@
 - **Elixir** — The Erica Synths LXR-02 drum machine's sound engine and sequencer ported to the FM-1: six voices on seven tracks and 32 patterns.
   - [Site](https://dmajka.github.io/elixir/) — Project page.
   - [Code](https://github.com/dmajka/elixir) — Source repository.
+  - [Elixir Mirror (iOS)](https://github.com/andrewmawson/elixir-mirror-ios) — SwiftUI app (build it in Xcode; no licence declared, no release) that mirrors the FM-1's screen over USB-C MIDI SysEx; it needs Elixir with the screen-mirror patch, which has since been merged into Elixir ([PR 5](https://github.com/dmajka/elixir/pull/5)).
 - **PERF-1** — Live-performance firmware with nineteen genres of self-playing music you steer in real time (auto-DJ, drum sequencer, self-answering acid line, DX7-style FM voices, scenes).
   - [Site](https://deamonslinky.github.io/PERF-1/) — Project page.
   - [Code](https://github.com/deamonSLINKY/PERF-1) — Source repository.
