@@ -478,6 +478,9 @@
 - **ZX/FM** — GPL-3.0 ZX Spectrum emulator for the FM-1 (v1.0 `.fwsc`, manual PDF and emulator page in the releases): 16K, 48K, 128K, +2, +2A/+3 and Pentagon 128 models at their own speed, beeper, AY/YM2149 and TurboSound, `.tap`/`.tzx` tapes, `.z80`/`.sna` snapshots, TR-DOS and +3 disks, key maps and macros, plus a 128K demo and an AY tracker (PT/FM/ZX). It runs on a ROM written from scratch, so no original ROM is shipped; owners can load theirs into the FM-1's library. Installing it over another firmware loses that firmware's saved data, so back up first.
   - [Site](https://hitosu.github.io/zxfm/) — Install page, browser emulator, manual and computer interface.
   - [Code](https://github.com/hitosu/zxfm) — Source repository and releases.
+- **EFM Rack** — Free VCV Rack 2 plugin (v2.1.86 beta, Apple silicon Mac only) that plays two of 100 community FM-1 firmware engines together from MIDI or CV, with a crossfader, per-engine knobs, levels and pans, and recording and looping of knob moves; the author tested it in VCV Rack Free 2.6.6. The repo holds only a README and the release: **no source or licence is published**, and neither the repo nor the site says under what terms the bundled engines are included.
+  - [Site](https://efmrack.com/) — Demo, manual and download.
+  - [Code](https://github.com/slimtome-svg/efm-rack) — Repository with the beta release (README only).
 - **JamesOS** — GPL-3.0 groovebox firmware by Aaron Grando (Gjelly), v1.0 build 3539 with `.fwsc` packages, source tarball and SHA256SUMS in the releases: polyphonic Plaits synths, a drum kit, a sequencer and a song arranger, plus a browser Project Editor and a command line that edit a song while it plays. JamesOS-K brings it to SMK-37 family keyboards such as the SMK-37 Pro. Independent, not an M-VAVE firmware.
   - [Site](https://gjelly.com/JamesOS) — Install, manuals and what's new.
   - [Code](https://github.com/aarongrando/JamesOS) — Source and releases.
