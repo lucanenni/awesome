@@ -220,6 +220,9 @@
 - [Heise: MIDI keyboard with DX7 emulation](https://www.heise.de/en/background/MIDI-keyboard-with-DX7-emulation-M-VAVE-SMK-37-Pro-tested-10503740.html) — In-depth hands-on test of the SMK-37 platform.
 - [Equipboard overview](https://equipboard.com/items/m-vave-smk-37-elite) — Specs summary and where-to-buy listing.
 - [The Firmware Hub: SMK-37 Pro](https://thefirmwarehub.com/smk37/) — Catalog page of community firmware for the SMK-37 Pro and Elite.
+- **SMK-37 Firmware Hub (andrewrasta)** — GPL-3.0 one-click Web MIDI installer for 18 FM-1 firmwares ported by the author to the SMK-37 Pro, SMK-37 Elite and MKE-P37 (54 `.fwsc` packages, among them JIANT FM, Clipper and LOOM-8), each from its own fork with releases and an SMK-37 guide.
+  - [Site](https://andrewrasta.github.io/smk37/) — Installer.
+  - [Code](https://github.com/andrewrasta/smk37) — Catalog and site source.
 - [altstrument](https://altstrument.org/) — Directory of custom firmware and tools for music hardware (480 devices), including the SMK-37 Pro and Elite.
 - [m-store](https://github.com/jvitkauskas/m-store) — MIT files behind the on-device store for the SMK-37 and FM-1: open-source firmwares mirrored from their authors' tagged GitHub releases with a signed catalogue per model.
 - [SMK37 Firmware Drawer (Korean)](https://thegreatcjpark.github.io/SMK37-Firmware-Drawer/) — GPL-3.0 PWA catalogue that checks and installs the existing public SMK-37 and FM-1 packages (plus sloopDX experimental ports), keeps backups and offers a Windows download helper for +VA builds; Android USB installation is unverified ([source](https://github.com/THEGREATCJPark/SMK37-Firmware-Drawer)).
