@@ -546,6 +546,9 @@
   - [Site](https://digitalcommittee-labs.github.io/boreal/) — Project page.
   - [Code](https://github.com/digitalcommittee-labs/boreal) — Source repository.
 - [FM-1 Drum](https://github.com/bmontt/fm1-drum) — GPL-3.0 sample drum sequencer (v0.1.0, `.fwsc`), a fork of Charles Vestal's X0X (itself a Felucca fork): eight sample lanes, a sample adjuster, pattern tools and effects. The README (7 December 2026) says it runs on one real FM-1 (new flash chip, with m-bootloader) and that the factory samples still need better sound quality. **AI-assisted** (Claude co-authored commit).
+- **πToresQ FM-1** — Drum machine firmware with eight synthesized drum voices, a 16-step sequencer with 12 patterns per kit and built-in reverb and delay, plus Windows and Android USB companion apps that import Microtonic `.mtpreset` kits, back up and restore the preset bank as a ZIP and mirror the FM-1 screen and audio (v0.1.2: `.fwsc` firmware, Windows `.exe`, Android `.apk` and an English PDF guide). Binaries only: the repo has no licence and no source, and the release ships the third-party MPL-2.0 sources and notices; the README says Microtonic is a Sonic Charge product and the project is independent.
+  - [Code](https://github.com/timomacquis/piToresQ-FM1-Public) — Repository, README and screenshots.
+  - [Releases](https://github.com/timomacquis/piToresQ-FM1-Public/releases/latest) — Firmware, companion apps and user guide.
 - **TETHER** — MPL-2.0 work in progress that makes a real FM-1 the panel, screen and lights of firmwares running on a computer in the "FM-1 Tether" plugin of fm1-emu-tether (a fork of fm1-emu), aiming at one firmware per DAW track; the sound comes from the computer. The README says it works in Logic Pro on macOS. No release. **AI-assisted** (Claude co-authored commits).
   - [Code (firmware)](https://github.com/GurYN/fm1-tether) — FM-1 side.
   - [Code (plugin)](https://github.com/GurYN/fm1-emu-tether) — Emulator and plugin fork.
