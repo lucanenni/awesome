@@ -227,6 +227,9 @@
 - **SMK-37 Firmware Hub (andrewrasta)** — GPL-3.0 one-click Web MIDI installer for 18 FM-1 firmwares ported by the author to the SMK-37 Pro, SMK-37 Elite and MKE-P37 (54 `.fwsc` packages, among them JIANT FM, Clipper and LOOM-8), each from its own fork with releases and an SMK-37 guide.
   - [Site](https://andrewrasta.github.io/smk37/) — Installer.
   - [Code](https://github.com/andrewrasta/smk37) — Catalog and site source.
+- **AURA Synth for the SMK-37 Pro (ledixplugins)** — GPL-3.0 bass-synth firmware built on Dinghy, Felucca and SLOOP: 36 factory presets in three banks plus 16 user presets, program change, with a browser installer and a parameter editor (Portuguese README with an English summary). v1.2 `.fwsc` in the releases; the README says to go back to factory with M-VAVE's updater, or hold OCTAVE- at power-on for the USB rescue. Pro only; the README does not say it was tested on a real unit. **AI-assisted** (Claude co-authored commits).
+  - [Site](https://ledixplugins.github.io/aura-smk37/) — Web installer, plus an [editor](https://ledixplugins.github.io/aura-smk37/editor.html).
+  - [Code](https://github.com/ledixplugins/aura-smk37) — Source repository and releases.
 - [altstrument](https://altstrument.org/) — Directory of custom firmware and tools for music hardware (480 devices), including the SMK-37 Pro and Elite.
 - [m-store](https://github.com/jvitkauskas/m-store) — MIT files behind the on-device store for the SMK-37 and FM-1: open-source firmwares mirrored from their authors' tagged GitHub releases with a signed catalogue per model.
 - [SMK37 Firmware Drawer (Korean)](https://thegreatcjpark.github.io/SMK37-Firmware-Drawer/) — GPL-3.0 PWA catalogue that checks and installs the existing public SMK-37 and FM-1 packages (plus sloopDX experimental ports), keeps backups and offers a Windows download helper for +VA builds; Android USB installation is unverified ([source](https://github.com/THEGREATCJPark/SMK37-Firmware-Drawer)).
