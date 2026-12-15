@@ -147,6 +147,7 @@
 - [MPC-LiveXplore HeadRush discussion](https://github.com/TheKikGen/MPC-LiveXplore/issues/61) — Technical discussion about files, MIDI assignments, and customizing HeadRush devices.
 - [pencilresearch/midi: HeadRush](https://github.com/pencilresearch/midi/tree/main/HeadRush) — Community-maintained MIDI CC/PC definition files for HeadRush units, including Prime (`Prime.csv`, added October 2026), MX5, Gigboard, and Pedalboard.
 - [HeadRush Flex Prime FAQ / MIDI](https://support.headrushfx.com/en/support/solutions/articles/69000862403-headrush-flex-prime-frequently-asked-questions) — Detailed Flex Prime port specifications, including the mini-jack MIDI connection.
+- [linux-kernel-rk3288](https://github.com/tertiumndatur/linux-kernel-rk3288) — Linux kernel fork "for RK3288 inmusic devices (Legacy Headrush)": a GitHub workflow builds an ARM real-time kernel and publishes `zImage`, `modules.tar.gz`, `kernel.config`, `build-info.txt` and `SHA256SUMS` as a release (tag `kernel-6.18.44-rt6-…`). The README is the stock Linux README, so it gives no install steps for a HeadRush, and the licence is the kernel's own `COPYING`. **Brick risk:** the README does not say it has been tried on a unit.
 
 ## Notes
 
