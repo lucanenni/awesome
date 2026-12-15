@@ -10,6 +10,7 @@ Each device has its own list with official downloads/manuals, unofficial editors
 
 ### Multi-Effects & Amp Modelers
 
+- [BOSS Nextone](lists/awesome-boss-nextone.md) — Nextone Stage, Artist and Special guitar amplifiers with editors
 - [HeadRush](lists/awesome-headrush.md) — Prime, Core, and Flex Prime
 - [LIVTRA](lists/awesome-livtra.md) — The whole range: NANOCORE, MOSAIC and TPE-S10 multi-effects, RESONA BOX, VELRIX, AETHER, CORVEN, ZENITH, NEXFOOT, MidiLink, FLUX, SKYTUNER, WS15/WS16 wireless IEM
 - [Melofty Axom Max](lists/awesome-melofty-axom-max.md) — Floorboard hybrid processor: amp modeler, effects, guitar synth and audio interface
