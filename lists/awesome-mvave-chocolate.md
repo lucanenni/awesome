@@ -75,6 +75,7 @@
 
 - [mvave-chocolate-sysex](https://github.com/cbix/mvave-chocolate-sysex) — Early SysEx dumps and observations for the Chocolate, including messages that switch the controller's basic mode (for example to "Program change C") with `aseqsend`; notes that configuration only worked while the official app was connected and that SysEx over BLE MIDI did not.
 - [OpenChocolate reverse-engineering notes](https://github.com/majabojarska/OpenChocolate/tree/main/reverse-engineering) — MIDI protocol specification, a protocol addendum with findings from the official apps, USBPcap captures, and a pcapng-to-SysEx extraction script.
+- [midi-revchoco](https://github.com/kohebth/midi-revchoco) — MIT reverse-engineering notes, Python flashing tools for Linux and a replacement firmware (USB MIDI and BLE MIDI, boot rescue on footswitch A) for the Chocolate / SINCO FootCtrl with the JieLi AC636N chip; the first flash from stock goes over BLE. No release, build it yourself; the repository also archives the stock firmware and official apps. Replacing the firmware can brick the pedal.
 
 ## Community and Guides
 
