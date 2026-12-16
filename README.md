@@ -48,6 +48,7 @@ Each device has its own list with official downloads/manuals, unofficial editors
 
 - [altstrument](https://altstrument.org/) — Third-party directory of alternative firmware and tools for music hardware (about 900 firmwares across 200+ devices); it has dedicated pages for the M-VAVE [FM-1](https://altstrument.org/devices/m-vave-fm-1), [SMK-37](https://altstrument.org/devices/m-vave-smk-37), and [Chocolate](https://altstrument.org/devices/m-vave-chocolate).
 - [awesome-music-gear-firmware](https://github.com/Lapin/awesome-music-gear-firmware) — Another curated, links-only list of custom firmware for music gear (M-VAVE FM-1 and SMK-37 ports, Zoom MultiStomp firmware, and more).
+- [DJ Goons firmware directory](https://djgoons.com/firmware/) — Third-party directory of custom firmware, mods and tools (198 projects for 125 devices at last check), with pages for the M-VAVE FM-1 and the older HeadRush Pedalboard.
 
 ## Contributing
 
