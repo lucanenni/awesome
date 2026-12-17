@@ -59,6 +59,7 @@
 - [HeadRush Control](https://github.com/supplanter64/headrush-control) — MIT zero-dependency Node.js (22+) client, local LAN bridge, CLI and web UI (desktop editor and performance mode) for the Prime, Core and Flex Prime over Wi-Fi/LAN, now also as a standalone desktop app for macOS, Windows and Linux. It can also copy and paste blocks between slots and rigs (with parameters, EQ and loaded files) and Favorites and Recent filters in the file browsers.
 - [headrush](https://github.com/fhu144098/headrush) — Python client and CLI for the Flex Prime's Remote Editor web API, reverse-engineered from the web UI's JavaScript (pairing by PIN, rig tree, get/set of properties, live change notifications, a scan of every rig into a catalogue). Its `scan` command switches through every rig on the pedal and restores the original at the end. No licence, no release; AI-assisted (`CLAUDE.md`).
 - [HeadRush Prime Controller](https://github.com/kokizzu/headrushprimectrl) — Offline-first Android landscape app for using a tablet as a MIDI controller for the Prime (USB MIDI or a class-compliant DIN interface): setlists, songs with ordered roots, pitch targets and effect slots, with a demo mode and a shortcut to the official Remote Editor. No licence, no release: build the APK yourself.
+- [Dial My Tone HeadRush editor](https://www.dialmytone.com/editors/headrush) — Unofficial hosted editor for Prime, Core and Flex Prime over Wi-Fi: chain, scenes, footswitches and pedals, by hand or with an AI assistant whose changes you review first. Needs an account and, on a computer, the HeadRush Link browser extension (Chrome or Edge) or the Android app; Remote must be on with PIN authentication off.
 
 ## Preset Generators and AI
 
@@ -148,6 +149,7 @@
 - [pencilresearch/midi: HeadRush](https://github.com/pencilresearch/midi/tree/main/HeadRush) — Community-maintained MIDI CC/PC definition files for HeadRush units, including Prime (`Prime.csv`, added October 2026), MX5, Gigboard, and Pedalboard.
 - [HeadRush Flex Prime FAQ / MIDI](https://support.headrushfx.com/en/support/solutions/articles/69000862403-headrush-flex-prime-frequently-asked-questions) — Detailed Flex Prime port specifications, including the mini-jack MIDI connection.
 - [linux-kernel-rk3288](https://github.com/tertiumndatur/linux-kernel-rk3288) — Linux kernel fork "for RK3288 inmusic devices (Legacy Headrush)": a GitHub workflow builds an ARM real-time kernel and publishes `zImage`, `modules.tar.gz`, `kernel.config`, `build-info.txt` and `SHA256SUMS` as a release (tag `kernel-6.18.44-rt6-…`). The README is the stock Linux README, so it gives no install steps for a HeadRush, and the licence is the kernel's own `COPYING`. **Brick risk:** the README does not say it has been tried on a unit.
+- [Algunos Indios HeadRush Manager](https://github.com/educanovas93/algunos-indios-headrush) — Read-only PowerShell inspector (Spanish) for the large Prime with Remote on: shows the current rig's blocks and footswitches through the local web API, checked on firmware 5.2 according to the README. No licence or release.
 
 ## Notes
 
