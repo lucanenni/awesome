@@ -789,6 +789,7 @@
   - [Site](https://gjelly.com/JamesOS) — Install, manuals and what's new.
   - [Code](https://github.com/aarongrando/JamesOS) — Source and releases.
   - [Command line](https://github.com/aarongrando/jamesos-cli) — GPL-3.0 `jamesos` command line (JCP control protocol).
+  - [Plaits engines](https://github.com/aarongrando/jamesos-plaits) — GPL-3.0 adaptation of the Plaits engines and stmlib for the FM-1 and SMK-37 Pro processor, with a C interface and render-time benchmarks, for firmware developers. **AI-assisted** (commit history includes Claude co-authored commits).
 - **PETAL** — GPL-3.0 firmware (installer zip per the README; no GitHub release at the time of writing) that makes the FM-1 an Ableton Live 12 controller over USB or Bluetooth MIDI: transport, the selected device's knobs with parameter names on screen, track and scene launch, key and tempo sync, plus chords, bass and drums on their own channels; needs a Remote Script in Live. AI-assisted.
   - [Code](https://github.com/killerboof/petal-fm1) — Source, build and setup guide.
 - **CalmVave** — Fork of M-VAVE's official open firmware (FM1 Open V14) with a hidden "Calmy Jane" mode, entered by holding OCT- and OCT+ for a second: ACID (303-style bass), NEON (supersaw), FOLD (wavefolder) and strings engines plus a groovebox step sequencer; otherwise it behaves as the stock firmware. GPL-3.0 with an additional linking permission, and the proprietary SDK binaries keep their own terms (`THIRD_PARTY.md`). No release: build from source (`build.bat`). AI-assisted.
