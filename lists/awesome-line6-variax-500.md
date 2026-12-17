@@ -14,7 +14,7 @@
 
 - [Variax 500/700 Pilot's Handbook (PDF)](https://line6.com/data/l/c0a8090bee7b404fbf52e02f0/application/pdf/Variax%20500/700%20User%20Manual%20-%20English.pdf) — Official 29-page handbook (Electrophonic Limited Edition, Rev B) covering the controls, models, and the XPS footswitch.
 - [Line 6 software downloads](https://line6.com/software/) — Official download hub; the original Variax Workbench is listed under Variax hardware (see the notes below on how to find version 1.75).
-- [Variax Workbench FAQs and v1.72 release notes](https://kb.line6.com/variax-workbench-faqs-and-v-1-72-release-notes) — Official knowledge-base article on the original Workbench (also available in the [Line 6 Community archive](https://line6.com/support/page/kb/legacy-products/variax-guitars-bass-workbench/variax-workbench-faqs-and-v-172-release-notes-r307/)).
+- [Variax Workbench FAQs and release notes](https://kb.line6.com/variax-workbench-faqs-and-v-1-72-release-notes) — Official knowledge-base article on the original Workbench (also available in the [Line 6 Community archive](https://line6.com/support/page/kb/legacy-products/variax-guitars-bass-workbench/variax-workbench-faqs-and-v-172-release-notes-r307/)).
 - [Line 6 Support](https://line6.com/support/) — Official support portal and community forums, including the first-generation "Variax Guitars / Bass / Workbench" board.
 - [Line 6: Windows 11 compatibility](https://kb.line6.com/windows-11-compatibility) — Official knowledge-base page saying recent Line 6 software and drivers work on Windows 11, with one outlier: Variax not connecting in Workbench through the Variax USB interface.
 

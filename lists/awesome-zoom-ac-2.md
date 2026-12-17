@@ -38,7 +38,7 @@
 ## Notes
 
 - The AC-2 has no dedicated editor software, companion app, or USB audio/MIDI interface mode — the only official PC/Mac downloads are the firmware updaters, and all presets and settings are edited directly on the pedal.
-- The supplementary manual (v1.1) is shared between the AC-2 and its sibling, the AC-3; make sure you're reading the sections that apply to the AC-2.
+- The supplementary manual is shared between the AC-2 and its sibling, the AC-3; make sure you're reading the sections that apply to the AC-2.
 - There is no dedicated tone/preset-sharing community for the AC-2 (unlike deeper modelers such as the HeadRush or Valeton GP-150) — its "presets" are the 16 built-in source-instrument types, not user-shareable patches.
 - Power behavior varies by source: forum reports mention faster-than-expected battery drain on 2×AA power, so USB or AC-adapter power is worth considering for regular use.
 - Always check firmware version compatibility before updating, and verify pickup type (piezo vs. magnetic) and input impedance suit your instrument before relying on the AC-2 live.

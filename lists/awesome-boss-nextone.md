@@ -20,8 +20,8 @@
 - [Nextone Artist](https://www.boss.info/us/products/nextone_artist/) — Official product page for the 80-watt model with a single 12-inch speaker.
 - [Nextone Special](https://www.boss.info/us/products/nextone_special/) — Official product page for the flagship: 80 watts, a Waza B12W speaker, independent Clean and Lead channels, four selectable class AB power amp types (6V6, 6L6, EL84, EL34), five-way power control and three Tone Setting memories.
 - [GA-FC foot controller](https://www.boss.info/us/products/ga-fc/) — Official page for the optional foot controller that the Nextone amps support.
-- [Nextone Special support](https://www.boss.info/us/support/by_product/nextone_special/) — Official downloads: NEXTONE SPECIAL EDITOR (v1.0.0 for Windows and macOS), USB drivers and the manuals.
-- [Nextone Artist support](https://www.boss.info/us/support/by_product/nextone_artist/) — Official downloads: system program v3.00, Nextone Editor v3.0.0 for Windows and macOS, USB drivers and the manuals.
+- [Nextone Special support](https://www.boss.info/us/support/by_product/nextone_special/) — Official downloads: NEXTONE SPECIAL EDITOR (Windows and macOS), USB drivers and the manuals.
+- [Nextone Artist support](https://www.boss.info/us/support/by_product/nextone_artist/) — Official downloads: system program v3, Nextone Editor v3 for Windows and macOS, USB drivers and the manuals.
 - [Nextone Stage support](https://www.boss.info/us/support/by_product/nextone_stage/) — Official downloads for the Stage.
 - [Press release: Nextone Artist and Nextone Stage (2018)](https://www.boss.info/us/whats_new/press_releases/2018/BOSS-UNVEILS-NEXTONE-ARTIST-AND-NEXTONE-STAGE-AMPS/) — Launch announcement of the first two models.
 - [Press release: Nextone Special (2020)](https://www.boss.info/us/whats_new/press_releases/2020/BOSS-Announces-Nextone-Special-Guitar-Amplifier/) — Launch announcement of the Special.
@@ -53,7 +53,7 @@
 
 ## Notes
 
-- The Nextone Special has its own editor (v1.0.0) and its own livesets; the Stage and Artist use the Nextone Editor (v3.0.0) and system program v3.00. Files for one do not load on the other without conversion.
+- The Nextone Special has its own editor and its own livesets; the Stage and Artist use the Nextone Editor and system program v3. Files for one do not load on the other without conversion.
 - Official livesets for BOSS gear are shared on BOSS TONE EXCHANGE; the search did not confirm whether it hosts Nextone livesets.
 - Check which model a download or tutorial refers to (Stage, Artist or Special) before installing anything.
 

@@ -10,7 +10,7 @@
 
 ## Official
 
-- [Donner downloads (UK)](https://uk.donnermusic.com/pages/download) — Official download page listing the MEDO manual and the MEDO Synth desktop app for Windows and Mac (v0.2.1 at the time of checking); regional pages such as [Australia](https://au.donnermusic.com/pages/download) (MEDO SYNTH v0.2.2) and the [Canada manuals page](https://ca.donnermusic.com/pages/manuals) can list different versions.
+- [Donner downloads (UK)](https://uk.donnermusic.com/pages/download) — Official download page listing the MEDO manual and the MEDO Synth desktop app for Windows and Mac; regional pages such as [Australia](https://au.donnermusic.com/pages/download) and the [Canada manuals page](https://ca.donnermusic.com/pages/manuals) can list different versions.
 - [Donner Play on the App Store](https://apps.apple.com/us/app/donner-play/id1632150488) and [on Google Play](https://play.google.com/store/apps/details?id=com.donnermusic.doriff&hl=en_US) — Official companion app for playing and for firmware updates (connect the device with the supplied data cable, check the version in settings, and upgrade).
 - [Donner MEDO on Amazon](https://www.amazon.com/Donner-MEDO-Bluetooth-Controller-Groovebox/dp/B0D4QP4QMM) — Retail listing with the spec summary; it names Donner Play and MEDO SYNTH as the supported software and a one-year warranty.
 
