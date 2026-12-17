@@ -61,6 +61,9 @@
 - **Hortator** — Drum-machine firmware by DEADACTIVE built on Felucca (GPL-3.0): eight drum tracks, a step sequencer, Grids, a pumping compressor, LFOs, resonators, and live effects, all on the FM-1's own keys, knobs, and screen.
   - [Site](https://deadactive.github.io/hortator/) — Play the real firmware in the browser (compiled to WebAssembly) on a 3D FM-1.
   - [Code](https://github.com/DeadActive/hortator) — Source repository.
+- **Drummatic** — GPL-3.0 synthesized drum machine built on Hortator and Felucca, in the style of 80s rhythm computers: 15 sounds plus accent, a 16-step XOX sequencer, 256 patterns, four synth kits and four user kits, and performance effects. Replaces the firmware; browser installer and Windows installer, no GitHub release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://art3f4x.github.io/Drummatic/) — Browser installer.
+  - [Code](https://github.com/Art3f4X/Drummatic) — Source repository.
 - **FMPC3000** — GPL-3.0 sample-chop firmware (`.fwsc`), a fork of Hortator with MPC3000-style swing: eight tracks that play only your own samples, loaded from the web editor and chopped on the keys, with no built-in sounds. The README says much of its text is still Hortator's and being cut down. **AI-assisted** (Claude co-authored commits).
   - [Site](https://jazzyrhythmer.github.io/fmpc3000/) — Browser simulator, manual, installer and editor.
   - [Code](https://github.com/jazzyrhythmer/fmpc3000) — Source repository and releases.
@@ -264,6 +267,7 @@
 - **Skiff** — Six-track groovebox firmware with fourteen synth and drum engines, a 64-step sequencer (chords, ratchets, trig conditions, parameter locks), shared patterns played through per-track lists and scenes, a live-performance layer, on-screen help for every control (hold HOME), a browser editor, and a build for the SMK-37 Pro keyboard since 1.4.
   - [Site](https://illuminus5.github.io/skiff/) — Project page.
   - [Code](https://github.com/illuminus5/skiff) — Source repository.
+- [Coracle](https://github.com/slicetwo/Coracle) — GPL-3.0 six-track groovebox forked from Skiff, with a reworked sequencer (Euclidean, drum-map and random-melody generators, ratchets), and changes to modulation and effects. `.fwsc` in the releases; custom firmware at your own risk. **AI-assisted** (commit history includes Claude co-authored commits).
 - **KARMA** — Free firmware with four tracks, a drum synth, a 64-step sequencer, generators that keep writing while you play and a cast of pixel characters; browser emulator, editor and installer, French quick-start guide.
   - [Site](https://eatyourgreensstudio-dotcom.github.io/karma-fm1/) — Project page, browser emulator, editor and installer.
   - [Code](https://github.com/eatyourgreensstudio-dotcom/karma-fm1) — Source repository and `.fwsc` release.
@@ -950,6 +954,9 @@
 - **FMini-1** — Minimoog-inspired three-oscillator monosynth firmware with a 24 dB/octave ladder filter, two contours, 100 factory patches, an arpeggiator, a sequencer, and MIDI.
   - [Site](https://ruppert.github.io/fmini-1/) — Project page with video.
   - [Code](https://github.com/ruppert/fmini-1) — Source repository.
+- **FMini-1 Pro** — GPL-3.0 fork of FMini-1 adding a chord mode with strum, USB MIDI host and Bluetooth MIDI input, onboard effects and a patch editor. The README says it supports the newer FM-1 flash chip (UC25HQ80). **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://fmini1-pro.glamcoder.org/) — Project page and web installer.
+  - [Code](https://github.com/glamcoder/fmini-1-pro) — Source repository.
 - **FM Lab** — Learning-focused firmware: a six-operator FM synthesizer with the real DX7 engine behind it, no drums, pattern chaining, or song mode, and every parameter under a knob, built to learn FM on.
   - [Code](https://github.com/jsmith13/fm_lab) — Source repository.
 - **Clipper** — Deep synthesizer firmware by SLOOP's author (GPL-3.0, based on Felucca), with browser installer and editor, a quick-start guide in English and French, and editor-protocol docs. It is experimental: it passes its test suite on a computer but has run very little on a real FM-1.
@@ -1156,6 +1163,9 @@
 - **DUB-1** — Generative dub techno machine that plays itself from power-on: chord stabs through a resonant low-pass into a tape echo, FM pings on loops of unequal length, and a sub bass on one of five grooves.
   - [Site](https://sbegueria.github.io/fm1-dub/) — Project page.
   - [Code](https://github.com/sbegueria/fm1-dub) — Source repository.
+- **BLN-1** — GPL-3.0 Berlin techno fork of DUB-1: twelve presets, a one-press Drop, gliding tempo, set transitions and four new ping voices. Work in progress, with `.fwsc` releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ugobriasco.github.io/bln-1/) — Project page.
+  - [Code](https://github.com/ugobriasco/bln-1) — Source repository.
 - **GR!MM** — Dark ambient, dungeon synth, and deathdream firmware with four tracks and seven sound sources; the browser runs the real firmware, and a web editor edits sounds live, loads samples, and backs up your FM-1.
   - [Site](https://grimmbient.github.io/grimm/) — Browser demo and [editor](https://grimmbient.github.io/grimm/editor.html).
   - [Code](https://github.com/GRiMMBIENT/grimm) — Source repository.
@@ -2085,6 +2095,18 @@
 - [OXIDE](https://github.com/toonvank/fm1-oxide) — GPL-3.0 standalone firmware on the fm1-dock platform: a piano that plays itself (or that you play) into a tape loop that wears out, after Disintegration Loops. `.fwsc` and `SHA256SUMS` in the releases. The README does not say it was tested on a real FM-1.
 - [XORBIT](https://github.com/soggywaffleplate/xorbit) — GPL-3.0 bytebeat synth on fm1-base: two formulas played on the keys, a dice for new codes, a sequencer, 31 built-in songs and pasting of dollchan composer songs over USB. `.fwsc` in the releases, also on The Firmware Hub. The README does not say it was tested on a real FM-1.
 - [MOSHPIT](https://github.com/aritenou/moshpit-fm1) — GPL-3.0 metal groovebox, a fork of Felucca: high-gain amp on each track, metal drum kit, riff presets and beat library up to 300 BPM. `.fwsc` and `SHA256SUMS` in the releases; **not yet tested on hardware** per the README. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Overfall FM** — GPL-3.0 live-mixing groovebox after the author's Overfall, on Felucca: a groove track plus up to six tracks built one at a time, patterns chained into songs, and a composer that writes parts or whole grooves. `.fwsc` in the releases; the test build changes often. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://delirioux.github.io/overfall-fm/) — Browser version, installer and cheat sheet.
+  - [Code](https://github.com/delirioux/overfall-fm) — Source repository.
+- **SEQ-1** — GPL-3.0 firmware built on the official `fm1_open` SDK that turns the FM-1 into a 16-track, 64-step generative MIDI sequencer over USB and Bluetooth MIDI, keeping only a small audition tone and metronome. It does not read stock or other firmwares' projects, so back them up first.
+  - [Site](https://paoloquaranta.github.io/SEQ-1/) — Browser simulator, flasher and manual.
+  - [Code](https://github.com/PaoloQuaranta/SEQ-1) — Source repository.
+- **Timelag Accumulator** — GPL-3.0 tape-loop instrument after Terry Riley, Frippertronics and Brian Eno: paired synth engines feeding one eight-second loop with overdubbing and reverse, installed from a standalone offline editor. Installation replaces the firmware; export your presets first. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Download](https://raw.githubusercontent.com/mongio/Time-Lag-Accumulator-FM1/main/downloads/Timelag_FM1_1_27.zip) — Standalone editor and emulator (ZIP).
+  - [Code](https://github.com/mongio/Time-Lag-Accumulator-FM1) — Source repository.
+- **Tranquility Bass** — CC0 80s boom-bap drum machine with generative space ambient and playable keys. No release: the `.fwsc` comes from the GitHub Actions build artifacts. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://smogdog.github.io/tranquilitybass/) — Project page.
+  - [Code](https://github.com/smogdog/tranquilitybass) — Source repository.
 
 ## Preset Packs
 

@@ -86,6 +86,7 @@
 - [M-VAVE Chocolate BT Wireless MIDI Controller (Bome Forum)](https://forum.bome.com/t/m-vave-chocolate-bt-wireless-midi-controller-4-footswitch/6386) — Using the Chocolate with Bome MIDI Translator.
 - [Raspberry Pi as MIDI host for a Bluetooth MIDI controller (Gist)](https://gist.github.com/pthrrr/7e6d40f720b1a1ebd9618dc95c08bc65) — Making a Bluetooth MIDI controller such as the Chocolate drive a USB MIDI device through a Raspberry Pi.
 - [GP-5 Bridge to M-Vave Chocolate](https://marclloyd0207-dev.github.io/gp5-bridge/) — Web page that passes the Chocolate's switch presses to a Valeton GP-5 over Bluetooth or USB while it stays open on a phone or computer ([source](https://github.com/marclloyd0207-dev/gp5-bridge), one HTML file, no licence). **AI-assisted** (commit history includes Claude co-authored commits).
+- [Chocolate Live Looper](https://github.com/C0nstvntinZ/Chocolate-Live-Looper) — Ableton Live control surface for the Chocolate Plus (Russian docs): two pedal groups for clip launching and the Looper, with a CubeSuite profile and a test set. The author says importing the profile and playback in Live still need checking on hardware. Free for musicians; selling the script or presets needs permission.
 
 ## Notes
 

@@ -67,6 +67,7 @@
 - **Skiff** — Six-track groovebox firmware (fourteen synth and drum engines, 64-step sequencer, scenes, browser editor) with a dedicated SMK-37 Pro build since 1.4: the 16 pads become the step grid, the four faders a mixer, MIDI OUT with clock. Same installer picks the keyboard build; the Elite and MKE-P37 builds were reported as not yet tried on hardware.
   - [Site](https://illuminus5.github.io/skiff/) — Project page.
   - [Code](https://github.com/illuminus5/skiff) — Source repository, with SMK37.md install notes.
+- [Coracle](https://github.com/slicetwo/Coracle) — GPL-3.0 fork of Skiff with a reworked sequencer and effects; the repository documents building it from source for the SMK-37 (`BOARD=smk37`). Back up the keyboard's flash first. **AI-assisted** (commit history includes Claude co-authored commits).
 - **SMKTRON** — GPL-3.0 lo-fi Mellotron firmware for the SMK-37 Pro, adapted from FMEL-1: flute, choir, cello and violins with layering, chord pads, a sequencer, grain, tape wear, vibrato, Leslie, echo and reverb. Site with simulator and installer in Portuguese and English; first installation requires official SMK-37 Pro V016, and other models and firmware origins are rejected.
   - [Site](https://4t59m4f784-creator.github.io/SMKTRON/) — Project page, simulator and installer.
   - [Code](https://github.com/4t59m4f784-creator/SMKTRON) — Source repository.
