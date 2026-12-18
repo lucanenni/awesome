@@ -216,6 +216,8 @@
 - **LIVEnPERF** — GPL-3.0 live-performance firmware for the FM-1 and the SMK-37 Pro and Elite, a fork of SLOOP by Jimmhy Araya: a setlist of songs with their own sounds, a SHOW mode that writes nothing to memory, bar-quantized changes, performance controls and a MIDI pedalboard, with a web editor and a manual in English and Spanish. Unofficial, at your own risk; the README recommends having a rescue cable and keeping the unit connected while installing. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Site](https://livenperf.jimmhy.band/) — Installer, emulator, manual and web editor.
   - [Code](https://github.com/jimmhyaraya/livenperf) — Source repository.
+- [LIVEnPERF Yei Edition](https://github.com/jimmhyaraya/livenperf-yei) — GPL-3.0 beta firmware for the SMK-37 Pro and Elite, built on Jr-106: five classic-inspired synths (J-106, J-MINI, J-PRO, J-FISA, J-C80). `.fwsc` for both models in the releases; the README says it is **not yet tested on hardware**. **AI-assisted** (commit history includes Claude co-authored commits).
+- [ZOETROPE](https://github.com/jaak-stjaaques/Zoetrope) — GPL-3.0 motor synth with SMK-37, Elite and MKE `.fwsc` builds in the releases; the README says it was tested on a real FM-1; the README does not say whether the keyboard builds were tried.
 - [m-bootloader](https://github.com/jvitkauskas/m-bootloader) — Open-source clean-room bootloader for the SMK-37 Pro / Elite and FM-1, used by M-Flasher.
 - [melodee-smk37](https://github.com/djStrombo/melodee-smk37) — Port of the Melodee dual-core multi-engine synthesizer firmware to the SMK-37 Pro and Elite.
 - **Melodee SMK** — ChanceTheMaker's Melodee for the SMK-37 Pro and Elite: dual-core beta with a browser Studio, simulator, and public installer.
