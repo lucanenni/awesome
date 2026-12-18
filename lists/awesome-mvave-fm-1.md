@@ -2107,6 +2107,9 @@
 - **Tranquility Bass** — CC0 80s boom-bap drum machine with generative space ambient and playable keys. No release: the `.fwsc` comes from the GitHub Actions build artifacts. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Site](https://smogdog.github.io/tranquilitybass/) — Project page.
   - [Code](https://github.com/smogdog/tranquilitybass) — Source repository.
+- **WAVE** — GPL-3.0 wavetable groovebox forked from SLOOP: four tracks (bass, pad, lead, drums), eighteen wavetable sounds with an animated picture each, seven effects per track and a sixteen-step sequencer. The README calls it an early beta tested on one FM-1, with screen text in Spanish; `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://kiframe.github.io/wave-fm1/emu/) — Browser emulator, with a [manual](https://kiframe.github.io/wave-fm1/manual/).
+  - [Code](https://github.com/kiframe/wave-fm1) — Source repository.
 
 ## Preset Packs
 
