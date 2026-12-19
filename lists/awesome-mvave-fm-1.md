@@ -2129,6 +2129,15 @@
 - **RAVE 93** — GPL-3.0 jungle, hardcore and rave synthesizer by Ross Fader: 160 presets, pads, rave stabs, Reese, sub and acid bass, and a two-track sequencer of up to 128 steps. `.fwsc`, PDF manual and source in the releases; the README calls it a hardware-tested public beta, with only the original flash chip physically tested.
   - [Site](https://rossfader93.github.io/rave93/) — Project page and browser emulator.
   - [Code](https://github.com/RossFader93/rave93) — Source repository and releases.
+- **Fune** — MPL-2.0 successor to Felucca by Hügelton Instruments: a small music studio for the FM-1 (beta), the SMK-37 Pro and Elite (alpha), macOS, the browser and the Cardputer Zero. The README calls it a 0.0.3 alpha in development, so song and preset files may still change; `.fwsc` files, a web installer and a user guide.
+  - [Site](https://hugelton.com/fune/app/) — Browser version; the [web installer](https://hugelton.com/fune/install/) is on the same site.
+  - [Code](https://github.com/hugelton/Fune) — Source repository and releases.
+- **julie-46** — MPL-2.0 firmware with two Juno-style DCO synth tracks (four notes each, six voice slots), built and signed on GitHub from each tag. `.fwsc` in the releases, with a browser installer.
+  - [Site](https://j-o-r.github.io/julie-46/) — Project page and [installer](https://j-o-r.github.io/julie-46/install/).
+  - [Code](https://github.com/j-o-r/julie-46) — Source repository.
+- **FM-1Zero** — MIT unofficial FM-1 firmware manager for the M5Stack Cardputer Zero: a store filtered by flash chip from The Firmware Hub catalogue, a check of the connected FM-1, an emulator preview and a flasher behind a preflight that requires a full-flash backup. The README says hardware flashing is still being tested.
+  - [Site](https://naustudentx18.github.io/fm1zero/) — Project page.
+  - [Code](https://github.com/NaustudentX18/fm1zero) — Source repository.
 
 ## Preset Packs
 
