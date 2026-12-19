@@ -587,6 +587,7 @@
 - **Emuwave** — GPL-3.0 FM-1 sound station that boots real FM-1 firmware on an emulated chip (fm1-emu) so you can play 40 synths (M-VAVE's stock FM synth, the fm1-dock catalog and four of its own) from an Akai MPK Mini, the computer keyboard or the on-screen panel, in Chrome or Edge or as a native Apple-silicon Mac app (`.dmg`). Bundles unmodified upstream firmware, including M-VAVE's stock V15 (Apache-2.0 per its notice file). It runs on a computer, not on the device. **AI-assisted** (Claude co-authored commits).
   - [Site](https://santein.github.io/emuwave/) — Browser version.
   - [Code](https://github.com/Santein/emuwave) — Source repository and releases.
+- [FM1EXXL](https://github.com/sunskiefer/FM1EXXL) — GPL-3.0 instrument plugin for the Akai Force and MPC standalones (ARMv7 and aarch64) that runs four FM-1 firmwares at once, compiled from their open sources, with a pack of 190 firmwares. Built from EFM Rack; the README reports tests on a Force and on a Gen2 MPC.
 - [FM1 Emulator for Android](https://github.com/jamesbiederbeck/sloop-fm1-android) — MIT native Android port of fm1-emu with SLOOP bundled; it opens other FM-1 `.fwsc` packages too. No release; **AI-assisted** (commit history includes Claude co-authored commits).
 - **ESTELA** — MPL-2.0 generative space-ambient firmware based on Charles Vestal's AMB-1: it composes and plays songs by itself from a seed (verses, choruses, a returning theme; styles Ethereal, Pulse, Hypnotic, Drift and Chant, plus suites), over a string machine, a singing lead, arpeggios, a bass, a rhythm box and cosmic noise, with a Logbook of 16 favourites, MIDI out and clock in, and USB audio. `.fwsc` in the releases, in English and Spanish. The release notes say to install at your own risk; the README does not say it was tested on a real FM-1, and its "release link to come" line is out of date. **AI-assisted** (Claude co-authored commits).
   - [Code](https://github.com/carloslpf/estela) — Source repository, manual and releases.
@@ -2125,6 +2126,9 @@
   - [Code](https://github.com/thebrodi/fm1-vauva) — Source repository.
 - [BatuqueBR](https://github.com/heronvitor/batuquebr) — GPL-3.0 Brazilian-rhythms firmware (Portuguese README): baião, forró, maracatu, frevo, piseiro, funk and more, with accordion, fife and steel-drum solos, all synthesized. `.fwsc` in the releases; per the README tested only in the simulator and emulator, not on a real FM-1.
 - [ZOETROPE](https://github.com/jaak-stjaaques/Zoetrope) — GPL-3.0 motor synth: four spinning discs read by a light sensor, where a key drives a motor to the note's speed, with spin-up, swing and brake. `.fwsc` in the releases, with SMK-37 builds; the README says it was tested on a real FM-1 and to use it at your own risk.
+- **RAVE 93** — GPL-3.0 jungle, hardcore and rave synthesizer by Ross Fader: 160 presets, pads, rave stabs, Reese, sub and acid bass, and a two-track sequencer of up to 128 steps. `.fwsc`, PDF manual and source in the releases; the README calls it a hardware-tested public beta, with only the original flash chip physically tested.
+  - [Site](https://rossfader93.github.io/rave93/) — Project page and browser emulator.
+  - [Code](https://github.com/RossFader93/rave93) — Source repository and releases.
 
 ## Preset Packs
 
