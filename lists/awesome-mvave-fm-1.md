@@ -2186,6 +2186,8 @@
   - [Code](https://github.com/marcvannuffel/MuckeFM) — Source repository and releases.
 - [FM-8K](https://github.com/TheUnlovedKid/fm1-fm8k-firmware) — JP-8000-inspired virtual-analog firmware with Super Saw synthesis by Marc Nelson: two parts, arpeggiators, a sequencer and 64 factory presets. **A source package with the unchanged FM-1 SDK, not an installable image**: you build it on Windows with the JieLi toolchain, and the README says the physical FM-1 checks of the latest revision are still pending. No licence, no release.
 - [FM-1 Recorder](https://github.com/toonvank/fm1-recorder) — GPL-3.0 Linux recorder (PulseAudio or PipeWire): each take becomes a timestamped stereo FLAC with live meters and playback, and optional Google Drive upload. It needs an FM-1 firmware that sends audio over USB and does not install firmware.
+- [FM-1 Station](https://github.com/atlas-asittley/fm1-station) — GPL-3.0 Android app that saves and restores a whole SLOOP FM-1 (songs, sounds, samples, settings) to a file on the phone in the SLOOP editor's own backup format, and records the FM-1's USB audio straight off the cable to avoid the clicks Android's audio path adds on Pixel phones. APK in the releases; the README calls it early and says it was tested on a Pixel with SLOOP. **AI-assisted** (commit history includes Claude co-authored commits).
+- [D.R.E.A.M](https://github.com/saeen007/Dream) — GPL-3.0 dreamwave, chillwave and synthwave groovebox firmware (built on fm1-base): five tracks, a shared night FX bus, a DREAM generator that rolls key, chords and groove, scenes and macro knobs. No release (a development `.fwsc` is in the `builds` folder); the README does not say it was tried on hardware.
 
 ## Preset Packs
 
