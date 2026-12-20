@@ -2170,6 +2170,22 @@
 - **FM1 Desk** — GPL-3.0 Linux app for an FM-1 running Felucca: passthrough to your speakers, takes recorded as WAV with the MIDI beside them, a 15-minute rewind buffer and a panel for the sound and mixer. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Code](https://github.com/Venosta-web/fm1-desk) — Source repository.
 - [synthclone](https://github.com/jamesbiederbeck/synthclone) — Work-in-progress sound matching for SLOOP (FM-1): a matcher with CLAP embeddings and a plan for a residual MLP; model weights in a release. No README and no licence.
+- **KRATER-KAT Vol. 01 — Day Shift** — MPL-2.0 pocket hip-hop sampler by AKA Jules / LHC: two decks of eight drum and eight melody records, chop and scratch modes and a record swap. `.fwsc` and checksums in the releases; the README says it was tested on one FM-1 with the new flash chip and restored to stock afterwards, with a hardware test log in the repository.
+  - [Code](https://github.com/Julian071799/KRATER-KAT) — Source repository and releases.
+- **GENO-1** — GPL-3.0 six-voice genetic synthesizer and melody sequencer by Cyber Café, built on fm1-dock and Dinghy: twelve branches that you grow and plant as the next starting point, plus a phrase generator. `.fwsc`, source zip and checksum in the releases; a browser version and an offline page.
+  - [Site](https://cybrcafe.github.io/geno-1/try/) — Browser version.
+  - [Code](https://github.com/cybrcafe/geno-1) — Source repository and releases.
+- **Hexagon-78** — MPL-2.0 Boards of Canada-style polysynth built on Felucca BSP: 128 presets in eight banks, two layers of ten engines each and a browser version with a manual in English and Dutch. `.fwsc` in the releases; the README says it supports both flash chips and has a recovery combo and a boot-loop guard.
+  - [Site](https://flierelier.github.io/hexagon78-fm1-boc/) — Browser version and manual.
+  - [Code](https://github.com/Flierelier/hexagon78-fm1-boc) — Source repository and releases.
+- **CAMEL GROOVE** — GPL-3.0 five-part groovebox by JiannisCamel (an 808 drum machine, a 303 acid bass, an FM bass and two synths with synthesized bouzouki and baglamas), built on Felucca. `.fwsc` in a beta release; the README says it passed a first hardware smoke test, and has English and Greek manuals.
+  - [Site](https://camel-x0x.netlify.app) — Browser emulator, installer and manuals.
+  - [Code](https://github.com/JiannisCamel/camel-groove) — Source repository and releases.
+- **MuckeFM** — MPL-2.0 live groovebox firmware built on Fune: four tracks and five instruments modelled on the Moog DFAM, Moog Taurus, Mutable Plaits drums, Minimoog and string machines, with scenes and live FX. `.fwsc` in the releases; the README calls it an alpha played on real FM-1s and says both hardware versions are supported. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://marcvannuffel.github.io/MuckeFM/) — Browser version.
+  - [Code](https://github.com/marcvannuffel/MuckeFM) — Source repository and releases.
+- [FM-8K](https://github.com/TheUnlovedKid/fm1-fm8k-firmware) — JP-8000-inspired virtual-analog firmware with Super Saw synthesis by Marc Nelson: two parts, arpeggiators, a sequencer and 64 factory presets. **A source package with the unchanged FM-1 SDK, not an installable image**: you build it on Windows with the JieLi toolchain, and the README says the physical FM-1 checks of the latest revision are still pending. No licence, no release.
+- [FM-1 Recorder](https://github.com/toonvank/fm1-recorder) — GPL-3.0 Linux recorder (PulseAudio or PipeWire): each take becomes a timestamped stereo FLAC with live meters and playback, and optional Google Drive upload. It needs an FM-1 firmware that sends audio over USB and does not install firmware.
 
 ## Preset Packs
 
