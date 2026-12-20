@@ -19,6 +19,7 @@ Each device has its own list with official downloads/manuals, unofficial editors
 - [Sonicake Pocket Master](lists/awesome-sonicake-pocket-master.md) — Pocket-size amp/effects modeler with NAM and IR support
 - [Tech 21 Fly Rig RK5 v2](lists/awesome-tech21-flyrig-rk5-v2.md) — Richie Kotzen signature all-analog pedalboard-in-a-box
 - [Valeton GP-150](lists/awesome-valeton-gp-150.md)
+- [Valeton GP-5](lists/awesome-valeton-gp-5.md) — Compact multi-effects pedal with SnapTone NAM support, open firmware (OpenGP5, Frost) and community editors
 
 ### Synthesizers & MIDI Controllers
 
