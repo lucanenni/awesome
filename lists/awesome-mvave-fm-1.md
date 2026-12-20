@@ -704,8 +704,8 @@
 - **GB-1** — GPL-3.0 Game Boy (DMG) sound-chip synth: an emulation of the APU played as a patch synth, with a chain of recorded takes and a four-lane step sequencer, in the spirit of OPN-1 and SID-1. Browser version plus FM-1 firmware (`.fwsc`, installer page for Chrome or Edge).
   - [Site](https://djraptorg.github.io/gb-1/) — Browser version.
   - [Code](https://github.com/DjRaptorG/gb-1) — Source repository and releases.
-- **Velvet Static** — Industrial FM drum firmware on M-VAVE's open V14 SDK: eight overdriven FM drum tracks, a polymetric sequencer, chorus, ping-pong delay and gated reverb, with its own screen look. The README says the device glue is **not yet compiled with JieLi's toolchain nor run on hardware**. No release; the licence file is not detected by GitHub. **AI-assisted** (Claude co-authored commits).
-  - [Code](https://github.com/voxmnemonic/velvet-static) — Source repository.
+- **CUdGEL** (formerly Velvet Static) — Industrial FM drum and synth firmware on M-VAVE's open V14 SDK by VoXTECH: eight overdriven tracks, a 64-step polymetric sequencer, LFOs, song mode, chorus, delay and gated reverb, with a black-on-red screen. The README says it runs in the emulator but is **not yet confirmed on every FM-1 hardware revision**. The release has no attached `.fwsc` when checked, so build it from source. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Code](https://github.com/voxmnemonic/CUdGEL) — Source repository, how-to-play guide and emulator link.
 - **SEQOSC, HEMISPHERE and SINEFX** — GPL-3.0 firmwares by jaak-stjaaques, each with FM-1 and SMK-37 (Pro, Elite, MKE-P37) `.fwsc` builds and checksums: SEQOSC is a sequencer fast enough to be the oscillator, HEMISPHERE has two "minds" that answer what you play (a logic-driven mono voice and a dreaming one), SINEFX rolls a chain of fourteen random effects on a plain sine. Each README says "Tested on a real FM-1". **AI-assisted** (Claude co-authored commits).
   - [SEQOSC](https://github.com/jaak-stjaaques/Seqosc) · [HEMISPHERE](https://github.com/jaak-stjaaques/Hemisphere) · [SINEFX](https://github.com/jaak-stjaaques/SineFx) — Source repositories and releases.
 - **VENA** — MPL-2.0 Russian-language personal fork of ANALMECH / Felucca: two-operator FM, 32 presets in six categories, four projects, a 16-step sequencer, arpeggiator and effects, in a black-and-red look. Releases (`.fwsc`, a Windows zip and `VENA-Flash.exe`, with checksums). The screenshots are renders from the code, not photos of the device, and no hardware test is stated.
@@ -2138,6 +2138,37 @@
 - **FM-1Zero** — MIT unofficial FM-1 firmware manager for the M5Stack Cardputer Zero: a store filtered by flash chip from The Firmware Hub catalogue, a check of the connected FM-1, an emulator preview and a flasher behind a preflight that requires a full-flash backup. The README says hardware flashing is still being tested.
   - [Site](https://naustudentx18.github.io/fm1zero/) — Project page.
   - [Code](https://github.com/NaustudentX18/fm1zero) — Source repository.
+
+- **TA1WAN (Taiwan)** — MIT Taiwan-themed firmware built on h1 by Jake Handy: sixteen places, each a full-screen animated picture you play, with eight variations apiece (129 sounds in all), made with the OLD DIGGA browser sampler. `.fwsc` and `.rfm1` in the releases. The README warns that going back to the stock firmware erases the loop, so export it first. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://olddigga.realtalktaiwan.com) — OLD DIGGA, the sampler used for the sounds.
+  - [Code](https://github.com/RealTalkCompany/ta1wan) — Source repository and releases.
+- **Porchlight** — Alternative firmware for playing and writing Midwest emo: two guitars trade phrases over bass and drums, twelve arrangements, live part switching and song building, with a player's guide in several languages. `.fwsc` in a release candidate; the README says one build was written and read back on an FM-1 with the new flash chip. No licence file.
+  - [Site](https://porchlight.manuilov.com/) — Browser version.
+  - [Code](https://github.com/andreashxc/porchlight) — Source repository and releases.
+- **Omnivave** — GPL-3.0 Omnichord-style firmware by Kevin Henkel, built on OMNI (FoMni): 16 white keys as the strum plate, black keys as chord buttons, jazz chords of four and five notes and ten rhythms with auto bass. `.fwsc` in a beta release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Code](https://github.com/KevinHenkel/Omnivave) — Source repository and releases.
+- [KlangBaukasten OS](https://github.com/HeiaH/klangbaukasten) — MPL-2.0 text-free, child-friendly groovebox firmware (German README) based on HeiaH-Shroom: a browser installer, a WASM emulator and a UX lab. The README says the device test is still open. No release (a Shroom `.fwsc` is in the repository).
+- [LATTICE](https://github.com/toonvank/fm1-lattice) — GPL-3.0 generative microsound firmware: six synthesized layers, mathematical rhythms, a 16-step editor and a ten-minute autonomous score (`.fwsc` with checksums, browser installer). The README calls it experimental and says it was tested in the emulator but not yet on a physical FM-1.
+- [Simurgh](https://github.com/du-song/fm1-simurgh) — AGPL-3.0 drone instrument of thirty bird calls over slowly turning chords, inspired by Attar's *The Conference of the Birds*. `.fwsc` and checksums in the releases.
+- [EAR TRAINING](https://github.com/saeen007/EAR-Training) — Firmware that plays a target sound while you turn the knobs to match it: sixteen lessons, 71 sounds, three stars per match. Built on M-VAVE's FM1 Open source (V14); the README says it runs on FM-1 hardware and that engine tuning is still to do. Licence not detected; `.fwsc` and an updater in the releases.
+  - [Site](https://saeen007.github.io/EAR-Training/) — Manual, video and in-browser emulator.
+- **ORBITA** — GPL-3.0 generative FM instrument by Polaris Sound Lab: four FM voices play euclidean rhythms and the screen draws each as an orbit. `.fwsc` in the releases, plus a web version and a VST3/AU plug-in; the README says the plug-in has not been played inside every DAW.
+  - [Site](https://drophlex.github.io/ORBITA/firmware/) — Firmware installer, also on [The Firmware Hub](https://thefirmwarehub.com/firmware/orbita/).
+  - [Code](https://github.com/drophlex/ORBITA) — Source repository and releases.
+- **DFD ACID ENGINE** — GPL-3.0 acid-generation system by the same author as ORBITA: a 303-style voice, a pattern generator and drums, in the browser, as a plug-in (beta) and as FM-1 firmware that the README says was tested on a real FM-1.
+  - [Site](https://drophlex.github.io/DFD-ACID-ENGINE/fm1/install/) — FM-1 installer.
+  - [Code](https://github.com/drophlex/DFD-ACID-ENGINE) — Source repository.
+- [REMANENCE](https://github.com/jaak-stjaaques/Remanence) — GPL-3.0 disintegrating-tape looper in the manner of Basinski's *The Disintegration Loops*: the FM-1 records a loop that flakes away pass after pass and is gone at power-off. `.fwsc` in the releases, with SMK-37 builds; the README says it was tested on a real FM-1.
+- [SOMNOLENT](https://github.com/jaak-stjaaques/Somnolent) — GPL-3.0 acid dub machine: three MC-202-style monosynths that write their own patterns, a TR-606-style drum machine and a dub desk with tape echo and spring. `.fwsc` in the releases, with SMK-37 builds; the README says it was tested on a real FM-1.
+- [TELLURION](https://github.com/jaak-stjaaques/Tellurion) — GPL-3.0 clockwork solar system of up to five planets whose orbits give each note and rhythm, with a comet played from the keys. `.fwsc` in the releases, with SMK-37 builds; the README says it was tested on a real FM-1. **AI-assisted** (commit history includes Claude co-authored commits).
+- [fm1-link](https://github.com/GregCLR/fm1-link) — GPL-3.0 kit that adds on-device Wi-Fi setup and Ableton Link to the source of an FM-1 firmware that has a sequencer, with an automatic mode or a coding agent. It needs the firmware's source (a compiled `.fwsc` is not enough) and the PI32V2 toolchain; the README asks you to check timing on hardware.
+- **Pocket Pad FM-1** — MIT open firmware for the M-VAVE SMC-PAD Pocket (or Donner Starrypad Mini) that makes it a USB host, so its 16 pads play an FM-1 with velocity and aftertouch; unofficial and at your own risk. A browser installer, manual and preset editor; the README says it works on hardware. Its companion Felucca Pad is a GPL-3.0 Felucca fork where the pad acts as the FM-1's pads. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://substatica.github.io/pocket-pad-fm1/install/) — Browser installer.
+  - [Code](https://github.com/substatica/pocket-pad-fm1) — Source repository and releases.
+  - [Felucca Pad](https://github.com/substatica/felucca-pad) — Felucca fork for the pad, with its [install page](https://substatica.github.io/felucca-pad/).
+- **FM1 Desk** — GPL-3.0 Linux app for an FM-1 running Felucca: passthrough to your speakers, takes recorded as WAV with the MIDI beside them, a 15-minute rewind buffer and a panel for the sound and mixer. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Code](https://github.com/Venosta-web/fm1-desk) — Source repository.
+- [synthclone](https://github.com/jamesbiederbeck/synthclone) — Work-in-progress sound matching for SLOOP (FM-1): a matcher with CLAP embeddings and a plan for a residual MLP; model weights in a release. No README and no licence.
 
 ## Preset Packs
 
