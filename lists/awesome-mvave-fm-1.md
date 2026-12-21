@@ -2209,6 +2209,11 @@
   - [Code](https://github.com/toonvank/fm1-nightbus) — Source repository and releases.
 - [Chord Jam FM-1](https://github.com/winniegotmilk/ChordJam-FM1) — GPL-3.0 beta firmware built on Dinghy: pick one of 12 genres and a small band plays chord progressions as a song (verse, lift, chorus, bridge), with chord and melody keys that stay in the key, an endless mode and step-by-step patterns. `.fwsc` in the releases.
 - [SOUFFLET](https://github.com/jaak-stjaaques/Soufflet) — GPL-3.0 synth played like a bisonoric bellows instrument (diatonic accordion, concertina): every key has a push note and a pull note, and the air runs out the more notes you hold. `.fwsc` in the releases, with SMK-37, SMK-37 Elite and MKE builds; the README says it was tested on a real FM-1.
+- **DEAD AIR · Churchyard** — MPL-2.0 experimental haunted radio sampler: scan twelve stations, grab the last second of a voice and turn it into a four-bar loop with two varispeed tape reels, a drum grid and sub bass. `.fwsc` and checksums in the releases, plus a browser version (`Tape-Room.html`) that runs the app offline in desktop Chrome.
+  - [Code](https://github.com/toonvank/fm1-dead-air) — Source repository and releases.
+- **AFTERBURNER** — GPL-3.0 six-part groovebox written in the Strudel pattern language: a beat, bass lines with their own loop lengths and a melody that follows changing chords, with LFOs and filters, played from the hardware knobs and keys. `.fwsc` and checksums in the releases; the README warns that switching through V15 erased patterns and user samples on the author's test device, so back up first.
+  - [Code](https://github.com/kink80/afterburner-fm1) — Source repository and releases; the panel guide and pattern language are in `docs`.
+- [fm1-tona](https://github.com/domenukk/fm1-tona) — `no_std` Rust groovebox firmware built on the tonband audio engine: five starter engines and a per-track effect rack, using the chip's hardware EQ and FFT. No licence and no release, so you build it yourself.
 
 ## Preset Packs
 
@@ -2300,6 +2305,7 @@
 - [Sonic State at Music China 2026](https://www.matrixsynth.com/2026/10/m-vave-fm-1-and-more-music-china-2026.html) — Video interview with M-VAVE about the FM-1, its open firmware and the wider controller range (via MATRIXSYNTH).
 - [Hacker News: FM-1 firmware reverse engineering](https://news.ycombinator.com/item?id=49994065) — Discussion of the JieLi AC791N reverse-engineering write-up and why the update protocol is not a safe recovery path.
 - [Shrub, Gently](https://github.com/slowphase/shrub-gently) — Free illustrated beginner's handbook (68-page PDF, CC BY-SA 4.0) in eight lessons on wavetable synthesis on the FM-1 running SHRUB; the editable source is in the repository.
+- [Learn Shrub](https://github.com/ernestryles/LearnShrub) — Duolingo-style lessons for the FM-1 running SHRUB firmware V2.62: a static web app (add it to the iPhone Home Screen and it works offline, with progress stored on the device). Pre-alpha, no licence and no release.
 - [M-VAVE FM-1 Notes](https://daviddwlee84.github.io/M-VAVE_FM-1/) — Personal notes in Traditional Chinese ([source](https://github.com/daviddwlee84/m-vave_fm-1), no licence declared) on flashing and recovery, a firmware map, SLOOP and the author's own unit, plus a workflow for letting coding agents operate the device safely; the repository carries `CLAUDE.md` and `AGENTS.md`.
 - [The Flash Seer](https://seer.stephen8n.com) — Web toy ([source](https://github.com/stephencummins/fm1-seer), code MIT, artwork under separate terms): a coin-op fortune cabinet whose animatronic seer asks seven questions and then names the firmware from The Firmware Hub you should flash.
 - [The Firmware Hub](https://thefirmwarehub.com/) — Separate catalog of community firmware for M-VAVE devices, with per-device pages including the [SMK-37 Pro](https://thefirmwarehub.com/smk37/).
