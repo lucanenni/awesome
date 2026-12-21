@@ -2214,6 +2214,17 @@
 - **AFTERBURNER** — GPL-3.0 six-part groovebox written in the Strudel pattern language: a beat, bass lines with their own loop lengths and a melody that follows changing chords, with LFOs and filters, played from the hardware knobs and keys. `.fwsc` and checksums in the releases; the README warns that switching through V15 erased patterns and user samples on the author's test device, so back up first.
   - [Code](https://github.com/kink80/afterburner-fm1) — Source repository and releases; the panel guide and pattern language are in `docs`.
 - [fm1-tona](https://github.com/domenukk/fm1-tona) — `no_std` Rust groovebox firmware built on the tonband audio engine: five starter engines and a per-track effect rack, using the chip's hardware EQ and FFT. No licence and no release, so you build it yourself.
+- [FM1 Blueberry](https://github.com/Jonathon-S/FM1-Blueberry) — GPL-3.0 sequencer-centred firmware: 8 tracks with up to 20 voices, 11 sections of up to 16 bars, 8,000 events per project with parameter locks, note repeat and probability. `.fwsc` and checksums in the releases, flashed with M-Flasher; the README says support for the newer UC25HQ80 flash has been tested in emulation only.
+- **maestroaamann classic-synth firmwares** — Seven MPL-2.0 (per the READMEs) synth firmwares built on fm1-base, each modelled on a vintage instrument, with `.fwsc` packages (also USB-only builds) and checksums in the releases.
+  - [MaestroWave](https://github.com/maestroaamann/fm1-maestrowave) (PPG Wave 2.2/2.3) · [OPERA-6](https://github.com/maestroaamann/fm1-opera6) (SIEL Opera 6) · [PolyMaestro](https://github.com/maestroaamann/fm1-polymaestro) (Polymoog) · [CZ-PHASE](https://github.com/maestroaamann/fm1-cz-phase) (Casio CZ phase distortion)
+  - [HARMONIX-32](https://github.com/maestroaamann/fm1-harmonix32) (Kawai K5000-style additive) · [LYRA-KS](https://github.com/maestroaamann/fm1-lyra-ks) (Karplus-Strong physical modelling) · [VOCO-330](https://github.com/maestroaamann/fm1-voco330) (16-band vocoder from USB audio in, plus Roland VP-330-style choir and strings)
+- **Flare** — GPL-3.0 Elektron-style 8-track drum machine and groovebox, sibling to Crescent: parameter locks on up to 128 steps, 18 track machines, send effects and a master bus. An early development preview with no release.
+  - [Site](https://dr-saff.github.io/flare/install-dev/) — Development web installer.
+  - [Code](https://github.com/dr-saff/flare) — Source repository.
+- [Dusk & Dawn](https://github.com/Xuneza/nocturne-fm1) — MPL-2.0 dark ambient generative firmware by Xuneza (repository `nocturne-fm1`): six-digit seeds build a sound and visual world, with 12 curated realms, four procedural layers, shimmer reverb and tape echo. `.fwsc` and checksums in the releases; install at your own risk and back up first.
+- **KLINKTALS** — MPL-2.0 ear-training firmware (Dutch): the FM-1 plays a note, hook, bass line or chord and you play it back, in 38 lessons. The same repository builds CHORDER (chord recognition from USB audio) and PARTITUUR (draws what you play on a pen plotter). No release: built versions are published on the site. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://simonvanherweghe.github.io/fm1/) — Installer and emulator.
+  - [Code](https://github.com/SimonVanherweghe/fm1) — Source repository.
 
 ## Preset Packs
 
