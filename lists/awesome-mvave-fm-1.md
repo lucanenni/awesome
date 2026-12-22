@@ -1720,6 +1720,7 @@
   - [Code](https://github.com/seajaysec/fm-static) — Source repository.
 - [fm1-linux-update](https://github.com/fuleo/fm1-linux-update) — Updates the stock firmware from V14 to V15 from Linux over USB-MIDI SysEx, with verification (M-VAVE only ships Windows and macOS updaters); see also the [fm1-guide](https://fuleo.github.io/fm1-guide/) notes.
 - [M-Flasher](https://github.com/jvitkauskas/m-flasher) — Unofficial tool to back up, restore, and reinstall firmware on the FM-1 and SMK-37 Pro / Elite over plain USB using the chip's built-in download mode (so it works even when the installed firmware is broken), and to install the [open bootloader](https://github.com/jvitkauskas/fm1-bootloader); it saves a backup before every write.
+- [fm1-firmwares-grabr](https://github.com/jjffjjff/fm1-firmwares-grabr) — MIT Windows/Python tool (GUI and command line) that keeps the latest `.fwsc` of the FM-1 firmwares you tick in a local folder, ready for M-Flasher or other flashers; the catalogue comes from The Firmware Hub and each download is checked against its sha256.
 - [synth-rescue (Cardputer ADV)](https://github.com/jvitkauskas/cardputer-synth-rescue) — MIT unbricker for the FM-1 and SMK-37 using only an M5Stack Cardputer ADV and a USB-C cable: it puts the unit in ROM download mode, backs up the whole 1 MiB flash to the SD card and installs m-bootloader plus a minimal open fm1-base firmware. Early release; it overwrites the whole flash, so keep the backup it makes.
 - [SAMPLER for FM-1 (Cardputer ADV)](https://github.com/Reytian/cardputer-fm1-sampler) — MIT firmware (`.bin` with SHA256SUMS) that turns an M5Stack Cardputer ADV into a 27-slot sampler played by the FM-1 over Bluetooth MIDI, one slot per FM-1 key, with a drum machine that can follow the FM-1's clock, punch-in effects and a 16-step sequencer; sound comes from the Cardputer (mono). English and Chinese docs. **AI-assisted** (Claude co-authored commits).
 - [M-Unbricker](https://jvitkauskas.github.io/m-unbricker/) — MIT rescue for a bricked FM-1 or SMK-37 using a second working unit and a USB-C cable, with no dongle and nothing installed on the working unit (step-by-step page for desktop Chrome/Edge, Android Chrome or iOS MIDIWeb). Tested on an FM-1 and an SMK-37 Pro, both ways. [Source](https://github.com/jvitkauskas/m-unbricker).
@@ -2250,6 +2251,7 @@
   - [Site](https://bbq-man.github.io/TailFM/) — Browser version.
   - [Code](https://github.com/BBQ-MAN/TailFM) — Source repository.
 - [WING GREASE](https://github.com/Adaquariums/wing-grease-fm1) — GPL-3.0 "gutter-punk riff machine": 18 presets, 40 controls, six synth voices and live drum breaks, with a game on screen. Experimental prerelease with no physical FM-1 test yet (the captures are from a simulator); installing replaces your firmware, so back up first. No release.
+- [NOEL-1](https://github.com/fabianv78/noel1) — MPL-2.0 firmware on fm1-base with twenty public-domain Christmas carols, melody and accompaniment in five sounds; the keys light up so you can play along. `.fwsc` in the releases. **AI-assisted** (the README says it was made with help from Claude).
 
 ## Preset Packs
 
