@@ -1792,6 +1792,7 @@
 - [Walk of Life](https://github.com/Santein/fm1-walkoflife) — GPL-3.0 fm1-dock module (`.dock`, needs fm1-dock 1.1 or later) made for Emuwave: a generative garden where four walkers play slowly changing loops while you set the harmony. AI-assisted (Claude co-authored commits).
 - [Fizzy-Fm](https://github.com/Tehennete/Fizzy-Fm) — GPL-3.0 wavetable synth for fm1-dock, as a dock module or a firmware of its own with Bluetooth MIDI: eight notes each with its own filter (20 types), three envelopes, two LFOs and mod matrix, two wavetable oscillators (64 tables plus 3 made from your WAVs), sub, noise and a seven-slot effects rack, with a browser editor. **Not yet played on a real FM-1** (tested on a computer only); no release.
 - [Freeverb for the FM-1 Dock](https://github.com/Jeremy-MW/freeverb-fm1-dock) — GPL-3.0 fm1-dock effect plugin: Jezar's Freeverb under whatever synth is playing (ROOM with FREEZE, DAMP, WIDTH, MIX on the four knobs), integer-only C running at 22.05 kHz; its load figure was measured in fm1-emu. No release: build it yourself with the fm1-dock toolchain. **AI-assisted** (commit history includes Claude co-authored commits).
+- [KLINGKLANG](https://github.com/joakimeriksson/fm1-klingklang) — GPL-3.0 pack of four fm1-dock modules after the instruments on Kraftwerk's "The Robots" (Minimoog, vocoder, Polymoog, drums), with songs to load; FM-1 and SMK-37. `.dock` files in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
 - [fm1-emulator (Rust)](https://github.com/w0ts/fm1-emulator) — Rust emulator for running FM-1 firmwares without flashing a real device.
 - [fm1-grid](https://github.com/jasonbot/fm1-grid) — Desktop app that runs four emulated FM-1s at once in a 2×2 grid, each with its own firmware and screen.
 - [fm1-playwright](https://github.com/dimmkirr/fm1-playwright) and [setup-fm1-emulator](https://github.com/dimmkirr/setup-fm1-emulator) — Playwright test harness for firmware UI testing on the fm1-emu emulator (encoders, buttons, notes, screenshots, GIFs) and a GitHub Action that sets the emulator up for CI.
@@ -2252,6 +2253,12 @@
   - [Code](https://github.com/BBQ-MAN/TailFM) — Source repository.
 - [WING GREASE](https://github.com/Adaquariums/wing-grease-fm1) — GPL-3.0 "gutter-punk riff machine": 18 presets, 40 controls, six synth voices and live drum breaks, with a game on screen. Experimental prerelease with no physical FM-1 test yet (the captures are from a simulator); installing replaces your firmware, so back up first. No release.
 - [NOEL-1](https://github.com/fabianv78/noel1) — MPL-2.0 firmware on fm1-base with twenty public-domain Christmas carols, melody and accompaniment in five sounds; the keys light up so you can play along. `.fwsc` in the releases. **AI-assisted** (the README says it was made with help from Claude).
+- **Amber 37** — GPL-3.0 virtual analog synth inspired by the Moog Sub 37, by Marcus Padrini (beta, Portuguese, English and Spanish site): two morphing oscillators, ladder filter, Duo mode, 64-step sequences per sound, 64 original sounds. `.fwsc` in the releases for the FM-1 and the SMK-37 Pro and Elite; the README says it was tested on a real FM-1 and SMK-37 Pro, not yet on an Elite.
+  - [Site](https://4t59m4f784-creator.github.io/AMBER37/) — Installer, simulator, librarian and manual.
+  - [Code](https://github.com/4t59m4f784-creator/AMBER37) — Source repository and releases.
+- **Luxman's FM1-LA and FM1-XA** — GPL-3.0 forks of FM1-GM (Italian READMEs): FM1-LA is a D-50-style LA synth, FM1-XA adds analog-style mono parts in the manner of the JD-XA. No releases: built from source (FM1-XA also carries an update zip). The FM1-LA status note says it passes in the simulator but has not been tried on a real FM-1. **AI-assisted** (FM1-XA's README shows "Powered by Claude").
+  - [FM1-LA](https://github.com/Luxman69/FM1_LA) — Source repository.
+  - [FM1-XA](https://github.com/Luxman69/FM1_XA) — Source repository.
 
 ## Preset Packs
 
