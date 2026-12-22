@@ -2236,6 +2236,9 @@
 - [ALEA](https://github.com/jaak-stjaaques/Alea) — GPL-3.0 stochastic synth after Iannis Xenakis: each wave cycle is a few points that take random steps, with a cloud arpeggiator and a Markov sequencer that improvises on what you recorded. `.fwsc` and checksums in the releases, with SMK-37, SMK-37 Elite and MKE builds; the README says it was tested on a real FM-1.
 - [cammy-fm1](https://github.com/garyburton/cammy-fm1) — Generative MIDI controller firmware built on fm1-base: two square-wave LFOs sum into a voltage that is quantised to a scale and sent as USB-MIDI notes, or played by one internal voice. No licence and no release.
 - [FM1-UNBRICK](https://github.com/xSH1KUx/FM1-UNBRICK) — MIT recovery guide (English and Russian) for a black screen after a failed update: cable and USB-mode checks first, then an experimental ESP8266 adapter to enter download mode, with backup and stock restore. The author reports one FM-1 recovered this way.
+- **Bebux** — GPL-3.0 firmware for writing whole songs on the device: five tracks, sections and an arrangement of up to 16 blocks, recording into layers and step editing with chance, ratchet and conditions. In progress: it runs in the simulator and browser emulator, testing on the FM-1 is next; no release.
+  - [Site](https://4riadnabk.github.io/bebux/) — Browser emulator.
+  - [Code](https://github.com/4riadnabk/bebux) — Source repository (English and Spanish README).
 
 ## Preset Packs
 
