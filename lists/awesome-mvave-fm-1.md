@@ -1465,6 +1465,7 @@
 - [Entropy Helios](https://github.com/behn1220/entropy-helios) — MPL-2.0 standalone dual-core eight-voice ambient drone and microtonal synth firmware (beta `.fwsc` and web flasher in the releases; the README already describes a newer beta).
 - [RDPNO](https://github.com/R-Jeb/rdpno-fm1) — GPL-3.0 experimental port of rdpiano's emulation of Roland's SA pianos (MKS-20, MK-80 Rhodes) to the FM-1 on Dinghy, with a [site](https://r-jeb.github.io/rdpno-fm1/) for installing and editing. The firmware holds no Roland data: you load your own ROM dumps from the browser, and a firmware update clears them. The release tag has no downloadable files; **AI-assisted** (commit history includes Claude co-authored commits).
 - [BOURDON](https://github.com/kevinsint/bourdon) — GPL-3.0 drone instrument firmware (`.fwsc`), also on The Firmware Hub for browser install. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Macro Craft](https://github.com/kevinsint/macro-craft) — GPL-3.0 [web page](https://kevinsint.live/apps/macro-craft/) to design BOURDON's macro knobs (many parameters on one knob), hear them with the firmware's own engine and export the design as JSON.
 - [Melisma](https://github.com/joelio/melisma-fm1) — GPL-3.0 "four-piece band you sit in with" firmware by Merlin Engines (`.fwsc` with checksums). **AI-assisted** (commit history includes Claude co-authored commits).
 - [Tinsel](https://github.com/joelio/tinsel-fm1) — GPL-3.0 Christmas music toys and games for all ages (a tree with a bauble per key, carol book, catch game, advent calendar) built on Dinghy. No release; **AI-assisted** (commit history includes Claude co-authored commits).
 - [JUNIPER FM-1](https://github.com/fergroan-sketch/juniper-fm1) — MPL-2.0 six-voice Juno-106-inspired polysynth (`.fwsc`, 128 patches) on fm1-base, written from the Juno-106's published design with no Roland code. **AI-assisted** (commit history includes Claude co-authored commits).
@@ -2221,10 +2222,20 @@
 - **Flare** — GPL-3.0 Elektron-style 8-track drum machine and groovebox, sibling to Crescent: parameter locks on up to 128 steps, 18 track machines, send effects and a master bus. An early development preview with no release.
   - [Site](https://dr-saff.github.io/flare/install-dev/) — Development web installer.
   - [Code](https://github.com/dr-saff/flare) — Source repository.
-- [Dusk & Dawn](https://github.com/Xuneza/nocturne-fm1) — MPL-2.0 dark ambient generative firmware by Xuneza (repository `nocturne-fm1`): six-digit seeds build a sound and visual world, with 12 curated realms, four procedural layers, shimmer reverb and tape echo. `.fwsc` and checksums in the releases; install at your own risk and back up first.
+- **Dusk & Dawn** — MPL-2.0 dark ambient seed synth by Xuneza: six-digit seeds build a sound and visual world, with 12 realms, 24 original synthesis engines (no samples), shimmer reverb, tape echo and controllable time. `.fwsc` and checksums in the releases; back up your projects and presets first.
+  - [Site](https://xuneza.github.io/dusk-and-dawn-fm1/) — Browser version and web flasher.
+  - [Code](https://github.com/Xuneza/dusk-and-dawn-fm1) — Source repository and releases.
 - **KLINKTALS** — MPL-2.0 ear-training firmware (Dutch): the FM-1 plays a note, hook, bass line or chord and you play it back, in 38 lessons. The same repository builds CHORDER (chord recognition from USB audio) and PARTITUUR (draws what you play on a pen plotter). No release: built versions are published on the site. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Site](https://simonvanherweghe.github.io/fm1/) — Installer and emulator.
   - [Code](https://github.com/SimonVanherweghe/fm1) — Source repository.
+- **LOCAL** — GPL-3.0 generative synth by Aaron Grando (Gjelly): a band that picks up your rhythm and replies, with four places of nine instruments each, five animated views and a small music model running on the FM-1. `.fwsc` in the 1.0 release. It needs JamesOS 1.0.1 first, and the README warns that installing JamesOS from M-VAVE V16 clears all twelve project slots.
+  - [Site](https://gjelly.com/LOCAL) — Installer, browser version and guide.
+  - [Code](https://github.com/aarongrando/LOCAL) — Source repository and releases.
+- [HAKKE 2.0](https://github.com/alienblood6667-dotcom/hakke-2.0) — MPL-2.0 gabber, hardcore and techno groovebox (Mad Noise's version of Daniel Zeug's HAKKE; Spanish repository description): ten parts, eight songs of four sections, performance and master effects, every sound synthesized. Installed from The Firmware Hub; back up first, as it cannot read other firmwares' projects. No release.
+- [Pocket](https://github.com/chalybion37/fm1-pocket) — MPL-2.0 generative drum machine by chalybion37: six original kits, styles that build and return on their own, 27 live effects and drum pads. `.fwsc` in the releases; flash with M-Flasher after a full backup.
+- [ALEA](https://github.com/jaak-stjaaques/Alea) — GPL-3.0 stochastic synth after Iannis Xenakis: each wave cycle is a few points that take random steps, with a cloud arpeggiator and a Markov sequencer that improvises on what you recorded. `.fwsc` and checksums in the releases, with SMK-37, SMK-37 Elite and MKE builds; the README says it was tested on a real FM-1.
+- [cammy-fm1](https://github.com/garyburton/cammy-fm1) — Generative MIDI controller firmware built on fm1-base: two square-wave LFOs sum into a voltage that is quantised to a scale and sent as USB-MIDI notes, or played by one internal voice. No licence and no release.
+- [FM1-UNBRICK](https://github.com/xSH1KUx/FM1-UNBRICK) — MIT recovery guide (English and Russian) for a black screen after a failed update: cable and USB-mode checks first, then an experimental ESP8266 adapter to enter download mode, with backup and stock restore. The author reports one FM-1 recovered this way.
 
 ## Preset Packs
 
