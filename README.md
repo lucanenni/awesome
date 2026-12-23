@@ -16,7 +16,7 @@ Each device has its own list with official downloads/manuals, unofficial editors
   - [NANOCORE, MOSAIC and TPE-S10](lists/awesome-livtra-nanocore.md) — Multi-effects with editors, tools and custom firmware
   - [RESONA BOX](lists/awesome-livtra-resona-box.md) — Open amp and cab pedal: SDK, Sound Modules and Box Apps
 - [Melofty Axom Max](lists/awesome-melofty-axom-max.md) — Floorboard hybrid processor: amp modeler, effects, guitar synth and audio interface
-- [MOOER Prime M2](lists/awesome-mooer-prime-m2.md)
+- [MOOER Prime M2](lists/awesome-mooer-prime-m2.md) — no longer maintained
 - [Roger Linn AdrenaLinn III](lists/awesome-roger-linn-adrenalinn-iii.md) — Beat-synced guitar effects processor with amp modeling and a built-in drum machine
 - [Sonicake Pocket Master](lists/awesome-sonicake-pocket-master.md) — Pocket-size amp/effects modeler with NAM and IR support
 - [Tech 21 Fly Rig RK5 v2](lists/awesome-tech21-flyrig-rk5-v2.md) — Richie Kotzen signature all-analog pedalboard-in-a-box

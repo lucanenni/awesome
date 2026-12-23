@@ -2,6 +2,8 @@
 
 > A curated list of official and community resources for MOOER Prime M2.
 
+> **No longer maintained:** this list is not updated any more; links and information may be out of date.
+
 ## Contents
 
 - [Official](#official)
