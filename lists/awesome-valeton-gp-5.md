@@ -75,6 +75,9 @@ Unofficial and unsupported: back up your presets and read each project's flashin
 - [PedalChat](https://github.com/francescorizzo-cyber/patchpilot) — Chat-based AI editor for Zoom, Boss, Valeton and NUX pedals on Android, Windows, macOS and Linux. The README lists the GP-5 among pedals still to be tested; the pedals it says were tested on real hardware are Zoom models. Licence not detected. [Site](https://francescorizzo-cyber.github.io/patchpilot/).
 - [Control Touch updater](https://github.com/giaikkigt/control-touch-atualizador) — Portuguese-language site with a browser (Web Serial) updater for Control Touch ESP32 touch screens made for the Nano Cortex and the GP-5; firmware files and manuals are in the repository. **AI-assisted** (commit history includes Claude co-authored commits). [Site](https://controltouchbr.com.br).
 - [Valeton Suite Wine patcher](https://github.com/ivaniacono/valeton-suite-patcher) — Python patcher that runs the Windows Valeton Suite under Wine on Linux. The README says firmware upgrades have not been tested under Wine and could brick the pedal, so avoid them there.
+- **PedalCue** — MIT Android app (8 or newer) for playing live: switches GP-5 presets by song part over Bluetooth or USB, with tone editor, tuner and NAM captures converted on the phone. Preset switching works on stock firmware; live tone editing, storage and captures need the open firmware, a patch on Frost (`.bin` in the releases). The author notes not every feature has been checked on real hardware. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://asmodeliy.github.io/pedalcue/) — Project page and browser demo with a simulated pedal.
+  - [Code](https://github.com/asmodeliy/pedalcue) — Source and [releases](https://github.com/asmodeliy/pedalcue/releases) (APK).
 
 ## Controllers and Hardware
 

@@ -740,6 +740,9 @@
   - [SAMPLA](https://danzaimusic.com/firmware/sampla/) — 16-pad sampler with sequencer
   - [STEPPA](https://danzaimusic.com/firmware/steppa/) — genre-song groovebox
   - [SUPER16](https://danzaimusic.com/firmware/super16/) — 16-bit console sounds
+- **G1** — MIT experimental firmware (Spanish documentation), a fork of h1 adding an optional FreeRTOS base, a Forth layer and its own G1FS file system with projects and replaceable sounds. No packaged release: you build the `.fwsc` yourself, and h1's install instructions do not apply to it.
+  - [Code](https://github.com/salva/fm1-g1) — Firmware source.
+  - [G1 Companion](https://github.com/salva/fm1-g1-companion) — Desktop and mobile app to back up, edit, export and update G1 over USB MIDI. No licence declared.
 
 ## Contributing
 

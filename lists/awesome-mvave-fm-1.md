@@ -150,6 +150,7 @@ Custom firmware and tools are split by category:
   - [Code](https://github.com/pingywon/fm1-easy-guide) — Source repository.
 - [altstrument](https://altstrument.org/devices/m-vave-fm-1) — Third-party directory of alternative firmware and tools for music hardware (about 900 firmwares across 200+ devices); its FM-1 page tracks versions and releases of most projects listed here, and it also has pages for the [SMK-37](https://altstrument.org/devices/m-vave-smk-37) and [Chocolate](https://altstrument.org/devices/m-vave-chocolate).
 - [Awesome FM-1 (firmware directory)](https://ekim-pl.github.io/awesome-fm1/) — Community directory of FM-1 firmware with publisher download links, repositories, release information and compatibility evidence, a companion to FM-1 Flasher for Android; contributions from authors welcome. [Source](https://github.com/ekim-pl/awesome-fm1).
+- [Carnet FM-1](https://github.com/kxrz/carnet-fm1) — French log of one owner's firmware trials, backups and notes on the newer flash chip. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
 
 ## Notes
 

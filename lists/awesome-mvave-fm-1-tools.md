@@ -245,6 +245,10 @@
 - [SwapNation](https://github.com/brotschuh/swapnation) — Stand-alone firmware swap and rescue station (Raspberry Pi Pico, SD card, OLED, 3D-printed case): flashes `.fwsc` packages from an SD card with three keys and no computer, checks a package and the flash chip before flashing, restores the 128 factory voices (beta) and power-cycles an FM-1 stuck on USB; the README lists flashing as tested on hardware and backup and restore as beta. Firmware files are not included. Build files and a `.uf2` in the releases.
 - [FM1-UNBRICK](https://github.com/xSH1KUx/FM1-UNBRICK) — MIT recovery guide (English and Russian) for a black screen after a failed update: cable and USB-mode checks first, then an experimental ESP8266 adapter to enter download mode, with backup and stock restore. The author reports one FM-1 recovered this way.
 - [FM-1 Flip KOM Edition](https://github.com/fragmentalabs/fm1-flip-kom) — GPL-3.0. Flip KOM Edition with English, Spanish and Chinese display languages; pre-release. Downloads in the releases.
+- **SubFM-1** — GPL-3.0 firmware hub and browser flasher where each app builds on the same SubCore base; the first release is TWOOP, a two-operator FM synth (beta). The README says the repository is young.
+  - [Site](https://subsubl.github.io/SubFM-1/) — Catalog and web flasher.
+  - [Code](https://github.com/subsubl/SubFM-1) — Source and [releases](https://github.com/subsubl/SubFM-1/releases).
+- [fm1-firmware-review](https://github.com/lucasegea/fm1-firmware-review) — MIT web service (report in Spanish) that researches whether an FM-1 firmware looks safe to install, using your own DeepSeek API key; its verdict is a source check, not a test on hardware, and no hosted instance is linked. **AI-assisted** (commit history includes Claude co-authored commits).
 
 ## Contributing
 
