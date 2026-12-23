@@ -73,6 +73,7 @@
 - [Pedal Player](https://timeipert.github.io/pedal-player/) — Setlist player for live performance (web app and Android APK, which makes Spotify the default music source) that plays a fixed list of audio files on the phone and is operated by a Bluetooth foot pedal in keyboard mode, such as the Chocolate, with an automatic Bluetooth LE reconnect on Android ([source](https://github.com/timeipert/pedal-player); no licence declared). The author lists a real Chocolate as not checked yet. AI-assisted (Claude commits).
 - [namzero-lite](https://github.com/raffaeleguidi/namzero-lite) — Italian-language realtime guitar engine for the Raspberry Pi Zero 2W (NAM lite models, fixed-slot chain, web UI, `.deb` releases) that can be footswitched by a Chocolate through a separate BLE MIDI bridge. No licence declared.
 - [Pedal Intro Player](https://github.com/rodo1985/m-vave-chocolate-intro-player) — MIT installable web app that fires up to four intros or backing tracks from a Chocolate in keyboard mode.
+- [Midi Lab](https://tim3aa.github.io/midi-lab/) — MIT Portuguese-language web configurator and research notes for the Chocolate Plus (firmware 142) and Tank Pro: switch editor, MIDI Learn on the host, live monitor. The project also mentions its own unofficial firmware packages; flash at your own risk ([source](https://github.com/tim3aa/midi-lab)).
 
 ## Reverse Engineering
 
@@ -90,6 +91,8 @@
 - [Raspberry Pi as MIDI host for a Bluetooth MIDI controller (Gist)](https://gist.github.com/pthrrr/7e6d40f720b1a1ebd9618dc95c08bc65) — Making a Bluetooth MIDI controller such as the Chocolate drive a USB MIDI device through a Raspberry Pi.
 - [GP-5 Bridge to M-Vave Chocolate](https://marclloyd0207-dev.github.io/gp5-bridge/) — Web page that passes the Chocolate's switch presses to a Valeton GP-5 over Bluetooth or USB while it stays open on a phone or computer ([source](https://github.com/marclloyd0207-dev/gp5-bridge), one HTML file, no licence). **AI-assisted** (commit history includes Claude co-authored commits).
 - [Chocolate Live Looper](https://github.com/C0nstvntinZ/Chocolate-Live-Looper) — Ableton Live control surface for the Chocolate Plus (Russian docs): two pedal groups for clip launching and the Looper, with a CubeSuite profile and a test set. The author says importing the profile and playback in Live still need checking on hardware. Free for musicians; selling the script or presets needs permission.
+- [nano-ipad-controller](https://github.com/jjlbpaiva/nano-ipad-controller) — MIT Portuguese-language web app for iPad that turns the Chocolate into a Bluetooth footswitch for the Neural DSP Nano Cortex. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FX-Kit](https://github.com/somotechsrl/FX-Kit) — GPL-3.0 offline guitar kit for Linux and Windows 11 (Italian) that uses a USB Chocolate as controller and can write and restore its profile (not the Chocolate Plus or Bluetooth). **AI-assisted** (commit history includes Claude co-authored commits).
 
 ## Notes
 

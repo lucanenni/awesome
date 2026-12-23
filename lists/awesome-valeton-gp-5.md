@@ -78,6 +78,7 @@ Unofficial and unsupported: back up your presets and read each project's flashin
 - **PedalCue** — MIT Android app (8 or newer) for playing live: switches GP-5 presets by song part over Bluetooth or USB, with tone editor, tuner and NAM captures converted on the phone. Preset switching works on stock firmware; live tone editing, storage and captures need the open firmware, a patch on Frost (`.bin` in the releases). The author notes not every feature has been checked on real hardware. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Site](https://asmodeliy.github.io/pedalcue/) — Project page and browser demo with a simulated pedal.
   - [Code](https://github.com/asmodeliy/pedalcue) — Source and [releases](https://github.com/asmodeliy/pedalcue/releases) (APK).
+- [GP-5 / GP-50 Editor (rvalladares)](https://rvalladares.com/gp5/gpeditor/) — Unofficial web editor over Web Bluetooth, the base for other editors such as GP Editor Offline.
 
 ## Controllers and Hardware
 

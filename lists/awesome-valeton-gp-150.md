@@ -41,6 +41,8 @@
 - [Valeton Unlocker](https://github.com/flameshikari/valeton-unlocker) — MIT web app ([site](https://vu.hexed.pw); Chromium, USB or Bluetooth MIDI) that changes the menu language of supported pedals directly, replacing the earlier Valeton Suite English Patch (the same repository, renamed); the README lists only the GP-5 as tested, so check support before using it on a GP-150.
 - [valeton-gp150-english](https://github.com/Swadesh1997/valeton-gp150-english) — MIT script that builds an English-menu firmware for Chinese-market GP-150 units from the English text already inside Valeton's V1.1.1 firmware. **Experimental and not yet confirmed on hardware** (the author asks for reports); modified firmware can brick the pedal and void the warranty, so follow `FLASHING.md` and use at your own risk; **AI-assisted** (commit history includes Claude co-authored commits).
 - [Tonebank](https://github.com/fauxparse/tonebank) — Local web app that asks an AI client for GP-150 tones by song or album and lets you edit and save them, with a [read-only public library](https://fauxpar.se/tonebank/). No licence declared.
+- [VFX Firmware Effects Extractor](https://ricardojlrufino.github.io/vfx-firmware-effects-extractor/) — GPL-3.0 browser tool that extracts the factory effects and cabinets from GP-150 and GP-180 firmware as `.vfx` files ([source](https://github.com/ricardojlrufino/vfx-firmware-effects-extractor)).
+- [ToneFX VFX Effects SDK](https://github.com/ricardojlrufino/tonefx-vfx-effects-sdk) — MIT kit to write effects in C and build them for the GP-150, GP-180 and other pedals, with publishing on [ToneFX Hub](https://tonefx-hub.com/). Alpha; loading effects needs unofficial firmware, which can brick the pedal and voids the warranty.
 
 ## NAM and TONE3000
 
