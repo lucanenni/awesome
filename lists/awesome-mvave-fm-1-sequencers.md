@@ -1,0 +1,320 @@
+# Awesome M-VAVE FM-1: Sequencers, samplers, effects and MIDI
+
+> Sequencers, trackers, samplers, loopers, effects, audio routers and MIDI controller firmware. Part of the [Awesome M-VAVE FM-1](awesome-mvave-fm-1.md) list.
+
+- **Melodee (Tess)** — Experimental GPL-3.0 generative-sequencing fork of Melodee (the repository is now named Tessera, the testbed for a standalone generative firmware), with a web installer, web editor, and browser simulator.
+  - [Site](https://rastapopolix.github.io/tessera/) — Project page, installer, and editor.
+  - [Code](https://github.com/Rastapopolix/tessera) — Source repository.
+- **VIRGO (Mario Texture)** — GPL-3.0 gravitational-wave synthesizer firmware (Italian interface, with an English README): every note is a black-hole merger (inspiral chirp, merge, ring-down) over four real detections at once, with a tunable "detector" and a long shimmer reverb; `.fwsc` (plain and Bluetooth builds) plus a browser editor in the releases. Written with the help of Claude (Anthropic), according to the README.
+  - [Code](https://github.com/mongio/virgo-fm1) — Source repository and [releases](https://github.com/mongio/virgo-fm1/releases/tag/v0.5.1).
+- **David Pryan's six sequencer firmwares** — MPL-2.0 family built on fm1-base from a survey of sequencer archetypes, each making its own sound and sending MIDI. All six say they are untested on hardware, have no releases, and are built from source with `build.sh`.
+  - [CANON-4](https://github.com/davidpryan/canon-4) — One phrase, four playheads (multi-playhead).
+  - [TERRACE-8](https://github.com/davidpryan/terrace-8) — Stages that last: pulses, gates, ratchets and slides.
+  - [REGENT-4](https://github.com/davidpryan/regent-4) — Play chords and four parts follow them.
+  - [SPOOL-4](https://github.com/davidpryan/spool-4) — Four loops you record by playing.
+  - [MYCEL-8](https://github.com/davidpryan/mycel-8) — Eight generative parts: Euclidean rhythms and a Turing-style pitch generator.
+  - [LEDGER-4](https://github.com/davidpryan/ledger-4) — Tracker with song, chain, phrase and commands.
+- **AISLING FX-1** — GPL-3.0 effects-box firmware: AISLING with its voices removed, so the FM-1 becomes a USB audio device (44.1 kHz, 16-bit, stereo, no driver) that runs your computer's sound through AISLING's filter, echo and plate reverb and sends it out of the 3.5 mm socket and back up the cable. Tried on one FM-1 with a Mac; latency, long sessions, newer units and other computers are untested. A save replaces what other AISLING-family firmwares stored.
+  - [Code](https://github.com/stephencummins/fx1-aisling) — Source repository, [manual](https://github.com/stephencummins/fx1-aisling/blob/main/docs/FX1.md) and [release](https://github.com/stephencummins/fx1-aisling/releases/tag/v1.0) (`.fwsc`).
+- **Beiwagen** — GPL-3.0 firmware that makes the FM-1 a USB sidecar for the teenage engineering OP-1 Field: the core is tested on an FM-1 with an OP-1 Field (firmware 1.7.3), while the effects on the chosen track are built but not yet tested on an FM-1. The repository carries a `CLAUDE.md`, so it looks AI-assisted.
+  - [Code](https://github.com/DPangerl/fm1-audiobase-forks) — Source repository (renamed from beiwagen).
+- **Fernbedienung** — GPL-3.0 firmware that turns the FM-1 into a hardware controller for the iPad/iPhone app Steckfeld SF1. It installs from [The Firmware Hub](https://thefirmwarehub.com/) over M-VAVE's firmware or another community one. The repository carries a `CLAUDE.md`, so it looks AI-assisted.
+  - [Code](https://github.com/DPangerl/fernbedienung) — Source and [releases](https://github.com/DPangerl/fernbedienung/releases) (`.fwsc`).
+- [Ferrum (FM1 Tape Loop)](https://github.com/mikeeteevee/ferrum) — Unlicensed firmware concept: a live tape-loop instrument (dubbed pad hits and synth notes replayed with pitch bend, rewind, wow and flutter, a cassette animation), tested on a PC only. The device glue has never been compiled with the JieLi toolchain or run on hardware.
+- [keySTEP ONE](https://github.com/dzwerg/keystep-one) — MPL-2.0 community beta (not an official M-VAVE release; flash at your own risk and back up first): an alternative controller, MIDI router and four-track pattern/song/album arranger with USB and BLE MIDI, built on CTL-1 and fm1-base. The author tested the album-once stop on hardware; `.fwsc` in the [releases](https://github.com/dzwerg/keystep-one/releases).
+- [Vapor Loop](https://github.com/execode765/vapor-loop) — GPL-3.0 melodic-looper firmware (0.12.x) in which generated ideas disappear unless you capture them (Sine, FM Glass, Virtual Analog and Karplus–Strong lead engines); developed with AI assistance and documented hardware testing, with an AI attribution file. No releases are published, so it is built from source.
+- **CTL-1** — Charles Vestal's firmware that turns the FM-1 into a MIDI controller: keys in any scale with chords under the black keys, four banks of knob controllers, an arpeggiator, and a four-track Euclidean drum sequencer, with the FM-1's own General MIDI sounds so it also works standalone. Try it in the browser without hardware.
+  - [Site](https://charlesvestal.github.io/fm1-ctl/) — Project page and emulator.
+  - [Code](https://github.com/charlesvestal/fm1-ctl) — Source repository.
+- **FM-1 MIDI Processor** — Stand-alone MIDI processor firmware: monitor, per-port channel and message filters, note/CC/program remaps, event triggers, knob CCs, live keys, clock monitor and 16 patches, all without a computer (TRS MIDI IN and USB to USB MIDI OUT). Built reproducibly by GitHub Actions. No licence declared; check before reuse.
+  - [Site](https://midihax.github.io/fm1-midi-processor/html/) — Help guide, with a browser flasher at `/flash.html` (desktop Chrome or Edge).
+  - [Code](https://github.com/MidiHax/fm1-midi-processor) — Source repository and releases.
+- **ECHOFIELD** — Granular sampler firmware: a few seconds of any sound become clouds, sparkles, tape loops and swells, rendered on both cores, with a companion app, browser emulator and flasher; follows MIDI clock. Code is MIT with MPL-2.0 files from fm1-base and CC0 factory sounds (see LICENSING.md).
+  - [Site](https://philip-bos.github.io/echofield-fm1/) — Project page with emulator, flasher and companion app.
+  - [Code](https://github.com/Philip-Bos/echofield-fm1) — Source repository and releases.
+  - [Code (SMK-37 port)](https://github.com/Philip-Bos/echofield-smk37) — Port for the SMK-37 Pro / Elite, not yet tested on an SMK-37 (see the SMK-37 list).
+- **Veffbox** — GPL-3.0 resampling sound-design instrument: pick a source (OP4 FM, analog, drums, or a resample as sampler, granular or chop), modulate with 6 LFOs and 3 envelopes, stack up to 8 effects, then RESAMPLE; every resample keeps its recipe in a 64-sound bank with bit-exact rebuild. Not yet: four tracks at once, resamples longer than 1.67 s.
+  - [Site](https://galfaroth.github.io/veffbox/) — Project page.
+  - [Code](https://github.com/galfaroth/veffbox) — Source repository and releases.
+- **RELAY-16** — MPL-2.0 sequencer-first firmware for the FM-1 and SMK-37: makes no sound of its own, sixteen tracks play other instruments (another FM-1 running LOOM-8, a hardware synth, a DAW) over USB, Bluetooth MIDI and, on the SMK-37, the TRS jack. Untested on hardware per its README: keep the stock firmware and M-UPGRADE at hand. Not the same project as FM-1 Relay.
+  - [Site](https://davidpryan.github.io/fm1-relay/) — Web installer for each unit, manual and in-browser firmware.
+  - [Code](https://github.com/davidpryan/fm1-relay) — Source repository and releases.
+- **ANATOMIX VOXINATOR** — MPL-2.0 vocal-processing instrument: a USB microphone in, a pitch-corrected, harmonised, formant-shifted and effected voice out, with a screen showing a reacting cross-section of head and throat. Not yet verified on silicon: the USB microphone capture is tested only against the platform's model and needs a powered hub (the FM-1's USB port drives no VBUS); depends on an open pull request to fm1-base.
+  - [Code](https://github.com/profikid/fm1-anatomix-voxinator) — Source repository.
+- [Agent Deck](https://github.com/kevinelliott/fm-1-agent-deck) — Experimental firmware plus host daemon that turns the FM-1 into a control surface for CLI coding agents (Claude Code, Codex and others): agent states on the key LEDs and screen, blocked agents blink, approve/deny/interrupt from the device (tmux and Herdr backends). Never flashed on hardware yet (the author's unit arrives around December 2026); no licence declared.
+- [fm1-audio-router](https://github.com/maxravedj/fm1-audio-router) — MPL-2.0 firmware (`.fwsc` in the releases) that turns the FM-1 into a 2-in/2-out 16-bit/44.1 kHz USB audio interface and Bluetooth audio receiver (AAC) with a mixer, a five-band parametric EQ with eight presets, a peak limiter and three visualisers; needs m-bootloader flashed with M-Flasher first.
+- **Stamp Composer FM-1 (MPFM1)** — MIT Mario Paint-style composer: 31 stamps on one polyphonic engine, eight layers, a scrolling staff and a song book. Development preview: untested on a physical FM-1, and the Mario Paint sound pack is Nintendo's (a swappable asset pack).
+  - [Site](https://michaelaperry.github.io/MPFM1/) — Project page, browser emulator, installer and manual.
+  - [Code](https://github.com/MichaelAPerry/MPFM1) — Source repository and beta release.
+- **dumbmidi** — GPL-3.0 simple MIDI-controller firmware built with the foma toolkit (keys, octave, USB-MIDI and clock); single commit, and the README is still foma's.
+  - [Code](https://github.com/konsumer/dumbmidi) — Source repository.
+- **Mighty Arp** — MPL-2.0 chance-arpeggiator firmware: 4-op FM and subtractive hybrid with 64 sounds, 32-step sequencer, chords with strum, swing, chorus, ping-pong delay, shimmer reverb and 16 user presets, MIDI and clock in and out.
+  - [Site](https://nickculbertson.github.io/FM1-Mighty-Arp/) — Browser emulator, installer and manual.
+  - [Code](https://github.com/NickCulbertson/FM1-Mighty-Arp) — Source repository and releases.
+- **GRANA** — GPL-3.0 granular sample player in the spirit of the MicroGranny 2 (tested on a real FM-1): four sample layers played by a cloud of grains, lo-fi effects, arpeggiator, sequencer, 64 named presets and a browser editor that loads your own samples and installs the firmware (a Bluetooth build is also provided). The interface is in Italian; the README explains the names.
+  - [Code](https://github.com/mongio/grana-fm1) — Source repository, `.fwsc` releases and editor.
+- **FM1-TRAX** — GPL-3.0 firmware (in development, tested on a real FM-1) that turns the FM-1 into a Sega Mega Drive / Genesis music tracker: emulates the YM2612 (six FM channels) and the SN76489 PSG, with a Deflemask/Furnace-style pattern tracker played from the FM-1's keys and knobs; formerly FM1-DRIVE. The site has an emulator and an installer, plus a desktop editor that imports Mega Drive VGMs and exports VGM and WAV.
+  - [Site](https://jartificer.github.io/fm1-trax/) — Emulator, installer and editor.
+  - [Code](https://github.com/jartificer/fm1-trax) — Source repository.
+- [FM1-CPC-Tracker](https://github.com/CPC-CrackY/FM1-CPC) — GPL-3.0 experimental firmware (`.fwsc` in the releases, derived from FM1-TRAX) that emulates the YM2149F / AY-3-8910 sound chip of the Amstrad CPC, Atari ST and ZX Spectrum 128K, with an Arkos Tracker 3-style pattern tracker played from the FM-1's keys and knobs; songs export to YM6 and convert to Arkos Tracker 3. Tutorials in English, Spanish and French. **The author states it has not been tried on a real FM-1 yet** (tested only in a host simulator); no warranty, back up first.
+- **CHIPTRACK** — Five-track chiptune tracker by Serëja (`.fwsc`, source zip, English and Russian PDF guides and SHA256SUMS in the releases): notes, phrases and chains, ADSR, scales, tables and a live arpeggiator, with original lead, arp and noise presets, two licensed 808/909 drum kits and a battery icon. The site has a browser instrument and an installer. GPL-3.0 with an additional linking permission; third-party parts keep their own terms (`THIRD_PARTY.md`).
+  - [Site](https://serejachip.github.io/CHIPTRACK/) — Browser instrument, guides and installer.
+  - [Code](https://github.com/SerejaChip/CHIPTRACK) — Source repository and releases.
+- [Harmodin](https://github.com/rod001-cmd/Harmodin) — GPL-3.0 chord sequencer and synth (public beta `.fwsc` in the releases, English and French guides): a chord grid, ChordGPT suggestions learned from a corpus of songs, a euclidean sequencer, arpeggiator and chord-following bass on three DX7 voices, 24 live PUNCH IN effects, 8 song memories with backup, USB audio and a Big Screen view. Built on foma; the README says it was written with Claude as a "vibecoding" project and warns of rough edges, so back up first.
+- [RUN4 Control](https://github.com/ha1dcre/run4-ctl) — GPL-3.0 FM-1 firmware that turns the FM-1 into a hardware controller for the RUN4 app on iPad and iPhone (parameters, transport and Tape waveform), installed from RUN4's own settings, with standalone Synth, AMB and DUB modes (SEL + HOME cycles them). The repo also has an MIT C99 controller SDK for building your own controller and an OP-1 Field adapter. Back up the FM-1 first; RUN4 itself is a separate app.
+- [M-VAVE-FM1-EOS](https://github.com/egavoille/M-VAVE-FM1-EOS) — GPL-3.0 firmware (English and French builds with SHA256SUMS) that turns the FM-1 into a command keypad for ETC Eos-family lighting consoles: its 27 keys, 14 buttons and 7 encoders are mapped from a web page (English, French, Spanish, German) and the screen shows the console command line. It sends MIDI over USB to a PC bridge that converts it to OSC, so changing a control needs no reflash. Windows scripts for install and bridge are included.
+- **gtredlink's Sillage, Sillon and Redoutable** — Three GPL-3.0 firmwares with a shared landing page and WebAssembly browser demos:
+  - [Site](https://gtredlink.github.io/) — Landing page, demos and downloads.
+  - [Sillage](https://github.com/gtredlink/sillage) — Generative ambient, lo-fi and cinematic firmware (`.fwsc` with SHA256SUMS): 56 "Worlds" picked with PRESETS, each with its own tempo, pads and drum kit. **AI-assisted** (`CLAUDE.md` in the repository).
+  - [Sillon](https://github.com/gtredlink/sillon) — Generative ambient, lo-fi and cinematic firmware (`.fwsc` with SHA256SUMS; also a local simulator and a [native browser demo](https://gtredlink.github.io/sillon-demo/)): 72 Worlds, 24 voices, 13 drum kits, five stems you can mute and a chord-locked bass line. The README says it was vibecoded with Gemini and steered by ear on a real FM-1. **AI-assisted** (also `CLAUDE.md` in the repository).
+  - [Redoutable](https://github.com/gtredlink/redoutable) — Work-in-progress "live coding by blocks" firmware inspired by Strudel, Sonic Pi and FoxDot (`.fwsc`), playable from the panel without a computer keyboard. **AI-assisted**: the README says it was vibecoded with Gemini.
+- **DJ-FM 1500** — MPL-2.0 firmware that turns the FM-1 into two DJ decks and a mixer: it plays the MP3s of a rekordbox USB drive with scrolling waveforms, beat grids, sync, loops, hot cues, a three-band EQ, filter and effects, and over Wi-Fi it announces itself as up to four Pro DJ Link players so lighting software follows its BPM and position. `.fwsc` in the releases. The README marks it "in development", working on the author's FM-1, with known limits (USB-drive audio can skip, MP3 only, no separate cue output). Not affiliated with Pioneer DJ / AlphaTheta. **AI-assisted** (Claude co-authored commits).
+  - [Site](https://dj-fm.app) — Project page.
+  - [Code](https://github.com/FranciscoOutonB/dj-fm-1500) — Source repository and releases.
+- **MediAdTor** — GPL-3.0 low-latency Bluetooth bridge: the FM-1 sits between a phone or tablet and your speakers, amplifier or USB sound card and passes the audio without a cable, aimed at music apps and DJing. beta `.fwsc` in the releases (German README too). The README calls it beta, says it runs on real FM-1s but that not every sound card and hub has been tried, and asks you to back up first. **AI-assisted**.
+  - [Site](https://adturntables.github.io/MediAdTor/) — Web installer.
+  - [Code](https://github.com/AdTurntables/MediAdTor) — Source repository and releases.
+- **SUM-1** — MPL-2.0 replacement firmware that turns the FM-1 into a pocket 4-input USB audio mixer (other FM-1s, USB microphones, webcams, headsets through a hub) played out of the 3.5 mm jack: per-input volume, pan and input strip, 16 white-key effects (filters, bit-crusher, overdrive, gate, tremolo, dub echo, reverb, compressor, phaser, stutter) plus Auto-Tune, a 4-voice choir and an anti-feedback effect for microphones, and a USB-MIDI tempo clock for other gear. `.fwsc` in the releases. The README calls it a working beta that runs on real FM-1 hardware with two live inputs on a 4-port hub; setups with three or four inputs and saving settings are still on its to-do list.
+  - [Code](https://github.com/grownseed/sum-1) — Source repository, Quick Start and User Guide.
+- **LUCID TAPE** — GPL-3.0 dream-tape sampler: six kits made from scratch, ten in-key instruments, and a 9-second 8-bit 22 kHz tape loop you record with REC and bend backwards, slower, faster, chopped, repeated or frozen, with a paper-collage face on the screen. The README says installing is at your own risk and that it runs on the newer FM-1s (flash chip `0xB36014`). No release.
+  - [Code](https://github.com/PonkFM/lucid-tape) — Source repository.
+- **ACRO-FM1** — GPL-3.0 generative sequencer firmware with standalone audio and an optional USB MIDI host output to an OP-Z (`.fwsc` in two variants, standard and USB host). The README shown is a copy of Felucca's own README and does not describe ACRO, and the project has no stated hardware test.
+  - [Code](https://github.com/geoligou-sys/ACRO-FM1) — Source repository and releases.
+- **AFTERGLOW** — MIT firmware that makes a ROLI Lightpad Block M play and glow like the NOISE app: four tracks with their own colours and macros, kits, echo and room, ROLI Studio's fourteen touch effects, Smart Chords and a three-layer arp, loops and sample banks. The README calls it "in development, not yet released". Needs the Lightpad. **AI-assisted** (Claude co-authored commits).
+  - [Code](https://github.com/ewlusky/afterglow) — Source repository.
+- **DCS-FM1** — GPL-3.0 project that turns an FM-1 into the auxiliary systems panel for DCS World's F/A-18C: custom firmware, an ESP32 switcher and a Windows mapper (portable zip and installer in the releases) talking over USB-MIDI SysEx. The Korean-language specification calls itself a design baseline "before hardware verification". **AI-assisted** (Claude co-authored commits).
+  - [Code](https://github.com/designloves2/DCS-FM1) — Source, specification and releases.
+- **PolyCarbon FM1** — MPL-2.0 firmware that turns the FM-1 into the controller of the PolyCarbon synth (a VST3 in the style of the Korg MS-20), to use with the Korg MS-20ic, derived from CTL-1. The Italian project notes say it is under construction and the first version is not compiled yet; the main README is still CTL-1's. No release. **AI-assisted** (Claude co-authored commits).
+  - [Code](https://github.com/ridertrackerpro/polycarbon-fm1) — Source repository.
+- **SEQOSC, HEMISPHERE and SINEFX** — GPL-3.0 firmwares by jaak-stjaaques, each with FM-1 and SMK-37 (Pro, Elite, MKE-P37) `.fwsc` builds and checksums: SEQOSC is a sequencer fast enough to be the oscillator, HEMISPHERE has two "minds" that answer what you play (a logic-driven mono voice and a dreaming one), SINEFX rolls a chain of fourteen random effects on a plain sine. Each README says "Tested on a real FM-1". **AI-assisted** (Claude co-authored commits).
+  - [SEQOSC](https://github.com/jaak-stjaaques/Seqosc) · [HEMISPHERE](https://github.com/jaak-stjaaques/Hemisphere) · [SINEFX](https://github.com/jaak-stjaaques/SineFx) — Source repositories and releases.
+- **flutter** — GPL-3.0 experimental tape-machine firmware that plays WAV loops from a USB stick (up to 64 on the rack, four tapes, dubs at slower tape speed); recording comes later. The README says it is a beta in early development, tested on a computer, and that the USB drive needs a USB-C OTG charge splitter or a powered hub. **AI-assisted** (Claude co-authored commits).
+  - [Site](https://substatica.github.io/flutter-fm1/) — Installer and manual.
+  - [Code](https://github.com/substatica/flutter-fm1) — Source repository and releases.
+- **FM1-xchord** — GPL-3.0 chord and scale MIDI controller: every key plays a chord (or a note in NOTES mode) over USB-MIDI and Bluetooth LE MIDI, with a 16-step sequencer and an optional preview sound; comes as standalone firmware (`.fwsc`) and as an add-on for fm1-dock. The README says it was tested on a real FM-1 and in the emulator, and that saves are written only on units with the original flash chip. **AI-assisted** (Claude co-authored commits).
+  - [Site](https://xrcstrecords.github.io/fm1-xchord/) — Manual, web installer and a browser try-out.
+  - [Code](https://github.com/xrcstrecords/fm1-xchord) — Source repository and releases.
+- [FMLOOP](https://github.com/ewlusky/fmloop-fm1) — MIT "chip band in a loop pedal" (`.fwsc`, also on The Firmware Hub): drums, bass, chords and lead as pixel creatures, loops that close on the bar, a band that plays progressions and improvises on your loops, song sections with fills and 16 punch-in effects. The README warns that installing PIKOVIBE erases a song FMLOOP saved. **AI-assisted** (Claude co-authored commits).
+- [PIKOVIBE](https://github.com/ewlusky/pikovibe-fm1) — MIT break machine "you play with a ghost", after the Pikocore XL (`.fwsc`, also on The Firmware Hub): nine kits with grooves and fills, 38 punch-in effects, a ghost that cuts and punches in time by dice, and a tape that grabs the last bars. Its app slot is the largest and erases songs other firmwares saved there. **AI-assisted** (Claude co-authored commits).
+- [ChordLooper Companion](https://github.com/zwettemaan/ChordLooperCompanion) — Modified M-VAVE FM1 Open (V14) firmware, under its GPLv3 licence with M-VAVE's linking exception, that lets the ChordLooper app use the FM-1's keys apart from its sound; General MIDI sounds and computer-free songs and setlists are planned. No release; you build it with the V14 SDK. Not made or endorsed by M-VAVE.
+- **PETAL** — GPL-3.0 firmware (installer zip per the README; no GitHub release at the time of writing) that makes the FM-1 an Ableton Live 12 controller over USB or Bluetooth MIDI: transport, the selected device's knobs with parameter names on screen, track and scene launch, key and tempo sync, plus chords, bass and drums on their own channels; needs a Remote Script in Live. AI-assisted.
+  - [Code](https://github.com/killerboof/petal-fm1) — Source, build and setup guide.
+- **FORMALFRED (fmfm)** — Generative sequencer firmware with four lanes (Euclidean rhythms, cellular automaton, ratchets, walks and chord sources), 199 sounds and a seven-look interface, built on the Dinghy codebase with its sequencing logic proved in Lean 4. The author states that nobody has listened to it on hardware yet; browser simulator and web installer on the site.
+  - [Site](https://mpancia.github.io/fmfm/) — Web installer and browser simulator.
+  - [Code](https://github.com/mpancia/fmfm) — Source repository.
+- [fm1-lofi-sampler](https://github.com/ferluht/fm1-lofi-sampler) — GPL-3.0 lo-fi sampler firmware (experimental; confirmed working on a real FM-1) storing 16 kHz mono 2-bit ADPCM samples, about 100 s per pack, with keyboard zones, envelopes, LFO, four send effects, an arpeggiator and a live loop sequencer. A one-file web editor (Chrome/Edge, in the releases) slices audio and uploads packs over USB or Bluetooth MIDI. Flashing replaces the device firmware; the author flags BLE speed and failure behaviour as unmeasured.
+- **MoonDAW** — "A tracker for you and your LLM": eight tracks, instruments you build yourself, three effects per step and songs stored as plain text files that an LLM can write; browser version and manual.
+  - [Site](https://moondaw.com/app/) — Browser app; the [manual](https://moondaw.com/manual.html) is online too.
+  - [Code](https://github.com/jaeggerr/moondaw-fm1) — Source repository.
+- [K-GLITCH](https://github.com/Guizmoh/K-Glitch) — Glitch machine and chaos generator forked from the KAWA tracker (six tracks, live FX page, 0.74 s stereo capture ring with loop/stutter/scratch/reverse/tape-stop gestures and an AUTO GLITCH toggle); source fork only, not built or validated on an FM-1 by the author.
+- **CHOPPAH** — Breakbeat chopper (fm1-base): a break cut into sixteen slices on the white keys, momentary effect pads on the black keys, a generator that rearranges the break as it plays, and ring modulator, hi-pass, flanger, degrader and DJ filter on the output; 0.10.
+  - [Site](https://profikid.github.io/fm1-break-choppah/) — Project page.
+  - [Code](https://github.com/profikid/fm1-break-choppah) — Source repository and `.fwsc` release.
+- **LOAF BREAKER** — MPL-2.0 hardcore, gabber and breakcore break chopper, built on CHOPPAH: a hardcore-oriented rework of its break slicing and effects, with a browser emulator, install page and manual. The repository carries a `CLAUDE.md`, so it looks AI-assisted.
+  - [Site](https://flexor-r.github.io/loaf-breaker/) — Project page, emulator, installer and manual.
+  - [Code](https://github.com/flexor-r/loaf-breaker) — Source repository and [releases](https://github.com/flexor-r/loaf-breaker/releases) (`.fwsc`).
+- **XMOD** — MOD/XM tracker: play, write and save FastTracker 2 and ProTracker songs on the FM-1 itself (up to 32 channels, ft2-clone replayer, Amiga panning and A500/LED filters), with a browser song manager that moves `.xm` and `.mod` files between the FM-1 and the computer.
+  - [Site](https://kotmorderca.github.io/XMOD/) — Project page and song manager.
+  - [Code](https://github.com/KotMorderca/XMOD) — Source repository.
+- [ARPHONY](https://github.com/ttreu/fm1-arphony) — Modal arpeggiator (FM1 Open based, beta): repeating single-note riffs over slowly moving modal chords with a bass note and up to two chord tones; browser installer and simulator in the releases.
+- **PT/FM (Pocket Tracker / Fusion Machine)** — ProTracker-style tracker firmware whose tracks play synth engines and samples side by side; includes an emulator, manual, editor and a MIDI controller mode. The author says it runs on the FM-1 and is being slimmed down to allow more voices.
+  - [Site](https://hitosu.github.io/ptfm/) — Installer, emulator, manual and editor.
+  - [Code](https://github.com/hitosu/ptfm) — Source repository.
+- [Beets](https://github.com/mattb/fm1-beets) — Sample slicer ported from Matt Biddulph's Norns app on fm1-base: each deck plays eight slices of a loop with repeat, skip, reverse, stutter and loop-switch probabilities; includes native and WebAssembly hosts, USB MIDI telemetry and a TouchOSC visualizer.
+- **GRIDLIGHT** — GPL-3.0 16x16 light-grid sequencer after the Yamaha Tenori-On, with 16 layers and the original's six play modes. Built on foma; documentation in French.
+  - [Site](https://pjac1810.github.io/gridlight/) — Project page and web installer.
+  - [Code](https://github.com/pjac1810/gridlight) — Source repository.
+- [Velo](https://github.com/charlesvestal/fm1-velocity) — Experimental firmware that reads velocity and aftertouch from the FM-1's rubber-dome keys with no hardware mods, by sampling two key rows with the chip's ADC and exploiting the falling resistance of the carbon pills.
+- **Ketch** — Tracker firmware in the LSDJ / picoTracker / M8 line, with song, chain, and phrase screens, instruments, effects, and a mixer; try it in the browser or install it.
+  - [Site](https://risseraka.github.io/fm1-tracker-ketch/) — Browser version and installer.
+  - [Code](https://github.com/risseraka/fm1-tracker-ketch) — Source repository.
+- **KAWA** — Free pocket tracker for chiptune and IDM (4-bit waves, pulse, noise, FM, sliced breakbeats, ratchets, stutter and glitch), documented in English, French, and Spanish.
+  - [Site](https://guizmoh.github.io/Kawa-Tracker-Fm1/) — Project page.
+  - [Code](https://github.com/Guizmoh/Kawa-Tracker-Fm1) — Source repository.
+- **OPLBend Tracker** — GPL-3.0 LSDJ-style tracker (song, chain, phrase, instrument, table) on an OPL3-style FM engine (18 voices, eight waveforms, not cycle-accurate), with circuit-bending FX, a drum machine, a looper, USB audio and AdLib Tracker II `.A2M` import/export. It also ships as a VST3 plugin for the Mac (Apple silicon).
+  - [Site](https://mazmusique.fr/oplbendtracker/) — Web installer and demo.
+  - [Code](https://github.com/AudrenThibault/OPLBend-Tracker) — Source repository and [releases](https://github.com/AudrenThibault/OPLBend-Tracker/releases).
+- [CRATE](https://github.com/zisonzishen/crate-fm1) — Slice and performance sampler firmware (GPL-3.0) built on the Felucca HAL.
+- **FM-1 Controller firmware** — [fm1-ctrl](https://johnskiller.github.io/fm1-ctrl/) turns the FM-1 into a hardware controller for web emulators (thin firmware plus a generic WebMIDI shim and JSON map convention; [source](https://github.com/johnskiller/fm1-ctrl)), and [trireme_fm1](https://github.com/ignis32/trireme_fm1) is a VIAL-compatible macro-keyboard firmware.
+- **FMDj** — LSDj (tracker) and DMGo! (drum machine) running in a Game Boy emulator inside the FM-1's firmware, using the FM-1's screen, keys, knobs, and sound; you bring your own ROMs.
+  - [Site](https://deadactive.github.io/FMDj/) — Project page.
+  - [Code](https://github.com/DeadActive/FMDj) — Source repository.
+- **LSDJ Burrito** (formerly the LSDj FM-1 installer) — Installer that puts your own copy of Little Sound Dj on the FM-1 using a GameDude-based firmware, now with Bluetooth and multi-game storage; no ROMs included. Its old project page (`dreamsofbacon.github.io/lsdj-fm1-installer`) is gone, so only the repositories are linked: [LSDJ Burrito](https://github.com/dreamsofbacon/lsdj-burrito), its [source](https://github.com/dreamsofbacon/lsdj-burrito-src), and the earlier [GameDude fork](https://github.com/dreamsofbacon/gamedude-fm1-lsdj) (GPL-3.0). A sibling of FMDj.
+- [LAUNCHPARTY](https://github.com/megagott/launchparty-fm1) — Experimental firmware combining playable synth sounds with interactive Novation Launchpad Pro MK3 lightshows, a sibling of MYCELIUM.
+- [FM2000](https://github.com/jukejutsu/fm2000) — Song maker after Music 2000 on the PlayStation: write short riffs, place them on a bar timeline, and build a whole track on the device, arrangement first.
+- [fel-tracker](https://github.com/tristanosuriani/fel-tracker) — Felucca-based firmware with a tracker interface.
+- **SEQ-4** — Four MIDI sequencers for the instruments around the FM-1, each on its own channel and USB port (64 channels in total) and in one of six modes (melody, chords, eight-track drums, or generative): a 16-step by 8-row pad grid with patterns, songs, LFOs, mod lanes, and Euclidean rhythms.
+  - [Site](https://devrvega.github.io/SEQ-4/) — Project page.
+  - [Code](https://github.com/devrvega/SEQ-4) — Source repository.
+- **BEETLE** — Open-source six-lane tracker (five synth tracks sharing eight voices plus a two-note-per-step drum track, 48 patterns, 12 project slots) by SikkenWorks, the author of ETCH.
+  - [Site](https://sikkenworks.github.io/BEETLE/) — Project page.
+  - [Code](https://github.com/SikkenWorks/BEETLE) — Source repository.
+- [SIDOU](https://github.com/dsablic/sidou) — C64 SID tracker-synth firmware with faithful SID emulation, a step sequencer with a tracker underneath, a live-play mode, `.sid` playback, and importers for GoatTracker and SID-Wizard songs.
+- **DriftSeq** — 16-track polymetric master MIDI sequencer: SQ-64-style step workflow with 16 polyphonic tracks, per-track loop lengths that run simultaneously, phase drift shown on screen, and built-in General MIDI monitoring.
+  - [Site](https://johnskiller.github.io/driftseq/) — Project page.
+  - [Code](https://github.com/johnskiller/driftseq) — Source repository.
+  - [Code (fm1-base port)](https://github.com/johnskiller/driftseq-fm1base) — MPL-2.0 port of DriftSeq on the fm1-base platform (felucca-bsp) with one-finger chords, a SCALE page and a GM/EAS synth; work in progress, with notes written mostly in Chinese.
+- [S1-FM](https://github.com/Qubestar/Saibertin-S-FM) — Experimental MIDI controller and hardware sequencer firmware, used as a development playground for Saibertin S1.
+- **Polly** — Pocket arranger inspired by the Yamaha QY70: a style plays a band of eight instruments steered by the chords you play, with songs made of sections, two melodies, and General MIDI sounds from Sonivox EAS (MIDI in works too, so it doubles as a General MIDI sound module); built on Felucca's platform layer.
+  - [Site](https://charlesvestal.github.io/fm1-polly/) — Project page.
+  - [Code](https://github.com/charlesvestal/fm1-polly) — Source repository.
+- **Felucca (per-track sequencer fork)** — Felucca fork exploring eight patterns and a sequencer per track.
+  - [Site](https://echoe.github.io/Felucca_seq_per_track/) — Installer page.
+  - [Code](https://github.com/echoe/Felucca_seq_per_track) — Source repository.
+- **PIGEON** — Free, open-source performance sampler firmware built on Felucca for chopping samples, playing drums, and sequencing beats live, in the spirit of the SP-404 and PO-33 KO.
+  - [Site](https://theshrimpblimp.com/pigeon/) — Project page.
+  - [Code](https://github.com/TheShrimpBlimp/pigeon) — Source repository.
+- **Glitchbox** — Broken, dirty performance firmware in the spirit of Year Zero: self-chopping resonant synths, bit-crushed leads and basses, crushed drums, and live stutter and crush effects, all synthesized with no samples.
+  - [Site](https://erikdevos.github.io/glitchbox/) — Project page.
+  - [Code](https://github.com/erikdevos/glitchbox) — Source repository.
+- **April OS** — Simple Felucca fork for sampling: 32 three-second sample slots, an eight-track sequencer, a sample and loop editor, and recording through a computer or iPhone microphone via its own page. Beta; the repository holds the page, not the firmware source.
+  - [Site](https://beashoko.github.io/april-os/) — Project page and installer.
+  - [Code](https://github.com/beashoko/april-os) — Page repository.
+- **WaveLoop FM-1** — Felucca played from an Arturia MiniLab 3: four track faders, knobs that follow the track, preset and engine browsing, a master DJ filter, and momentary effect pads.
+  - [Site](https://eli7vh.github.io/Felucca/) — Project page and installer.
+  - [Code](https://github.com/ELI7VH/Felucca) — Source repository.
+- [fm1-rocket-os](https://github.com/cmlarsen/fm1-rocket-os) — Work-in-progress GPL-3.0 clip-launching performance firmware forked from X0X.
+- [SLICE64-FM](https://jeymadcat-ops.github.io/SLICE64-FM-web/) — 4-track SID / FM / sampler tracker firmware (see its web editor in [Editors, apps and companions](awesome-mvave-fm-1-editors.md)); the editor requires firmware s1.3 or later.
+- **CONDUCTOR** — GPL-3.0 pocket orchestra with strings, woodwinds, brass and percussion: piano roll, pattern chaining and a hall reverb.
+  - [Site](https://mammothcheese.github.io/conductor/) — Illustrated user guide.
+  - [Code](https://github.com/MammothCheese/conductor) — Source repository, with `.fwsc` in the releases.
+- [Plissken](https://github.com/dustekin/plissken) — MPL-2.0 live-performance instrument prototype (release candidate) built on fm1-base: Juno, piano, Pro-1, guitar, bass, LM-1 drum and CS-50/CS-80 sounds, a live phrase recorder and a visual five-track sequencer with saved-song playback.
+- [LOOPHEADS](https://github.com/jaak-stjaaques/LOOPHEADS-public) — GPL-3.0 four-tape looper firmware (`.fwsc` with SHA256SUMS): each tape loops at its own length and plays through its own Karplus–Strong sound, with overdub, stretch, mute, and per-tape edit and envelope menus.
+- **Windjammer** — GPL-3.0 firmware (`.fwsc` with SHA256SUMS) that turns the FM-1 into a native hardware interface for music apps: the keys, encoders, display and LEDs control an app on a connected Android phone, which runs the sequencer and synth engines (built on Skiff and Felucca). **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Web installer](https://osleg.github.io/Windjammer/webapp/installer/) — Installer for desktop Chrome or Edge.
+  - [Code](https://github.com/osleg/Windjammer) — Firmware source and release.
+  - [FM-1 Instrument](https://github.com/osleg/FM-1-Instrument) — GPL-3.0 Android companion app (signed APK) that runs the Skiff sequencer, synth engines and project storage and plays through the FM-1's USB output or the phone.
+- [METRONOME](https://github.com/daviddwlee84/fm1-metronome) — GPL-3.0 stage metronome firmware (`.fwsc`, built on fm1-base): 16 songs on the keys, each with its own tempo, meter, step pattern and sound, plus a [browser setlist editor](https://daviddwlee84.github.io/fm1-metronome/web/) that sends the setlist over USB and a [browser emulator](https://daviddwlee84.github.io/fm1-metronome/web/try/). **AI-assisted** (commit history includes Claude co-authored commits).
+- [KEY ASSIST](https://github.com/chathuraed/fm1-key-assist) — Scale lock and one-finger chords built into the stock FM1 Open groovebox (hold SCL 600 ms; root, scale, chord type and key mapping on screen). **Emulator-verified only, never run on a physical FM-1;** no release listed yet and the README still carries placeholder demo links; licence is M-VAVE's GPL-3.0 with a linking exception plus proprietary SDK binaries (see `LICENSE.md` and `THIRD_PARTY.md`).
+- [mvane yard](https://github.com/Enkerli/mvane-yard) — GPL-3.0 performance firmware (beta `.fwsc` and `.rfm1` in the releases, on fm1-base): a 12-voice synth playing MPE, notes or chords from eight pitch-class sets, MPE over USB, duplex USB audio and an always-on recorder. Beta; **AI-assisted** (commit history includes Claude co-authored commits). [Manual and site](https://enkerli.github.io/mvane-yard/).
+- [LOOPCAST](https://github.com/gcoulby/loopcast-fm1) — MPL-2.0 four-channel loop synth firmware for printing melodic samples (`.fwsc` in the releases), on fm1-base. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://gcoulby.github.io/loopcast-fm1/) — Manual, browser emulator and install page.
+- [FM-1 Agent Console](https://github.com/domjancik/fm1-agent-console) — MIT firmware (Dinghy-based) that turns the FM-1 into a hardware console for Traycer coding agents: shows Claude Code and Codex session states, approve/deny, canned or spoken prompts, answers read aloud. No release; **AI-assisted** (commit history includes a Claude co-authored commit).
+- **COMPOSER** — GPL-3.0 firmware that plays AI-composed eight-channel pieces, plus a Mac tool that pushes them to the unit and a browser studio that writes them from a text prompt. **Developed and tested in an emulator only; not yet run on a real FM-1**; no release; **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://cindulasai.github.io/fm1-composer/) — COMPOSER Studio in the browser.
+  - [Code](https://github.com/cindulasai/fm1-composer) — Source repository.
+- [FMY262](https://jpark-spec.github.io/fmy262/) — GPL-2.0 OPL3 (YMF262) tracker with USB song loading (A2M and RAD import), a browser installer and workbench. `.fwsc` with checksums; the installer can put M-VAVE's firmware back, but the README warns a failed install is possible; **AI-assisted** (CLAUDE.md in the repository, Claude co-authored commits). [Code](https://github.com/jpark-spec/fmy262).
+- [Endless Memory](https://github.com/jaak-stjaaques/Endless-Memory) — GPL-3.0 Shepard-tone engine with a staircase sequencer (a phrase climbs a scale step on each repeat). `.fwsc`; **not yet tested on a real FM-1** (computer and emulator only); **AI-assisted** (commit history includes Claude co-authored commits).
+- [PLUMB](https://github.com/jaak-stjaaques/Plumb) — GPL-3.0 pendulum-wave sequencer: twelve pendulums of different lengths strike notes as they swing in and out of phase. `.fwsc` for the FM-1 and the SMK-37 (Pro, Elite, MKE); the release notes say it was tested on two FM-1s; **AI-assisted** (commit history includes Claude co-authored commits).
+- [USB](https://github.com/jmfk/USB) — GPL-3.0 **experimental** USB audio mixer and MIDI router firmware: two stereo USB audio sources plus an output device, per-input USB-MIDI routing, a performance monitor and diagnostic logs. The latest package (R13) is prepared but **not confirmed installed or verified on hardware**; no release, and the installers are macOS `.command` scripts. **AI-assisted** (`AGENTS.md`).
+- [Doinua](https://github.com/ekhve/Doinua) — GPL-3.0 "FM-1 Music Companion" (formerly fm1-scales): build an eight-bar loop of chords, bass, melody and drums while the FM-1 detects the key and offers as much help as you choose, in Producer, Guided and children's Game modes. **Phase 0**: the platform and a first `hello` app pass every check in the emulator, but it **has not been installed on a real FM-1 yet**; no release. **AI-assisted** (`CLAUDE.md`, written by agents with automated gates as the README says).
+- [Melodrum](https://github.com/yakovkhalinsky/melodrum-fm1) — Generative firmware that runs the author's Melogen melody generators (Random, Markov, Euclidean, Contour) and the Grids-based DrumMap on the FM-1, sending MIDI out over USB with a small preview voice and a piano-roll screen. Built and reviewed in the emulator, use on hardware not stated; no release, **no licence declared**, **AI-assisted** (`CLAUDE.md`).
+- **Blue Vocoder** — GPL-3.0 16-band vocoder (a port of R. Luke DuBois's Max gen~ vocoder) by Percolator's author: your voice comes in from a computer over USB audio and a 6-voice two-oscillator synth sings it, with freeze, stereo spread, an arpeggiator, MIDI sync and screen-reader support. `.fwsc` in the releases; the README says it runs on a real FM-1. **AI-assisted** (`CLAUDE.md`, `.claude`, Claude co-authored commits).
+  - [Site](https://rev3rend.github.io/bluevocoder/webapp/installer/) — Web installer, with the way back to the official firmware.
+  - [Code](https://github.com/rev3rend/bluevocoder) — Source repository and releases.
+- **Doodler** — Generative MIDI sequencer firmware by FM1-MidiProc's author: 16 tracks, each running a PAD, DRONE or MOTIF engine that follows one shared harmony; it sends MIDI only. Comes with a cheat sheet; screens in the guide are captured from the device. **No licence declared**; AI-assisted.
+  - [Site](https://midihax.github.io/fm1-doodler/html/) — Help guide, cheat sheet and browser flasher.
+  - [Code](https://github.com/MidiHax/fm1-doodler) — Source repository and releases.
+- **HMS Ouroloops** — GPL-3.0 Boss-inspired loop station in which the phone does the work and the FM-1 is the controller, second screen and audio output: three microphone loop tracks (record, overdub, undo/redo), a 16-step drum track with rock and 808-style kits, per-track delay, reverb, chorus and bitcrusher, and WAV mix or stem export; German and English interface, Chrome on Android or a computer. AI-assisted; no tagged release (the firmware is flashed from the project's own page).
+  - [Site](https://brotschuh.github.io/ouroloops/) — The phone app and the firmware flash page.
+  - [Code](https://github.com/brotschuh/ouroloops) — Source repository.
+- [REEL-1](https://github.com/rubenbass/fm1-reel1) — MPL-2.0 tape-reel sampler on fm1-base: audio played into the FM-1 over USB is recorded to a reel, cut into splices and replayed as four drifting tracks (tape or grain pitch), with a sequencer, arpeggiator, delay, freezable reverb, graphic EQ and full backup (`.fwsc` in the releases). AI-assisted.
+- [Rootsystem](https://github.com/fwembu/rootsystem) — GPL-3.0 sound system grown from Groundkeeper: a phone plays into the FM-1 as a USB sound card, the black keys cast effects on the music and Groundkeeper's garden plays on top in key and tempo. A test build not yet tried on the device.
+- [KUBYZ BREAKER](https://github.com/fortunto2/kubyz-breaker-v1) — MPL-2.0 fork of LOAF BREAKER that swaps the record breaks for recordings of a Bashkir kubyz (mouth harp), with a way of playing that lets the reed ring; `.fwsc`, CC BY 4.0 sound pack and demo takes recorded on the FM-1 in the releases. AI-assisted.
+- [ArpAttack](https://github.com/TechRabble/ArpAttack) — GPL-3.0 alternative firmware for arpeggiation in composition and performance (`.fwsc`, with an HTML and PDF user guide attached to the release). The author calls it early days and more of a beta.
+- [midimonitor_fm1](https://github.com/ignis32/midimonitor_fm1) — MIDI monitor and pass-through firmware in a green-phosphor look: watches notes, CCs, and clock across TRS, USB, USB host, and BLE with filtering.
+- **Berlinan** — Generative Berlin School sequencer as a standalone USB MIDI sequencer firmware.
+  - [Site](https://jiripisa.github.io/fm1-berlinan/) — Project page.
+  - [Code](https://github.com/jiripisa/fm1-berlinan) — Source repository.
+- **NOCT FM** — Atmospheric pixel MIDI controller firmware with FL Studio and Ableton Live profiles (Russian documentation).
+  - [Site](https://joolo09.github.io/noct-fm/) — Installer and DAW scripts.
+  - [Code](https://github.com/Joolo09/noct-fm) — Source repository.
+- **SlowMorph** — Experimental instrument that slowly morphs between 2–8 samples over seconds to hours.
+  - [Site](https://r7819smith-oss.github.io/slowmorph/) — Project page.
+  - [Code](https://github.com/r7819smith-oss/slowmorph) — Source repository.
+- **MASIF** — Four-track sample tracker and rack sampler (GPL-3.0) with a web page for the sampler, sync, and guide.
+  - [Site](https://thecemeterygates.github.io/masif-fm1/) — Project page.
+  - [Code](https://github.com/thecemeterygates/masif-fm1) — Source repository.
+- **FORGE-ONE** — Felucca with the FORGE generative sequencer tool.
+  - [Site](https://kkasemsa.github.io/FORGE-ONE/) — Project page.
+  - [Code](https://github.com/kkasemsa/forge-one) — Source repository.
+- [FIZZ](https://quixotic7.github.io/FIZZ/) — Step sequencer for ChoralRoot's FM TONE voice: eight tracks sharing 16 voices, p-locks, and a pool of 128 sounds ([source](https://github.com/Quixotic7/FIZZ)).
+- [OPQuencer](https://github.com/andrixb/opquencer) — Merge of two firmware lineages.
+- **SEQ-1** — GPL-3.0 firmware built on the official `fm1_open` SDK that turns the FM-1 into a 16-track, 64-step generative MIDI sequencer over USB and Bluetooth MIDI, keeping only a small audition tone and metronome. It does not read stock or other firmwares' projects, so back them up first.
+  - [Site](https://paoloquaranta.github.io/SEQ-1/) — Browser simulator, flasher and manual.
+  - [Code](https://github.com/PaoloQuaranta/SEQ-1) — Source repository.
+- **Timelag Accumulator** — GPL-3.0 tape-loop instrument after Terry Riley, Frippertronics and Brian Eno: paired synth engines feeding one eight-second loop with overdubbing and reverse, installed from a standalone offline editor. Installation replaces the firmware; export your presets first. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Download](https://raw.githubusercontent.com/mongio/Time-Lag-Accumulator-FM1/main/downloads/Timelag_FM1_1_27.zip) — Standalone editor and emulator (ZIP).
+  - [Code](https://github.com/mongio/Time-Lag-Accumulator-FM1) — Source repository.
+- [Hapax Companion](https://github.com/ballantine70/hapaxcompanion) — GPL-3.0 firmware that makes the FM-1 a six-voice sound module for a Squarp Hapax (MIDI channels 1-6 over USB, TRS and BLE), with Hapax instrument definition files. Tested on an FM-1 with a Hapax, per the README, but CPU load with six busy voices and the delay's clock sync are not verified. No release.
+- [REMANENCE](https://github.com/jaak-stjaaques/Remanence) — GPL-3.0 disintegrating-tape looper in the manner of Basinski's *The Disintegration Loops*: the FM-1 records a loop that flakes away pass after pass and is gone at power-off. `.fwsc` in the releases, with SMK-37 builds; the README says it was tested on a real FM-1.
+- **KRATER-KAT Vol. 01 — Day Shift** — MPL-2.0 pocket hip-hop sampler by AKA Jules / LHC: two decks of eight drum and eight melody records, chop and scratch modes and a record swap. `.fwsc` and checksums in the releases; the README says it was tested on one FM-1 with the new flash chip and restored to stock afterwards, with a hardware test log in the repository.
+  - [Code](https://github.com/Julian071799/KRATER-KAT) — Source repository and releases.
+- **Elements** — GPL-3.0 live looper with 12 instruments and eight recorded layers, per-instrument effects, punch-in FX, wireless DUO jamming between two FM-1s and stereo USB recording. `.fwsc` and checksums in the releases; it stores one loop, so back up first.
+  - [Site](https://benwager.github.io/fm1-elements/) — Browser emulator.
+  - [Code](https://github.com/benwager/fm1-elements) — Source repository and releases.
+- **DEAD AIR · Churchyard** — MPL-2.0 experimental haunted radio sampler: scan twelve stations, grab the last second of a voice and turn it into a four-bar loop with two varispeed tape reels, a drum grid and sub bass. `.fwsc` and checksums in the releases, plus a browser version (`Tape-Room.html`) that runs the app offline in desktop Chrome.
+  - [Code](https://github.com/toonvank/fm1-dead-air) — Source repository and releases.
+- [FM1 Blueberry](https://github.com/Jonathon-S/FM1-Blueberry) — GPL-3.0 sequencer-centred firmware: 8 tracks with up to 20 voices, 11 sections of up to 16 bars, 8,000 events per project with parameter locks, note repeat and probability. `.fwsc` and checksums in the releases, flashed with M-Flasher; the README says support for the newer UC25HQ80 flash has been tested in emulation only.
+- [cammy-fm1](https://github.com/garyburton/cammy-fm1) — Generative MIDI controller firmware built on fm1-base: two square-wave LFOs sum into a voltage that is quantised to a scale and sent as USB-MIDI notes, or played by one internal voice. No licence and no release.
+- **Bebux** — GPL-3.0 firmware for writing whole songs on the device: five tracks, sections and an arrangement of up to 16 blocks, recording into layers and step editing with chance, ratchet and conditions. In progress: it runs in the simulator and browser emulator, testing on the FM-1 is next; no release.
+  - [Site](https://4riadnabk.github.io/bebux/) — Browser emulator.
+  - [Code](https://github.com/4riadnabk/bebux) — Source repository (English and Spanish README).
+- [BASH SEQ](https://github.com/joesmallpond-boop/bash-fm1) — MPL-2.0 firmware by Kalabash with ten sequencers on eight tracks, as a USB sequencer for Ableton Live or standalone with its own sounds. No release: build from source. The README says it has not yet run on a real FM-1.
+- [CHOPBOX OS](https://github.com/epinero-muzik/fm1-lofi-sampler) — GPL-3.0 fork of fm1-lofi-sampler arranged for boom-bap work: chopping, eight patterns chained into songs, grid note editing and sampling over USB. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FM-1 cesc](https://github.com/cescps/fm1-ctl) — MPL-2.0 Catalan edition of the CTL-1 controller firmware, adding a player for MIDI files sent from a web page. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FM1-Eurorack (EuroTRK)](https://github.com/rupokupo/fm1-eurorack) — GPL-3.0 16-track USB-MIDI tracker for Eurorack and MIDI gear, as FM-1 firmware plus desktop, Raspberry Pi and VCV Rack versions.
+- [MemCard](https://github.com/alb-bis/memcard) — GPL-3.0 PS1-style pads, key voices and sliceable breaks. `.fwsc` in the releases; tried on a real FM-1 according to the README.
+- [WASP CHOPPER](https://github.com/polo317-wav/wasp-chopper) — MPL-2.0 beta by DJ Poloch 23, based on LOAF BREAKER: hardcore kicks, chopped breaks and your own vocals in time; German. `.fwsc` in the releases.
+- **MASHINA DRUM SAMPLER** — GPL-3.0. 32-pad live sample player with two pad groups, A and B layers, MIDI CC macros and effects. No packaged release.
+  - [Site](https://mishamashinamm.github.io/mashina-sampler/)
+  - [Code](https://github.com/MishaMashinaMM/mashina-sampler)
+- **FM-1 USB-MIDI 2.0** — GPL-3.0. Makes the FM-1 a USB-MIDI 2.0 device with per-note pitch bend from three knobs. No packaged release.
+  - [Site](https://atsushieno.github.io/fm1ump/)
+  - [Code](https://github.com/atsushieno/fm1ump)
+- [Kosatka](https://github.com/codesfromspace/kosatka-fm1) — MPL-2.0. The ORCA grid language on the FM-1, with example songs, lessons and USB MIDI out. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **M-WORM** — GPL-3.0. Sequencer firmware with bar-accurate pattern switching, post-fader sends and a site installer. `.fwsc` in the releases.
+  - [Site](https://rawjungle.github.io/M-WORM/MANUAL_EN.html)
+  - [Code](https://github.com/RAWJUNGLE/M-WORM)
+- [QC-33](https://github.com/quadracollision/qc33) — MPL-2.0. Sequencer-groovebox with pattern copy and per-step sound selection. `.fwsc` in the releases.
+- **Ellic Remote** — MPL-2.0. Turns the FM-1 into a Bluetooth MIDI or USB remote for the Ellic Studio app. No packaged release.
+  - [Site](https://keremimo.github.io/ellic-remote/)
+  - [Code](https://github.com/keremimo/ellic-remote)
+- **Gabare** — GPL-3.0. KAWA's six-track tracker with 21 synth engines and 578 factory sounds; beta, early versions tried on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://jpa67.github.io/Gabare/)
+  - [Code](https://github.com/jpa67/Gabare)
+- **SENPAI PLAYER** — GPL-3.0. Plays your own audio as a music player and soundboard, up to 128 tracks converted and written by a browser manager; owner-tested on a real FM-1. `.fwsc` in the releases.
+  - [Site](https://kosshii01.github.io/senpai-player/)
+  - [Code](https://github.com/kosshii01/senpai-player)
+- [Walkstation](https://github.com/diegoolivas27/walkstation) — GPL-3.0. QY100-style pocket sequencer forked from Polly: styles play an eight-instrument band that follows your chords. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [agent-felucca](https://github.com/ehartye/agent-felucca) — MIT. Plays songs composed in agent-beeps on the four parts, with arrangements and live score. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [SY1SEQ](https://github.com/jsmonzani/SY1SEQ) — MIT. Unofficial SY1 extension with a four-track free-timing sequencer. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **h1-grid** — MIT. Grid sequencer with automation and song parts. Downloads in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://prizerator.github.io/h1-grid/)
+  - [Code](https://github.com/prizerator/h1-grid)
+- **RoboSeq** — GPL-3.0. RoboSeq sequencer with two engines and a battle game; pre-release, runs on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://joakimskurk.github.io/fm1roboseq/)
+  - [Code](https://github.com/joakimskurk/fm1roboseq)
+- **ZX TRACK** — GPL-3.0. ZX Spectrum AY music tracker; tried only in the emulator. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://albertocsouto.github.io/zxtrack-fm1/)
+  - [Code](https://github.com/albertocsouto/zxtrack-fm1)
+- [ARP WAV 09](https://github.com/wav0902/arp-wav) — GPL-3.0. Dinghy-based ARP WAV 09 with SMK-37 packages; 0.3 tested on the FM-1. `.fwsc` in the releases.
+- **BAILE Tracker** — GPL-3.0. BAILE tracker for Brazilian funk; Portuguese and English. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://saulofilho.github.io/baile-fm1/)
+  - [Code](https://github.com/saulofilho/baile-fm1)
+- [GlyphBox Pocket](https://github.com/NoxBright/GlyphBox-FM-1-Pocket) — MIT. Eight-track tracker with 16-step phrases and eight sound engines. `.fwsc` in the releases.
+- **Viscera** — Four-track tape looper in Portastudio style; being tested on hardware. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://de-pattern.github.io/viscera/)
+  - [Code](https://github.com/De-Pattern/viscera)
+- [oual FM-1](https://github.com/niceoceanco-charlie/oual-fm1) — GPL-3.0. Port of Philip Meyer's oual_qroccss Max patch, ten looping sample voices; runs on the author's unit only. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **BARLINE** — GPL-3.0. Five-track techno clip sketchpad that sends projects to Ableton Live. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://sunjaculley.github.io/barline-fm1/)
+  - [Code](https://github.com/sunjaculley/barline-fm1)
+- [CLOCKBOX](https://github.com/andymann/clockbox-v3-mvave-fm1) — MPL-2.0. ClockBox v3 MIDI master clock with USB and Bluetooth MIDI and audio sync pulse. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **NotBad DJ for FM1** — MIT. DJ controller with headphone cue over USB audio and a browser mixer; installer blocked in the app pending hardware tests. `.fwsc` in the releases.
+  - [Site](https://teutonick.github.io/NotBad-DJ-for-FM1/)
+  - [Code](https://github.com/Teutonick/NotBad-DJ-for-FM1)
+- **OP dream** — GPL-3.0. A Skiff fork recording onto a six-track tape without a step grid. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://bertrandhustle2.github.io/skiff/)
+  - [Code](https://github.com/bertrandhustle2/skiff)
+- **SCENEDRIFT** — GPL-3.0. Four-lane polyrhythmic saw and FM sequencer with an XY morph pad. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://sunjaculley.github.io/scenedrift-fm1/)
+  - [Code](https://github.com/sunjaculley/scenedrift-fm1)
+- **Tangram** — A generative MIDI sequencer and composer forked from Berlinan; makes no sound itself. `.fwsc` in the releases.
+  - [Site](https://mr-roboto.github.io/fm1-tangram/)
+  - [Code](https://github.com/Mr-Roboto/fm1-tangram)
+- [Atl-Atl: The Atltuner](https://github.com/jasonbot/atl-atl) — GPL-3.0. The Atltuner: USB audio sink that retunes computer audio to the held key, with a sampler. `.fwsc` in the releases. **AI-assisted** (the repository carries Claude project files).
+
+## Contributing
+
+Pull requests are welcome. Include the tested firmware version, operating system, and a short description of the resource.

@@ -1,0 +1,627 @@
+# Awesome M-VAVE FM-1: Grooveboxes and drum machines
+
+> Groovebox, drum machine and rhythm firmware. Part of the [Awesome M-VAVE FM-1](awesome-mvave-fm-1.md) list.
+
+- [Groove OS](https://www.groove-os.com/) — Commercial ($29) custom firmware that turns the FM-1 into an 8-track groovebox: FM plus a new virtual-analog engine, 64-step sequencer with per-step sound changes (p-locks), independent track lengths, up to 20 voices, and a stage view for live play. Installs from Chrome/Edge over USB in about 2 minutes and the original firmware can be restored at any time.
+  - [Manual](https://www.groove-os.com/manual) — Official Groove OS manual.
+  - [Learn](https://www.groove-os.com/learn) — Nine-chapter guide to building a beat from scratch.
+  - [Synth Anatomy coverage](https://synthanatomy.com/2026/10/groove-os-turns-the-m-vave-fm-1-into-an-8-track-groovebox.html) — News article on the release.
+- [SLOOP](https://github.com/isod89/sloop-fm1) — 3dSam's free, open-source (GPL-3.0) live groovebox firmware based on Felucca (beta): four tracks (three synths plus a drum machine), twelve synthesis engines (including physical models and six-operator FM with DX7 patches), 153 sounds, 37 drum kits, three user sample slots, punch-in FX, ratchets, note repeat, one-key chords, live song sections A–D, and a web editor. Install from Chrome/Edge with the [web installer](https://isod89.github.io/sloop-fm1/) or the `.fwsc` files in the [releases](https://github.com/isod89/sloop-fm1/releases); recovery from a failed install needs [FM-1-transporter](https://github.com/kurogedelic/FM-1-transporter). ([Synth Anatomy coverage](https://synthanatomy.com/2026/10/3dsam-sloop-custom-firmware-turns-m-vave-fm-1-into-a-4-track-groovebox.html))
+  - [SLOOP Gently](https://github.com/slowphase/sloop-gently) — Free illustrated beginner's handbook for SLOOP 2.8.4 (A4 and iPad mini PDFs, preview). Not yet worked through on a physical FM-1; custom licence file.
+  - [SLOOP FM-1 Beat Lab](https://github.com/mateusz-michalik/beatlab-fm1) — MIT 48-page illustrated A4 manual for kids and beginners on SLOOP 2.8.5, LEGO-style, with beat recipes and missions (PDF in the releases); not every page has been checked on a real FM-1 yet.
+- **SLOOP 3** — isod89's GPL-3.0 rewrite from scratch of SLOOP (public beta): five tracks, 13 sound engines, 153 sounds, 46 drum kits, a piano-roll step sequencer, 27 punch-in effects, six visualisers and a web editor. The author warns to expect bugs and not to rely on it on stage yet; it never writes SLOOP's data, so the installer's backup lets you go back.
+  - [Site](https://isod89.github.io/sloop3-fm1/) — Web installer and [web editor](https://isod89.github.io/sloop3-fm1/editor.html).
+  - [Code](https://github.com/isod89/sloop3-fm1) — Source and [releases](https://github.com/isod89/sloop3-fm1/releases).
+- [X0X](https://github.com/charlesvestal/fm1-x0x) — Beta groovebox firmware (fork of Felucca) with a TR-909, a TR-808, two TB-303s with TB-3PO acid generators, and a breakbeat generator, plus 16 patterns, song mode, recorded knob moves, shared reverb/tape delay, and a master compressor. Try it in the [browser emulator](https://charlesvestal.github.io/fm1-x0x/emu/), read the [manual](https://charlesvestal.github.io/fm1-x0x/manual/), and install from Chrome/Edge via the [web installer](https://charlesvestal.github.io/fm1-x0x/install/); heavy patterns can still hit the CPU limit. ([Synth Anatomy coverage](https://synthanatomy.com/2026/10/charles-vestal-x0x-custom-firmware-turns-the-m-vave-fm-1-into-a-rebirth-like-groovebox.html))
+- [Flowstate](https://github.com/zakariachowdhury/flowstate-fm1) — Beginner-oriented fork of SLOOP (GPL-3.0) in which almost any key press sounds musical: smart keys, musical guardrails, four performance controls, and factory "worlds"; the repository holds the UI/experience spec, a progress log, and firmware sources, and is still under active development.
+- **Hortator** — Drum-machine firmware by DEADACTIVE built on Felucca (GPL-3.0): eight drum tracks, a step sequencer, Grids, a pumping compressor, LFOs, resonators, and live effects, all on the FM-1's own keys, knobs, and screen.
+  - [Site](https://deadactive.github.io/hortator/) — Play the real firmware in the browser (compiled to WebAssembly) on a 3D FM-1.
+  - [Code](https://github.com/DeadActive/hortator) — Source repository.
+- **Drummatic** — GPL-3.0 synthesized drum machine built on Hortator and Felucca, in the style of 80s rhythm computers: 15 sounds plus accent, a 16-step XOX sequencer, 256 patterns, four synth kits and four user kits, and performance effects. Replaces the firmware; browser installer and Windows installer, no GitHub release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://art3f4x.github.io/Drummatic/) — Browser installer.
+  - [Code](https://github.com/Art3f4X/Drummatic) — Source repository.
+- **FMPC3000** — GPL-3.0 sample-chop firmware (`.fwsc`), a fork of Hortator with MPC3000-style swing: eight tracks that play only your own samples, loaded from the web editor and chopped on the keys, with no built-in sounds. The README says much of its text is still Hortator's and being cut down. **AI-assisted** (Claude co-authored commits).
+  - [Site](https://jazzyrhythmer.github.io/fmpc3000/) — Browser simulator, manual, installer and editor.
+  - [Code](https://github.com/jazzyrhythmer/fmpc3000) — Source repository and releases.
+- [Roland](https://github.com/andiogenes/roland) — GPL-3.0 drum-only firmware on Felucca: four drum tracks on an 8-lane grid (ratchets, chance, conditions, parameter locks, song chaining, MIDI) with Felucca's synthesized kits, SLOOP's TR-606 and acoustic kits, and kits built from sounds you supply (E-mu Drumulator) or from the free Cluster Sound HR-16B WAVs. Everything new in it, README included, was written by an AI model, as its own README says.
+- [RHYTM-SEC-1](https://github.com/hamperj/rhytm-sec-1) — GPL-3.0 generative drum-and-bass-synth firmware (`.fwsc` and fm1-dock module in the releases) using PERF-1's drums and bass: patterns are drawn from each genre's hit probabilities, so they keep evolving; made for working up ideas rather than whole songs.
+- [BAILE (Mulú)](https://github.com/arrastao/baile-fm1) — Experimental three-kit Brazilian rhythm instrument (Tamborzão, Voltmix, Beat Bolha; English, Portuguese and Chinese READMEs) rebuilt on M-VAVE's FM1 Open rather than SLOOP or Felucca. The author confirmed 0.4 on a physical FM-1; the later builds' device validation is still pending, and the repository carries M-VAVE's FM1 APP licence (GPL-3.0 with a linking permission) with no SPDX tag.
+- **MOSS-1** — MPL-2.0 ambient firmware (beta, on fm1-base): lofi, nature scenes and slow generative loops, with a looper that listens to what you play; try it in the browser first.
+  - [Site](https://theowecker.github.io/fm1-moss/) — Browser simulator.
+  - [Code](https://github.com/theowecker/fm1-moss) — Source repository and [releases](https://github.com/theowecker/fm1-moss/releases).
+- **DUB-BOX** — MPL-2.0 dub station firmware built on the USB/Bluetooth audio-router firmware: siren, tape echo, DJ filter and isolator on their own pages, with a web page and `.fwsc` in the releases.
+  - [Site](https://altessproduction.github.io/DUB-BOX-FM1/) — Project page.
+  - [Code](https://github.com/altessproduction/dub-box-fm1) — Source repository and [releases](https://github.com/altessproduction/dub-box-fm1/releases).
+- **Beat It** — GPL-3.0 SLOOP derivative: drums and two FM engines with a purple theme, a full-screen colour scope, MIDI and experimental Bluetooth MIDI, with a Windows browser installer. Simulator only so far: it has never run on a real FM-1 and the Bluetooth code has never transmitted, so flash at your own risk and back up first.
+  - [Code](https://github.com/epidex/beat-it) — Source repository and [releases](https://github.com/epidex/beat-it/releases).
+- **BB-BOB (Big Beat Studio)** — GPL-3.0 Western swing groovebox (r34, by TexasRADIO): 50 tunes or generated originals, a steel solo cue and a Then/Now knob that brings in acid bass and drum-machine beats.
+  - [Site](https://thebigbeat.app/bb-bob/about/) — Project page and install guide.
+  - [Code](https://github.com/TexasRADIO/bb-bob-firmware) — Source repository and `.fwsc` release.
+- **dubengine** — GPL-3.0 firmware for two tracks of dub chords (dub techno, minimal, microhouse), with a browser version running the same code and a web installer that can also go back to stock; the device falls back to a safe mode after two failed starts.
+  - [Site](https://marwanfarha.github.io/dubengine/) — Browser version and installer.
+  - [Code](https://github.com/marwanfarha/dubengine) — Source repository.
+- **JIANT LIVE DRUMS** — GPL-3.0 performance firmware by Misha Mashina, modified from JIANT (not an official Juan Jiant release): two 12-pad drum engines, SEQ MIDI mapping, PLAY controls and 32 REC MIDI CC macros, with an emulator and installer. The author reports it flashed and booted on two FM-1 units, from V15 and from original JIANT.
+  - [Site](https://mishamashinamm.github.io/jiant-live-drums/) — Project page, emulator and installer.
+  - [Code](https://github.com/mishamashinamm/jiant-live-drums) — Source repository.
+- **RudimentSeq** — GPL-3.0 modified Felucca (r0.1) in which every track can play a drum rudiment instead of a step pattern, with up to four rudiment lanes; Felucca's installer and editor still work with it.
+  - [Site](https://rudimentseq.com) — Project page.
+  - [Code](https://github.com/rudimentseq/rudimentseq-fm1) — Source repository and [releases](https://github.com/rudimentseq/rudimentseq-fm1/releases) (`.fwsc`).
+- **WARP-8** — GPL-3.0 drum-machine firmware by David Pryan: a fork of LOOM-8's sequencer, mixer, effects and pages with its synth engines replaced by Hortator's drum models. Passes its simulator tests but has not been run on an FM-1.
+  - [Code](https://github.com/davidpryan/drum-8) — Source repository.
+- **GLOAM** — MPL-2.0 groovebox firmware (by David Pryan) for witch house and melodic dubstep: choir, wobble, rain and an arranger that can play a whole track or follow you live. Untested on hardware: the author has not measured the CPU load of the choir and reverb together on a real FM-1.
+  - [Site](https://davidpryan.github.io/gloam/) — Project page.
+  - [Code](https://github.com/davidpryan/gloam) — Source repository.
+- **Drumtonic** — GPL-3.0 drum-machine firmware: ten synthesized drum channels, a 64-step sequencer with p-locks, conditions, micro timing and ratchets, beat repeat, reverb, tape delay and a master compressor, with no samples. The installers never write the boot area or the unit's key.
+  - [Site](https://fc79.github.io/drumtonic/) — Project page.
+  - [Code](https://github.com/fc79/drumtonic) — Source repository and [releases](https://github.com/fc79/drumtonic/releases) (`.fwsc` and web installer).
+- **RAKT** — GPL-3.0 band generator: pick a genre and it generates a four-part band (chords, bass, drums, melody) that share the beat and harmony, with a Studio page to shape the groove, a browser version and a quick-start PDF.
+  - [Site](https://chasedeanda.github.io/rakt-fm1/) — Project page and [browser version](https://chasedeanda.github.io/rakt-fm1/play/).
+  - [Code](https://github.com/chasedeanda/rakt-fm1) — Source repository and [releases](https://github.com/chasedeanda/rakt-fm1/releases) (`.fwsc`).
+- **QUARTZ** — GPL-3.0 four-track groovebox firmware on fm1-base with Mutable Instruments Plaits vendored for its voices. No releases: built from source with the JieLi toolchain (`build.sh`), with a host simulator and tests. The repository carries a `CLAUDE.md`, so it looks AI-assisted.
+  - [Site](https://f0nski.github.io/quartz/) — Project page.
+  - [Code](https://github.com/f0nski/quartz) — Source repository.
+- **STACK** — GPL-3.0 beta rave/dub/acid groovebox in which every track you add brings its own speaker stack; tested only in the simulator and emulator, with the real-FM-1 test pending, so install at your own risk (Spanish and English).
+  - [Code](https://github.com/alwaro777/stack-fm1) — Source repository and [releases](https://github.com/alwaro777/stack-fm1/releases) (`.fwsc`).
+- **TRAPSTATION OS** — GPL-3.0 trap and phonk groovebox firmware (English and German docs): booming 808s, DR-660-style percussion, cowbells, dark bells, FM keys and pads and tape colour on the master, with guides and a cheat sheet in the release.
+  - [Site](https://sog-maker.github.io/trapstation-os/) — Project page.
+  - [Code](https://github.com/sog-maker/trapstation-os) — Source repository and [releases](https://github.com/sog-maker/trapstation-os/releases) (`.fwsc`, PDF guides).
+  - [Desktop app](https://github.com/sog-maker/trapstation-desktop) — GPL-3.0 companion app: converts audio files to sample data, loads samples S01–S32 (reading the sample memory first) and more.
+- **Juicy** — GPL-3.0 five-track groovebox in the spirit of Fruity Loops: drums, a bass, patterns, a chain and shapeable sounds, made for jamming; the release has packages for the FM-1 and for the SMK-37 and its Elite and MKE variants. The repository carries `AGENTS.md` and `CLAUDE.md`, so it looks AI-assisted.
+  - [Code](https://github.com/danielgilbert/juicy) — Source repository and [releases](https://github.com/danielgilbert/juicy/releases) (`.fwsc`).
+- **AFFINE** — MPL-2.0 PS1-era jungle break chopper (beta, not yet run on an FM-1): Cyberworm's royalty-free Amen breaks sliced on the white keys, eleven performance effects on the black keys (rolls, reverse, half speed, vinyl break, freeze and others) and a chain modelled on a 1990s console's sound chip. The repository carries a `CLAUDE.md`, so it looks AI-assisted.
+  - [Site](https://inigohernandez.github.io/affine/) — Browser version running the firmware, plus the [installer](https://inigohernandez.github.io/affine/install/).
+  - [Code](https://github.com/InigoHernandez/affine) — Source and [releases](https://github.com/InigoHernandez/affine/releases) (`.fwsc`).
+- **FM-1 Stack Trace CFW** — Custom firmware built on FM1 Open V14, adding four engines (VA Poly, TR-909, C64 SID, granular), a 128-step sequencer with probability, conditionals and ratchets, Euclidean and 303 acid generators, eight scenes, grit and punch effects, a zero-flash-write slicer, MIDI CC learn, four built-in demo songs and a separate 256-preset web workstation. Its `LICENSE.md` is GPL-3.0 with a linking exception for the FM1 binary SDK, whose source is not supplied, so it is not fully open source; back up first and return to V15 with the official workbench.
+  - [Code](https://github.com/jonludwig1234/fm1-stacktrace-cfw) — Source and [releases](https://github.com/jonludwig1234/fm1-stacktrace-cfw/releases) (`.fwsc` and web workstation).
+- **FM1 Tonic** — GPL-3.0 drum machine (by Luigi Rossi) inspired by Microtonic (a Sonic Charge trademark; not connected with it): eight synthesised drum voices, a sequencer with accents, fills and up to 64 steps, 16 patterns per preset chainable into a song, an eight-track mixer, reverb, delay and a master compressor, with USB MIDI and audio and a manual in six languages.
+  - [Site](https://luigirossi-music.github.io/fm1-tonic/) — Project page, [browser emulator](https://luigirossi-music.github.io/fm1-tonic/emu/), [installer](https://luigirossi-music.github.io/fm1-tonic/install/) and [manual](https://luigirossi-music.github.io/fm1-tonic/manual/).
+  - [Code](https://github.com/luigirossi-music/fm1-tonic) — Source repository.
+- **Hookology** — GPL-3.0 firmware for catching an idea fast, built on Melodee: six sound tracks and two MIDI tracks, HERA's 100 chord sets, strums, arp patterns, sections A–H for building a song, per-track inserts and Prophet, FM6, CZ-1, SID and drum-kit sounds. The installer backs up the FM-1 first and offers a way back to V15; Bluetooth is switched off in this build. The repository carries an `AGENTS.md`, so it looks AI-assisted.
+  - [Site](https://bendawsonjr.github.io/hookology/) — Web installer.
+  - [Code](https://github.com/bendawsonjr/hookology) — Source and [releases](https://github.com/bendawsonjr/hookology/releases).
+- **FM-KICK** — MPL-2.0 beta kick-drum synthesizer with a sequencer of up to 32 steps: seven kinds of kick (808, 909, 606, analog, FM, waveshaper, Thunder) with 48 parameters, twelve live effects, p-locks, conditions and chance per step, nine generators, four LFOs and 32 user kicks. The author warns it can have bugs; installing writes to the flash.
+  - [Site](https://davidamomusic.github.io/fm-kick/kick/docs/play/) — Browser version and [screen mirror](https://davidamomusic.github.io/fm-kick/kick/docs/FM-KICK-mirror.html).
+  - [Code](https://github.com/davidamomusic/fm-kick) — Source repository.
+- **DP3OYB** — GPL-3.0 modified Felucca described as a six-track performance groovebox; `CHANGES_CUSTOM.md` lists the additions, for example a per-track note-hold mode. The README is still Felucca's.
+  - [Code](https://github.com/DP3OYB/DP3OYB) — Source and [releases](https://github.com/DP3OYB/DP3OYB/releases) (`.fwsc`).
+- **OpenLiveSynth** — Live-first groovebox firmware (MIT; preview releases) built on fm1-base: 4 tracks with loops, CAPTURE, scenes, morph, macros, perform pads and MIDI sync, plus a portable synth engine with a desktop app and an SMK-37 Elite package. Developed with Claude (`CLAUDE.md`, Claude co-authored commits).
+  - [Site](https://tom-rfid.github.io/OpenLive_FM-1/) — Project page.
+  - [Code](https://github.com/Tom-Rfid/OpenLive_FM-1) — FM-1 source repository, with the preview builds and installer scripts.
+  - [Engine and desktop app](https://github.com/Tom-Rfid/OpenLiveSynth) — Portable engine repository.
+- **Moonglass** — GPL-3.0 dream pop groovebox beta: eight engines tuned for hazy keys, shoegaze leads, choirs and grain clouds, one-finger chord pads and a soft CRT look. The repository holds only a build script and 23 patches to apply on top of SLOOP 2.8.5, with no release, and its recovery paths are untested.
+  - [Code](https://github.com/killerboof/moonglass-fm1) — Patches and build script.
+- **FM80S** — GPL-3.0 synthwave synth-looper firmware by Floydus (French documentation), a fork of SLOOP; the first release is still identical to SLOOP, with a browser FM-1, eight tracks, and a synthwave theme planned.
+  - [Site](https://y6zkcqnf5r-hue.github.io/fm1-fm80s/) — Project page.
+  - [Code](https://github.com/y6zkcqnf5r-hue/fm1-fm80s) — Source repository.
+- **Skiff** — Six-track groovebox firmware with fourteen synth and drum engines, a 64-step sequencer (chords, ratchets, trig conditions, parameter locks), shared patterns played through per-track lists and scenes, a live-performance layer, on-screen help for every control (hold HOME), a browser editor, and a build for the SMK-37 Pro keyboard since 1.4.
+  - [Site](https://illuminus5.github.io/skiff/) — Project page.
+  - [Code](https://github.com/illuminus5/skiff) — Source repository.
+- [Coracle](https://github.com/slicetwo/Coracle) — GPL-3.0 six-track groovebox forked from Skiff, with a reworked sequencer (Euclidean, drum-map and random-melody generators, ratchets), and changes to modulation and effects. `.fwsc` in the releases; custom firmware at your own risk. **AI-assisted** (commit history includes Claude co-authored commits).
+- **KARMA** — Free firmware with four tracks, a drum synth, a 64-step sequencer, generators that keep writing while you play and a cast of pixel characters; browser emulator, editor and installer, French quick-start guide.
+  - [Site](https://eatyourgreensstudio-dotcom.github.io/karma-fm1/) — Project page, browser emulator, editor and installer.
+  - [Code](https://github.com/eatyourgreensstudio-dotcom/karma-fm1) — Source repository and `.fwsc` release.
+- **PULHRA** — GPL-3.0 minimal Elektron-style groovebox firmware on the MONOFM sound core: four tracks, patterns in banks A to E, parameter locks, trig states, chains and a per-track arpeggiator. The installer page is on the `firmware-builds` branch of the repository.
+  - [Site](https://646timur-cell.github.io/pulhra_main/) — Project page.
+  - [Code](https://github.com/646timur-cell/pulhra_main) — Source repository.
+- **Amenity** — Live jungle firmware by Presethead that plays the Amen break sliced into sixteen 8ths, with rolls, builds, echoes and stretches from the white keys, self-varying patterns and fills. GPL-3.0 with the FM1 SDK linking exception; browser installer.
+  - [Site](https://ejtb76.github.io/amenity/) — Project page and installer.
+  - [Code](https://github.com/ejtb76/amenity) — Source repository and `.fwsc`.
+- **BEETLE BLUE** — GPL-3.0 drum-focused fork of BEETLE: a six-lane drum tracker with two built-in ROM drum engines. Tested by its developer on two physical FM-1 units; the README advises backing up projects and confirming a recovery route before updating.
+  - [Site](https://sikkenworks.github.io/BEETLE-BLUE/) — Project page and installer.
+  - [Code](https://github.com/SikkenWorks/BEETLE-BLUE) — Source repository and `.fwsc`.
+- [DARK-1](https://github.com/sparky480v/Dark-1) — GPL-3.0 modification of PERF-1: sixteen dark genres (dark techno, industrial, EBM, dark drum and bass and others) with ten factory pieces each and a "Wander" mode that evolves the music by itself; the docs state what was and was not verified.
+- **FM1 DRUM OS** — GPL-3.0 drum sampler and sequencer: 8 lanes, 55 built-in samples plus 16 user slots, up to 64 steps with swing, microtiming and ratchets, live recording, lane and master effects, and a browser editor for kits, patterns and samples. The author reports saving, custom samples and playback tested on a physical FM-1; back up your projects before updating.
+  - [Site](https://skufee.github.io/fm1-drum-os/) — Web editor.
+  - [Code](https://github.com/skufee/fm1-drum-os) — Source repository and releases.
+- **ReplicantFM1** — GPL-3.0 hard-techno firmware, a fork of Felucca: four tracks with a kick that carries on a phone speaker, drums and hats, driven bass and rumble, 303-style acid lines and offbeat stabs, with per-sound drive, glide and insert effects. Includes a browser editor; back up first.
+  - [Site](https://danimanx.github.io/ReplicantFM1/) — Project page, web installer and editor.
+  - [Code](https://github.com/DanimanX/ReplicantFM1) — Source repository.
+- **COQUÍ** — GPL-3.0 Latin and Caribbean groovebox (salsa, bomba, plena, perreo, merengue, cumbia): synthesized congas, bongos, timbales, güiro, clave and cowbell, played by hand or sequenced, with a HUMAN knob. Based on GR!MM; in development, not yet tested on a real FM-1.
+  - [Site](https://saulofilho.github.io/coqui-fm1/) — Style demos, browser emulator and installer.
+  - [Code](https://github.com/saulofilho/coqui-fm1) — Source repository.
+- **Rhythmer** — GPL-3.0 six-track groovebox (beta) built on JIANT: synthesized drums, nine synth models, 303-style acid generation, playable breakbeats and a browser editor. The beta awaits physical FM-1 revalidation and the reported hardware audio artifacts are not yet confirmed resolved; back up first.
+  - [Site](https://jazzyrhythmer.github.io/Rhythmer/) — Project page and installer.
+  - [Code](https://github.com/JazzyRhythmer/Rhythmer) — Source repository and beta releases.
+- **JAZZY OS** — GPL-3.0 beta groovebox firmware by the Rhythmer author, built on RHYTHMER and JIANT: 31 sound engines, 1,221 sounds, animated engine screens, MIDI sidechain and USB MIDI Host. The LXR-02 factory preset data and the Amen/Think recordings carry separate rights (see its licensing notes).
+  - [Site](https://jazzyrhythmer.github.io/Jazzy/) — Engine animations, [installer and backup](https://jazzyrhythmer.github.io/Jazzy/installer/) and [field manual](https://jazzyrhythmer.github.io/Jazzy/manual/).
+  - [Code](https://github.com/JazzyRhythmer/Jazzy) — Source repository and [releases](https://github.com/JazzyRhythmer/Jazzy/releases/tag/v0.1.0-beta.1).
+- [SLOOP Dub](https://github.com/altessproduction/sloop-dub-fm1) — GPL-3.0 SLOOP build for reggae and dub with a French quick-start and a [browser version](https://altessproduction.github.io/sloop-dub-fm1/dub/).
+- [piterfly](https://github.com/piotrwozniak/piterfly) — GPL-3.0 SLOOP extension with 24 persistent patterns and 128-position song arrangements; the repository is a distribution export with the upstream credits kept, and its Pages site (installer and editor) was not deployed yet at the time of writing.
+- **GabberBuddy** — GPL-3.0 non-commercial hack of X0X for experimental noise and gabber: a Style knob on the 909 kit (saturated GAB-S, wavefolded GAB-F), a master section with hard-clip distortion, bit crusher and 3-band EQ. Early: run in a simulator and CI builds, little time on a real FM-1; at your own risk.
+  - [Code](https://github.com/gybe808-dotcom/GabberBuddy) — Source repository.
+- **FM-23** — GPL-3.0 mental tekno / tribe groovebox (in development): 303 acid bass, Carnac/Moog-style lead and drones and synthesized tribal percussion. The repository carries `AGENTS.md` and `CLAUDE.md`, so it looks AI-assisted.
+  - [Site](https://marcocasanova00.github.io/FM-23/) — Project page.
+  - [Code](https://github.com/MarcoCasanova00/FM-23) — Source repository.
+- **Argo (echoe)** — GPL-3.0 Felucca branch without the samples, adding the SHDRUM engine, three Mini-tone engines and Jiant's drum engine; written with a free LLM, per its description. Web installer with a "Return to official V15" option.
+  - [Site](https://echoe.github.io/argo_fm1/) — Web installer.
+  - [Code](https://github.com/echoe/argo_fm1) — Source repository and releases.
+- **Compás** — GPL-3.0 rhythm-section firmware (English and Spanish `.fwsc`, Felucca family): a Latin band you cue with repertoire, one-click installer and a browser version.
+  - [Site](https://thebigbeat.app/compas/) — Project page, [installer](https://thebigbeat.app/compas/install/) and browser player.
+  - [Code](https://github.com/TexasRADIO/compas-firmware) — Source repository and [releases](https://github.com/TexasRADIO/compas-firmware/releases).
+- [Compás TEKNO](https://github.com/marcocasanova00/compas-tekno) — GPL-3.0 tekno conversion of Compás that replaces its sample bank with a French/tribe kit extracted from commercial UFO hardtekno, tribecore and tribe190 Electribe banks (the rights to those samples are not addressed here).
+- [GlitchDrums FM1](https://github.com/distraub/glitchdrums-fm1) — GPL-3.0 eight-lane drum synthesizer by Alex Matheu, testable as a RemoteFM1 `.rfm1` (in the releases) and in the browser, with GlitchStep-style swing. By its own README it has not been tested on a physical FM-1: the native `.fwsc` candidate still needs device checks of CPU, USB, saving and recovery.
+- **Tack** — GPL-3.0 seven-voice digital drum synth with a step sequencer, using the LXR-02 sound engine (Sonic Potions / Erica Synths) and shipping both as FM-1 firmware and as CLAP, VST3 and Audio Unit plugins. Not affiliated with Erica Synths, Sonic Potions or M-VAVE.
+  - [Site](https://oikoaudio.com/tack/) — Project page, browser trial and FM-1 installer.
+  - [Code](https://github.com/oikoaudio/tack) — Source repository and releases.
+- **DWNLO** — GPL-3.0 drum machine and synth firmware (beta): five simultaneous parts (909, 808, 303, 808 Bassline, BLIP) with up to 64 steps each, patterns chained into songs, recordable knob moves, and shared reverb, tape delay and compressor; USB MIDI and audio input. There is no web installer (installs from the command line), and the author warns it is unofficial and at your own risk; a safe mode and `tools/fm1_rescue.sh` (Mac) restore stock firmware.
+  - [Site](https://jeffwebb-to.github.io/dwnlo/) — Project page and manual.
+  - [Code](https://github.com/jeffwebb-to/dwnlo) — Source repository and 0.1-beta `.fwsc` release.
+- [CHiP-FM1](https://github.com/jeffwebb-to/chip-fm1) — GPL-3.0 chiptune fork of DWNLO by the same author: it keeps DWNLO's five-part sequencer, songs, p-locks and effects but swaps the parts for 8-bit sound-chip voices (a demoscene kit, a Game Boy-style DMG kit, a C64-style SID bass/lead, an OPL2-style ADLIB FM voice and a ProTracker-arpeggio MOD pluck). Supports the newer UC25HQ80 units. No release yet: build from source; use at your own risk. AI-assisted (Claude commits).
+- **PHREAK** — GPL-3.0 six-track groovebox (three synth, three drum tracks) built on SLOOP and Felucca: drum kits from WAV files on a USB stick, with envelope, resonant filter, LFO, bit crush, drive and loop per sample, and eight song sections. A personal fork tested on one FM-1; install at your own risk.
+  - [Code](https://github.com/dagnazty/phreak-fm1) — Source repository, build scripts and guides.
+- **RIDDIM ROOTS** — Generative reggae/dub band firmware on the official FM1 Open SDK: six players, 11 styles from ska to deep dubstep, transitions and an "evolve" control, playable from the panel or an Alesis Vortex Wireless 2 over MIDI. README in Ukrainian; the `.fwsc` is in the repository. The LICENSE.md reuses M-VAVE's FM1 app licence text (GPL-3.0 with an SDK linking exception); check THIRD_PARTY.md before reuse.
+  - [Code](https://github.com/tskorbenko/riddim-roots-fm1) — Source repository and firmware package.
+- **FM Stud1o** — GPL-3.0 eight-track groovebox firmware based on Felucca (piano roll, drum grid, song arranger, mixer, FX) with a browser emulator; no release yet, so it is built from source (`build.sh`, then `tools/fm1_install.py`). The README states it is installed at your own risk and describes the way back to the official firmware.
+  - [Code](https://github.com/mpasteau/fm-stud1o-fm-1-firmware) — Source repository.
+- **FM1 DnB (break174)** — Russian-language GPL-3.0 drum-and-bass groove firmware (alpha, 166 BPM, procedurally synthesized drums, no original break recordings). The author has not yet checked this version on a physical FM-1.
+  - [Site](https://eremansim.github.io/Fm1dnbchatgpt/) — Sound lab and project page.
+  - [Code](https://github.com/eremansim/Fm1dnbchatgpt) — Source repository and `.fwsc`.
+- **BoopBox** — GPL-3.0 renamed fork of SLOOP (continuing from SLOOP, with its own version numbering): an eight-track live groovebox with six synths and two drum machines by default, twelve synthesis engines, 153 sounds and 37 drum kits. Guides in English and French, web editor and browser installer on the site. It updates an FM-1 running SLOOP or Felucca, but SLOOP projects and songs do not open in BoopBox (back them up first); presets, samples and settings are kept, and you can go back to SLOOP.
+  - [Site](https://josh-mcfarlin.github.io/boopbox/) — Installer, guide, manual and web editor.
+  - [Code](https://github.com/Josh-McFarlin/boopbox) — Source repository.
+- **DICE** — GPL-3.0 drum machine firmware that fetches its own sounds over WiFi: eight lanes and a 16-step sequencer, each lane drawing a random CC0 one-shot from the sample-pi catalog (download over HTTPS from `raw.githubusercontent.com`), with lock and re-roll. **A first version, not yet tried on an FM-1 according to the README**; patterns and kits are not saved, the server certificate is not checked, and a `probe/` test firmware times the downloads. No release; AI-assisted.
+  - [Code](https://github.com/Gadlele/dice) — Source repository.
+- **DUBPLATE** — GPL-3.0 dubstep groovebox firmware, a fork of DARK-1 (`.fwsc` in the releases): ten styles of ten factory pieces each, with their own drums, sub, bass, leads and screen scenes, an auto-DJ that plays a set by itself, and a composer you can play and record along with. The package carries its own update loader so you can go back to another firmware; the README says it has been tested on one FM-1 and asks you to back up saved pieces first.
+  - [Site](https://kylewerle.github.io/DUBPLATE/) — Project page, installer and a browser emulator ([emulator](https://kylewerle.github.io/DUBPLATE/emu/)).
+  - [Code](https://github.com/KyleWerle/DUBPLATE) — Source repository and releases.
+- **Mashine 4 MPE** — GPL-3.0 four-track MPE groovebox by Kuwa Mashine (public playtest, with `.fwsc`, source zip, manual PDF and SHA256SUMS in the releases): Circuit 8 drums, bass and chords on the first three knobs, and a fourth part played from a LinnStrument or another lower-zone MPE controller with oscillator cross-modulation under knob four; 16 factory sets, 16 user slots and 32 melodic presets.
+  - [Site](https://kuwamashine.com/mashine-4-mpe/) — Project page and installer, with a [playable browser edition](https://kuwamashine.com/mashine-4-mpe/play/).
+  - [Code](https://github.com/KuwaMashine/mashine-4-mpe) — Source repository and releases.
+- [KLP Darkvave](https://github.com/Kaikani/klp-darkvave) — MPL-2.0 EBM and darkwave box (`.fwsc` in the releases): seven keys fire seven beats, each with its own drum pattern and 16th-note bassline, with a six-voice lead (mono when a patch has glide) over a tempo-synced delay and reverb; beats, basslines and patches are all editable on the device, and every sound is synthesised, with no samples. Built on fm1-base.
+- **TECHNOBOX** — MPL-2.0 Berlin techno groovebox firmware (German README): four kick machines, 9 percussion and 11 bass/synth machines, a Rumble Machine that turns the kick into a reverb/delay tail, an editable Volume Shaper and a sample-accurate step sequencer with locks, micro-timing and ratchets; it ships a browser emulator running the same C engine as WebAssembly. **Not tested on hardware**: the README says the device package builds and passes the fm1-base checks but was never installed. `technobox-0.2.0.fwsc` is in the repository's `release` folder, with no GitHub release. **AI-assisted** (Claude co-authored commits).
+  - [Site](https://rahelpuest.github.io/technobox-fm1/) — Emulator, studio view, manual and installer.
+  - [Code](https://github.com/RahelPuest/technobox-fm1) — Source repository.
+- **PlayLoop FM** — GPL-3.0 drum machine firmware (`.fwsc`) ported from PlayLoop for the Playdate, with the Playdate author credited in the README: four tracks of 16 steps, 48 factory sounds, 16 punch-in effects, song mode and a 16-song library, with a 1-bit look redrawn for the 240 × 240 screen. **AI-assisted** (Claude co-authored commits).
+  - [Site](http://playloop.perplexon.com/) — Manual and a mirror page that shows the FM-1 screen on a computer or iPad over USB (the HTTPS address did not answer).
+  - [Code](https://github.com/PerplexOn/playloop-fm) — Source repository.
+- [KINETIK-1](https://github.com/zrm111ll/kinetik-1) — 8-track hybrid drum machine and rhythm generator firmware (`.fwsc`) with 11 synthesis engines (808 and 909 kicks, gabber and hardstyle kicks, Machinedrum-style FM and clang percussion and others), 96 presets, 18 genre generators and USB-MIDI control, on Felucca. No licence declared.
+- [MIDNIGHT CLUB](https://github.com/zrm111ll/midnight-club) — Deep house and UK garage / 2-step groovebox firmware (`.fwsc`) by the KINETIK-1 author, on Felucca: 16 FM chord-stab patches, 8 bass patches with 8 bassline styles, 28 drum and vocal-chop samples in six kits, 16 progressions and a sequencer with Euclidean patterns, parameter locks and live fills. No licence declared.
+- [Twirl](https://github.com/euskali/FM1-TWIRL) — GPL-3.0 child-friendly music tracker built on Dinghy: tracks as coloured lanes, notes as blocks dropped in with the keys, patterns chained into a song, six tracks (drums, bass, lead, keys, pad, bell) with chords, recording with a count-in, eight songs and twenty sounds. A release with `.fwsc` exists, but **the README says it has not yet been tried on an FM-1** (built and run on a computer only). Unofficial. **AI-assisted** (Claude co-authored commits).
+- [FM-1 Drum](https://github.com/bmontt/fm1-drum) — GPL-3.0 sample drum sequencer (`.fwsc`), a fork of Charles Vestal's X0X (itself a Felucca fork): eight sample lanes, a sample adjuster, pattern tools and effects. The README (7 December 2026) says it runs on one real FM-1 (new flash chip, with m-bootloader) and that the factory samples still need better sound quality. **AI-assisted** (Claude co-authored commit).
+- [Balsas Groovebox](https://github.com/jordanaftermidnight/balsas-groovebox) — Groovebox firmware (`.fwsc` with SHA256SUMS; the repo mixes two licences, each source file carries an SPDX line): six synth parts, eight drum lanes with four kits and a custom one, delay, reverb and chorus, a step sequencer with parameter locks, a song chain, an arpeggiator and chords, and MIDI clock and start/stop for a Push 3. The README says it is in development and runs on one unit, the author's; it replaces M-VAVE's firmware, and the way back needs M-VAVE's own firmware file, which the project does not provide. Per-test log in `docs/device-tests.md`.
+- **Nocturna Mandala** — Closed-source psytrance groovebox firmware (`.fwsc` in the releases; proprietary end-user licence, all rights reserved, binary only): ten tracks (synthesised kick, rolling FM bass, percussion, four-operator FM voice, acid line, pad), a 64-step sequencer with per-step probability, ratchets, slides, parameter locks and recorded automation, 16 scenes, a 64-part arrangement, send delay and reverb, and four project slots; you record over USB audio. The README lists the supported flash chips (`856014` and `B36014`), tells you not to flash any other, warns that flashing erases projects and samples, and does not state a hardware test. Independent, not affiliated with M-VAVE. **AI-assisted** (Claude co-authored commits).
+  - [Site](https://nocturna-fm.github.io/nocturna-mandala/) — Project page, [browser emulator](https://nocturna-fm.github.io/nocturna-mandala/emu/) and [web installer](https://nocturna-fm.github.io/nocturna-mandala/install/) (Chrome or Edge).
+  - [Code](https://github.com/nocturna-fm/nocturna-mandala) — Releases, manual and install notes (the repository holds no firmware source).
+- **Undertow** — GPL-3.0 six-track groovebox firmware by MCopper, based on skiff-atlatl by LIkst4 (`.fwsc` in the releases): polyphonic synths, drum kits, a sequencer, 20 projects, a performance mode with intros, builds, drops, fills and breaks, your own samples (one bank of up to 16 sounds sharing about 1.4 seconds), USB MIDI and audio, screen mirroring, a web editor and a DAW plugin. The README does not state a hardware test.
+  - [Code](https://github.com/MJCopper/Undertow-FM1) — Source repository, web editor, plugin, example projects and releases.
+- **MY-SLOOP** — GPL-3.0 personal custom build (`custom-cut` branch) of SLOOP, not an official SLOOP release: fewer factory sounds, the Salamander grand piano ("CONCERT") in place of SLOOP's piano, a pop-up sound list on the PRESETS knob, an acoustic kit without hand percussion, and its own boot logo and name. French quick-start guide. No release. **AI-assisted** (Claude co-authored commits).
+  - [Code](https://github.com/Sibgat-Ul/MY-SLOOP) — Source repository and guides.
+- **GMACHINE** — Euclidean drum machine firmware on fm1-base: a Euclidean sequencer, two drum engines (an analogue envelope one and a two-operator FM one, no samples) and voice select on the black keys. Has a browser emulator. The README says "Not flashed" (back up with M-Flasher before installing). No release.
+  - [Site](https://garyburton.github.io/gmachine-fm1/) — Page and browser emulator.
+  - [Code](https://github.com/garyburton/gmachine-fm1) — Source repository.
+- **SUBMERGED** — MPL-2.0 dub techno firmware after Porter Ricks and Basic Channel: a deep 4/4 kick, a sub drone pumping against it, a buried chord under a slow resonant low-pass, all in AMBI-DUB's tape echo, with noise, metal, bubbles and four crushed sirens on the keys. The README calls it a working name in development: no release, install the `.fwsc` from the build artifacts of the Actions runs. **AI-assisted** (Claude co-authored commits).
+  - [Code](https://github.com/sethgraves/submerge) — Source repository.
+- **AmperBeats** — MPL-2.0 eight-track sample groovebox inspired by the Elektron Digitakt: per-track filter, envelopes, LFO and overdrive, delay, reverb and a sidechain compressor, a 16-step sequencer with parameter locks and trig conditions, 16 patterns, up to 127 of your own samples (Sample Workshop page, Chrome only) and Digitakt-style MIDI CCs. Releases (`.fwsc`, installed from The Firmware Hub), English and German README. **AI-assisted** (Claude co-authored commits).
+  - [Site](https://zedehzedeh.github.io/AmperBeats/) — Manuals and tools.
+  - [Code](https://github.com/Zedehzedeh/AmperBeats) — Source repository and releases.
+- **CUdGEL** (formerly Velvet Static) — Industrial FM drum and synth firmware on M-VAVE's open V14 SDK by VoXTECH: eight overdriven tracks, a 64-step polymetric sequencer, LFOs, song mode, chorus, delay and gated reverb, with a black-on-red screen. The README says it runs in the emulator but is **not yet confirmed on every FM-1 hardware revision**. The release has no attached `.fwsc` when checked, so build it from source. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Code](https://github.com/voxmnemonic/CUdGEL) — Source repository, how-to-play guide and emulator link.
+- **BRUER BLEEPY** — MPL-2.0 bleep and hypnotic-techno firmware: a 16-step random sequencer with a percussive three-operator FM voice, resonant low-pass filter and assignable LFO, for use next to a drum machine. `.fwsc`, installed with fm1-base's installer.
+  - [Code](https://github.com/bruer80/fm1-bleep) — Source repository and releases.
+- **POLYCHORD** — GPL-3.0 personal fork of SLOOP that adds chord playing: the lowest twelve keys choose the chord type and the keys above play its root, with the chord name on screen and a 3D oscilloscope. The rest of the README is SLOOP's own (its install links are SLOOP's) and warns that a cut-off flash can leave an FM-1 unable to start. No release. **AI-assisted** (Claude co-authored commits).
+  - [Code](https://github.com/BreezCom31/polychord-fm1) — Source repository.
+- **πToresQ FM-1** — Drum machine firmware with eight synthesized drum voices, a 16-step sequencer with 12 patterns per kit and built-in reverb and delay, plus Windows and Android USB companion apps that import Microtonic `.mtpreset` kits, back up and restore the preset bank as a ZIP and mirror the FM-1 screen and audio (`.fwsc` firmware, Windows `.exe`, Android `.apk` and an English PDF guide). Binaries only: the repo has no licence and no source, and the release ships the third-party MPL-2.0 sources and notices; the README says Microtonic is a Sonic Charge product and the project is independent.
+  - [Code](https://github.com/timomacquis/piToresQ-FM1-Public) — Repository, README and screenshots.
+  - [Releases](https://github.com/timomacquis/piToresQ-FM1-Public/releases/latest) — Firmware, companion apps and user guide.
+- [VIBEMACHINE BEAT EDITION](https://github.com/nykshox-dot/vibemachine-beat-edition) — Synthesized drum machine firmware from the VIBEMACHINE Android groovebox (`.fwsc`): 25 kits, 8 parts, up to 64 steps with accent, roll and swing, 6 banks × 16 patterns, song mode, random patterns by style, 11 live FX on the black keys (29 types), MIDI over USB, DIN and Bluetooth with Akai APC mini support, and Bluetooth linking of two FM-1s. Built on M-VAVE's FM1 Open (V14) SDK, GPL-3.0 with the SDK's closed sound-engine binary; the stock factory projects, samples and DX7 libraries are removed to make room. Manual in Spanish. **AI-assisted** ("vibecoded", per the README).
+- [VIBEMACHINE WAVE EDITION](https://github.com/nykshox-dot/vibemachine-wave-edition) — Synth groovebox sister of the BEAT EDITION (`.fwsc`): three synth tracks (bass, lead, keys) from 40 sounds with deep synthesis editing, a 64-step notes sequencer with scale-guide LEDs, a bass/lead/chord generator, the same 11-key FX rack, MIDI over USB, DIN and Bluetooth, and sync with a second FM-1. Same FM1 Open base and licence notes as the BEAT EDITION. **AI-assisted** ("vibecoded", per the README).
+- [midirain-fm1](https://github.com/mxnchv/midirain-fm1) — Spanish-language fork of M-VAVE's official FM1 Open V14 (GPL-3.0 with M-VAVE's SDK linking exception per `LICENSE.md`) that adds midirain, a MIDI effect where rain falls on columns of notes and every drop that hits the ground triggers a note on an FM-1 track, on its own page (HOME+ARP). Flash is almost full, so it drops the Held mode and the built-in copy of the 128 factory DX7 sounds; those must be saved in the voice library first. No release (build from source); AI-assisted.
+- **JamesOS** — GPL-3.0 groovebox firmware by Aaron Grando (Gjelly), with `.fwsc` packages, source tarball and SHA256SUMS in the releases: polyphonic Plaits synths, a drum kit, a sequencer and a song arranger, plus a browser Project Editor and a command line that edit a song while it plays. JamesOS-K brings it to SMK-37 family keyboards such as the SMK-37 Pro. Independent, not an M-VAVE firmware.
+  - [Site](https://gjelly.com/JamesOS) — Install, manuals and what's new.
+  - [Code](https://github.com/aarongrando/JamesOS) — Source and releases.
+  - [Command line](https://github.com/aarongrando/jamesos-cli) — GPL-3.0 `jamesos` command line (JCP control protocol).
+  - [Plaits engines](https://github.com/aarongrando/jamesos-plaits) — GPL-3.0 adaptation of the Plaits engines and stmlib for the FM-1 and SMK-37 Pro processor, with a C interface and render-time benchmarks, for firmware developers. **AI-assisted** (commit history includes Claude co-authored commits).
+- **CalmVave** — Fork of M-VAVE's official open firmware (FM1 Open V14) with a hidden "Calmy Jane" mode, entered by holding OCT- and OCT+ for a second: ACID (303-style bass), NEON (supersaw), FOLD (wavefolder) and strings engines plus a groovebox step sequencer; otherwise it behaves as the stock firmware. GPL-3.0 with an additional linking permission, and the proprietary SDK binaries keep their own terms (`THIRD_PARTY.md`). No release: build from source (`build.bat`). AI-assisted.
+  - [Code](https://github.com/CalmyJane/CalmVave) — Source repository.
+- **CLATTER Pocket** — CLATTER's generative drum synthesis (built on the Erica Synths LXR-02's open-source sound engine) as FM-1 firmware via M-VAVE's open SDK: 16-step sequencer on seven tracks, 16 kits and on-device kit generation. Experimental: the author states nothing has run on real hardware yet (only the emulator) and that the installer is tested only against a simulated device.
+  - [Site](http://clatter-pocket.allmyfriendsaresynths.com/) — Browser demo and installer.
+  - [Code](https://github.com/clickysteve/clatter-pocket) — Source repository.
+- **Sill** — Generative 90s eurodance (built on Daurade and Tuna): press PLAY and it writes a song with offbeat basses, piano and supersaw stabs, a hook, a choir and a final key change; ten styles on two sides (CLUB and RADIO).
+  - [Site](https://delirioux.github.io/sill/) — Project page.
+  - [Code](https://github.com/delirioux/sill) — Source repository.
+- **LUXR** — Drum machine in the style of the Sonic Potions LXR with eight sounds and a sample layer using the original LXR transient samples, on the Felucca platform; documentation in German.
+  - [Site](https://orbitator.github.io/LUXR/) — Project page and emulator.
+  - [Code](https://github.com/Orbitator/LUXR) — Source repository and releases.
+- **smileyface** — Acid workflow firmware: write a pattern (or roll the dice with the LFO button) and twist the knobs; beta.
+  - [Site](https://ihavenocluewhatimdoing.com/smileyface/) — Project page and online player.
+  - [Code](https://github.com/pbarilla/smileyface) — Source repository and `.fwsc` release.
+- [Jam Playground](https://github.com/BunnyOrchard/jam-playground) — Generative music groovebox that starts playing on power-up and keeps creating tunes, changing sounds and mutating patterns, with an auto-song mode you can take over at any time.
+- **Daurade** — "Grooves in chrome": ten styles on two sides (CHROME and SESSION) with a filtered loop that opens over sixteen bars, a pumping mix, a robot voice singing the hook and four steering knobs; built on Tuna.
+  - [Site](https://delirioux.github.io/daurade/) — Project page.
+  - [Code](https://github.com/delirioux/daurade) — Source repository.
+- [BB1](https://github.com/TexasRADIO/bb1-firmware) — Two drum machines, a bass synth, tape echo and spring reverb (GPL-3.0); release includes the sound bank and the source archive.
+- [fntsmg-1](https://github.com/fantasmogenesis/fntsmg-1) — Groovebox firmware on Felucca with 8 tracks, 18 own engines, a 32-step sequencer with locks, conditions, probability and ratchets, 16 live effects, 8-track USB audio and MIDI over USB and TRS; documentation in Spanish.
+- [Dungeon Tracker](https://github.com/BourbonWX/Dungeon-Tracker) — Felucca fork: old-school tracker-style FM groovebox with a dungeon crawl played by the song; `.fwsc` in the releases.
+- [SPAMPY](https://github.com/Spampy-Droid/SPAMPY-0.0-r949) — Felucca/SLOOP-based firmware with a synthwave interface, sound tools, scenes, drum processing, effects and games (Neon Pang, Neon Bubbles); `.fwsc` and source archive in the releases.
+- **TWIN-10** — GPL-3.0 pocket studio after the Korg DS-10: two monophonic synths with patch panel, four drum parts, X/Y pad, effects, 32 sounds, arpeggiator and 6-track sequencer. Documentation in French.
+  - [Site](https://pjac1810.github.io/twin10/) — Project page and web installer.
+  - [Code](https://github.com/pjac1810/twin10) — Source repository.
+- **GRVBOX** — GPL-3.0 groovebox after the Roland MC-303: 8 parts, real-time and step recording (TR-REC), arpeggiator, reverb, delay and chorus. Built on foma; documentation in French.
+  - [Site](https://pjac1810.github.io/grvbox/) — Project page and web installer.
+  - [Code](https://github.com/pjac1810/grvbox) — Source repository.
+- **BEATPEN** — GPL-3.0 stylus-style beat maker after the Stylophone BEAT: 12 pads, DRUMS and BASS modes, four sound packs, a two-bar layered looper and four patterns. Built on foma; documentation in French.
+  - [Site](https://pjac1810.github.io/beatpen/) — Project page and web installer.
+  - [Code](https://github.com/pjac1810/beatpen) — Source repository.
+- [GLITCH](https://github.com/ttreu/fm1-glitch) — Microsound/glitch drum machine firmware (FM1 Open based): fully synthesized clicks, click trains, noise snaps and micro kicks, loops that mutate bar to bar, stutter/ratchet/reverse on the keys; `.fwsc` and HTML installer in the releases. Beta hobby project that runs on a real FM-1.
+- **Ravel** — Pocket groovebox for sound design: eight tracks (four synth tracks with VA, Casio CZ and other engines, two strike/modal tracks, two tape tracks with MLR playheads, Beads grains and slicing), a shared capture tape, an 8×8 "influence" grid where any track can modulate or trigger another, and a step/graph sequencer with parameter locks and ratchets. Playable in the browser emulator; at the time of writing the author states the firmware builds but has not been run on a real FM-1.
+  - [Site](https://de-pattern.github.io/Ravel_FM1/) — Project page with browser emulator.
+  - [Code](https://github.com/Kenneth-Rakentine/Ravel-FM1) — Source, `.fwsc` release and PDF manual.
+- **MC-1** (formerly MCFM-1) — Original 1990s-style groovebox firmware: three melodic parts, each with an LA-inspired or 303-inspired engine (128 presets), plus a 16-lane synthesized drum part with eight kits, four patterns, step editing, recording, accent, and slide. Experimental build that passes host tests but has not been verified booting on a real FM-1.
+  - [Code](https://github.com/dspaudio/mc-1) — Source repository (not affiliated with Roland or M-VAVE).
+- [MYCELIUM](https://github.com/megagott/mycelium-fm1) — Free open-source Forest, Psytrance, Goa, and Hitech firmware built on Felucca and SLOOP, with original drum assets and four factory songs; the release is a test build (installable `.fwsc` in the releases, with a published SHA-256).
+- **TRIBE** — Ten-track groovebox firmware where any engine plays on any track: kicks, 909 and 808 voices, and a 303, sixteen clips per track, scatter effects, two master effects, and four assignable master knobs.
+  - [Site](https://apiel.github.io/fm1-tribe/) — Project page.
+  - [Code](https://github.com/apiel/fm1-tribe) — Source repository.
+- **HYP-1** — Hypnotic techno and acid machine that plays from power-on (a breathing pad, a deep drone, a generative 303 line, and grain over drums you sequence), with pattern flips on the bar, breakdowns, and recording of the whole performance into a DAW.
+  - [Site](https://rustypawz.github.io/fm1-HYP1/) — Project page.
+  - [Code](https://github.com/RustyPawz/fm1-HYP1) — Source repository.
+- **Araminta** — Opinionated Felucca fork adding JIANT's DRUM-X and punch-ins, Sloop's free take, a mixer solo, Felucca's flat look, and an effects list you chain or send.
+  - [Site](https://wulgaren.github.io/Araminta/) — Project page.
+  - [Code](https://github.com/Wulgaren/Araminta) — Source repository.
+  - [Araminta FM-1 ⇄ iPhone](https://vuillem.github.io/Araminta-FM1-Iphone/) — Unofficial GPL-3.0 French-language web pages ([source](https://github.com/vuillem/Araminta-FM1-Iphone)) to back up Araminta projects to an iPhone over USB and play with tempo, euclidean rhythms and an XY pad (FM-1 Lab, a prototype). Tested only with Araminta v4.9 and with the Web MIDI Browser and MIDIWeb apps, since Safari and Chrome on iPhone have no Web MIDI.
+- **SIREN** — GPL-3.0 "rave that writes itself" by SLOOP's author (experimental), built on Clipper and SLOOP: press PLAY and it writes a whole track (drums, bass, arpeggio, hook, pad, stabs, risers, intro, builds, breaks and drops) in the key and tempo of its style, then moves on to the next. Passes its tests on a computer and is being tested on the FM-1; installers can return to the official firmware, SLOOP or Clipper.
+  - [Site](https://isod89.github.io/siren-fm1/) — Project page and installer.
+  - [Code](https://github.com/isod89/siren-fm1) — Source repository and releases.
+- **LOOM-8** — Pocket groovebox by Charles Vestal: eight coloured instrument tracks on eight synth engines plus a sample player, break slicer, and drum kit, a 64-step sequencer with parameter locks, arp/strum/hold players, "weave" crossing of two patterns, momentary throws, and a conductor track that moves the song through a progression.
+  - [Site](https://charlesvestal.github.io/fm1-loom/) — Project page.
+  - [Code](https://github.com/charlesvestal/fm1-loom) — Source repository.
+- [Algol and friends](https://github.com/romanjeff/fm1-loom-algol) — Unofficial GPL-3.0 fork of LOOM-8 by Jeff Roman, with a song machine, a four-voice fugue generator and two drum sound packs ([installer](https://romanjeff.github.io/fm1-loom-algol/)). The first install overwrites the factory settings of a V015 unit (back up first), do not install on V016, and the README says no FM-1 had run these files when it was written. AI-assisted (the README says so).
+- **Ravel** — Eight-track sound-design groovebox whose tracks synthesize, catch what they play onto a shared tape, and cut it up and rebuild it, with six engines (VA, PD, FM, PHYS, and more). Its project page offers a browser emulator, manual (with PDF), and a downloadable `.fwsc`; the author's earlier notes said it had not yet been run on a real FM-1, so treat it as experimental.
+  - [Site](https://de-pattern.github.io/Ravel_FM1/) — Emulator, manual, and firmware download.
+  - [Code](https://github.com/De-Pattern/Ravel_FM1) — Source repository (the previous `Ravel-FM1` repository has been superseded).
+- **ESTAMPIE** — Lively mediæval groovebox firmware (a GHOULBOX / Felucca fork) for tavern and court dances: plucked lutes and citoles, buzzing hurdy-gurdies, shawms and bagpipes over drones and frame drums.
+  - [Site](https://fm-1.drewr.dev/estampie/) — Project page, firmware download and licences.
+  - [Code](https://github.com/ocean/estampie) — Source repository.
+- **MORPHEUS** — Eight-track ReBirth-style acid techno groovebox (808, 909, dual 303s, Amen breaks, FM lead, sub synth) with a Reason Matrix-style pattern sequencer.
+  - [Site](https://benbadio.github.io/morpheus-fm1/) — Project page.
+  - [Code](https://github.com/benbadio/morpheus-fm1) — Source repository.
+- **Finton** — Six-track trance firmware with a Web MIDI flasher.
+  - [Site](https://justynroberts.github.io/fm1-finton/) — Project page and flasher.
+  - [Code](https://github.com/justynroberts/fm1-finton) — Source repository.
+- **Chipbox** — Chiptune "grovebox" with NES, Game Boy, and Master System sound in three main views.
+  - [Site](http://ihavenocluewhatimdoing.com/chipbox/) — Project page.
+  - [Code](https://github.com/pbarilla/chipbox) — Source repository.
+- [MNM-1](https://github.com/sirpearson/fm-1-monomachine) — Italian-documented six-track monophonic groovebox inspired by the Elektron Monomachine, with a 64-step sequencer and three LFOs per machine.
+- [RIFT](https://github.com/Vaayaa/rift-fw) — Chinese-documented bass and sequencer firmware (GPL-3.0) with five engines (ACID, RUMBLE, REESE, GROWL, SCREAM), DNA-generated sequences, and 8-track stem audio over USB.
+- **Bigorna** — Firmware for rhythmic noise, power noise, industrial, and IDM that takes the Elektron Digitone II as its model: six tracks, four machines (4-OP, DRUM, WAVY, HIVE), Digitone-style pages, and a 16-step sequencer with parameter locks.
+  - [Site](https://nzimas.github.io/bigorna/) — Project page.
+  - [Code](https://github.com/nzimas/bigorna) — Source repository.
+- **HERA** — J-6-style chord groovebox: the workflow of the Roland AIRA Compact J-6 rebuilt for the FM-1, with a real screen to show it (independent project, not endorsed by Roland).
+  - [Site](https://benbadio.github.io/hera-fm1/) — Project page.
+  - [Code](https://github.com/benbadio/hera-fm1) — Source repository.
+- [WitchBox](https://github.com/davidpryan/witchbox) — Six-track groovebox for Burial-style 2-step and melodic dubstep: ghost vocals, a sliding sub, dusty chords, off-grid drums, and rain through dust, tape, echo, and plate, with pattern generators you can edit.
+- [Switch Blade](https://github.com/OllieNicklinUK/switchblade) — Free four-synth firmware (OB-Z, WAVE, NANO, JUNO), one machine per track with eight voices shared and no drums on purpose, built as a synth expansion for gear such as an Elektron Syntakt.
+- [VNL-1](https://github.com/pianomansam/fm1-vnl) — Lo-fi hip hop firmware built as an app on fm1-base.
+- [LUOGU](https://github.com/Reytian/fm1-luogu) — fm1-base firmware that plays Peking opera percussion patterns (锣鼓经) and 京胡 interludes of the sung modes.
+- **Spiral FM1** — Free open-source (GPL-3.0) live groovebox for Forest, Goa, Psytrance, Hitech, and TeKK sounds.
+  - [Site](https://spiralfractalplugins.github.io/spiralfm1/) — Project page.
+  - [Code](https://github.com/Spiralfractalplugins/spiralfm1) — Source repository.
+- **JAMTRACK** — Backing-band firmware (MIT app, MPL-2.0 base): drums, bass, chords and a synth line follow a chord progression you write as numbers (`1maj7 6m7 4maj7 5sus4`) in any key and time signature, in time with your loop pedal, with presets by genre, a browser emulator and a companion app.
+  - [Site](https://philip-bos.github.io/jamtrack-fm1/) — Guide, emulator, flasher and companion app.
+  - [Code](https://github.com/Philip-Bos/jamtrack-fm1) — Source repository and [releases](https://github.com/Philip-Bos/jamtrack-fm1/releases).
+- **fm-dub** — Dub reggae preamp-inspired fork of SLOOP (GPL-3.0).
+  - [Site](https://imijes.github.io/fm-dub/) — Project page.
+  - [Code](https://github.com/imijes/fm-dub) — Source repository.
+- [GROOVEDECK](https://github.com/anonymousacademe/fm-1-groovedeck) — Drum machine / groovebox built on Dinghy with 16 synthesized drums, a 16-step sequencer, 8 patterns, and 4 kits.
+- [shifl](https://github.com/schwartzworld/shifl) — Live groovebox firmware (GPL-3.0, based on Felucca) with advanced sequencing for composition and live play.
+- [OberVave 4x](https://github.com/rusbayzvuk-maker/OberVave-4x) — Fork of OberVave that builds its 8-voice analog-style synth into a four-track groovebox.
+- [TheReFmB1rth](https://github.com/AlexanderSeel/TheReFmB1rth) — Experimental four-machine acid groovebox (two 303-inspired mono synths plus drum machines) in the two-bassline / two-drum-machine workflow.
+- [FM1-REDACTED](https://github.com/immersiveworldshandbook-source/FM1-REDACTED) — Experimental four-track groovebox on Felucca with glitch drums, Buchla-inspired FM, noise and granular textures, and per-track randomness and mutation.
+- [RED MASS VAMPIRE OS](https://github.com/karlalex732-dotcom/RED-MASS-VAMPIRE-OS-FOR-M-VAVE-FM1) — Modified Felucca-family firmware (GPL-3.0, alpha, identity FM-1_906) by "Karsei": six tracks (five instruments plus drums) sharing eight voices, 256 built-in presets (including sampled pianos) with 32 user slots, a 32-row Song Mode, trap drum kits, and an English guide. The repository now holds the full firmware sources, tests, tools, banks, and build instructions (`BUILDING.md`), but no prebuilt `.fwsc` or Windows EXE is published and the alpha release has no attached files, so it must be built from source; physical FM-1 testing is still pending by the author's own account.
+- [Loom FM-1](https://github.com/Co-oscillator/Loom-FM-1) — Five-track polyphonic synthesizer, sampler, and groovebox firmware with a five-track mixer, sample-tape scrub, and a granular cloud.
+- [Cut-A-Dor](https://github.com/kidbee85-beep/cut-a-dor-release) — "Dirty little beat dojo" rhythm firmware by the same author, with dusty drums and eight recordable punches; repository only, same hosting caveat.
+- **UNIBOX** — Groovebox firmware that starts from FOMAJAM and adds synths, a step-pattern arranger, free recording, and a USB sampler.
+  - [Site](https://chinotto1.github.io/unibox/) — Project page.
+  - [Code](https://github.com/chinotto1/unibox) — Source repository.
+- **DUB-1** — Generative dub techno machine that plays itself from power-on: chord stabs through a resonant low-pass into a tape echo, FM pings on loops of unequal length, and a sub bass on one of five grooves.
+  - [Site](https://sbegueria.github.io/fm1-dub/) — Project page.
+  - [Code](https://github.com/sbegueria/fm1-dub) — Source repository.
+- **BLN-1** — GPL-3.0 Berlin techno fork of DUB-1: twelve presets, a one-press Drop, gliding tempo, set transitions and four new ping voices. Work in progress, with `.fwsc` releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ugobriasco.github.io/bln-1/) — Project page.
+  - [Code](https://github.com/ugobriasco/bln-1) — Source repository.
+- **X0X-RMX** — Independent fork of Charles Vestal's X0X (909, 808, two 303s, breakbeat player, song mode) with a Cream & Lilac exterior and added features.
+  - [Site](https://mr-roboto.github.io/fm1-x0x-rmx/) — Project page.
+  - [Code](https://github.com/Mr-Roboto/fm1-x0x-rmx) — Source repository.
+- **CRT-4** — Four-track groovebox that plays the sound chips of nine game consoles and home computers, each with its own drums, sixteen sounds, echo or reverb, and a screen dressed as that console.
+  - [Site](https://devrvega.github.io/CRT-4/) — Project page.
+  - [Code](https://github.com/devrvega/CRT-4) — Source repository.
+- **LCD-4** — Four-track pocket groovebox after the little synths in calculators: a drum machine and three synths in chainable 16-step patterns with sixteen punch-in effects, and a small LCD game on screen for each sound.
+  - [Site](https://devrvega.github.io/LCD-4/) — Project page.
+  - [Code](https://github.com/devrvega/LCD-4) — Source repository.
+- **FOMAJAM** — Nine-track groovebox made with the foma toolkit: modeled 808, 909, SDS-V, and CR-78 drum machines, drums from recordings of other classic machines' ROMs, or your own samples.
+  - [Site](http://konsumer.js.org/fomajam/) — Project page.
+  - [Code](https://github.com/konsumer/fomajam) — Source repository.
+- **winampFM Synth** — Winamp 2.x-style firmware based on SLOOP (GPL-3.0): sounds as a playlist, four-track loop recording, effects on sliders, and a line-only visualizer, with a 3D in-browser simulator and installer.
+  - [Site](https://hericdk.github.io/winampFM/) — Site, installer, and simulator.
+  - [Code](https://github.com/hericdk/winampFM) — Source repository.
+- **FM1-MOVE** — Eight-track groovebox firmware with a "Groove Engine" and a 240 × 240 performance interface; try it in the browser, then install from the manual and installer pages.
+  - [Site](https://nicodesy06.github.io/FM1-MOVE/) — Browser demo, installer, and manual.
+  - [Code](https://github.com/Nicodesy06/FM1-MOVE) — Source repository.
+- **JIANT FM** — "Bio-synthetic operating system" alternative firmware for playing live and building whole songs (synthesis, sequencing, mutation, performance); it is the firmware whose engines the Falua plugin runs.
+  - [Site](https://juanjiant-bit.github.io/JIANT/) — Project page.
+  - [Code](https://github.com/juanjiant-bit/JIANT) — Source repository.
+- [Delrio](https://github.com/jsopdebeeck/fm1-delrio) — Rhythm box of hand percussion (djembe, cajon, udu, clapsticks, maracas, triangle) for accompanying songs in a circle.
+- **ORBIT** — Groovebox built on SLOOP with OP-1-inspired screens (synth, drum, mixer, and an event tape for copying what the four tracks play), engines of its own, and a six-operator FM; installed from a terminal script rather than a browser page.
+  - [Site](https://dspaudio.github.io/orbit-web-emu/) — Browser emulator.
+  - [Code](https://github.com/dspaudio/orbit) — Source repository and releases.
+- [sloopDX](https://github.com/zvenson/dxsloop) — SLOOP variant by Dinghy's author with DX7 voice support (beta).
+- [SLOOP DX7 Banks](https://github.com/majnikool/sloop-fm1) and [SLOOP Floyd FM](https://github.com/renebohne/sloop-fm1) — SLOOP test builds: up to twelve named DX7 voice banks in its editor, and a four-operator FM engine with a live envelope oscilloscope; both are installed from the FM-1 Firmware Hub, and the first is a test build, so back up first.
+- **SLOOP ALG-05** — Independent experimental fork of SLOOP (Chinese-language documentation) with 16 synth engines including a 6-operator DX7, VA, plucked-string and additive engines, 93 factory voices, 37 drum kits, a live waveform on the edit pages, and a web installer and voice editor. Not released by SLOOP's author.
+  - [Site](https://shaw-core.github.io/Sloop_ALG02/) — Web installer and editor.
+  - [Code](https://github.com/shaw-core/Sloop_ALG02) — Source repository.
+- **Bubba Machine** — Spanish-language GPL-3.0 groovebox firmware written from scratch in C99: six tracks with a TR-style drum kit, a sampler, a bass, and three synths; it succeeds the author's earlier Bubba Box, whose repository and site are gone.
+  - [Site](https://erbubar23.github.io/bubba-machine/) — Project page with browser demo, manual, and changelog.
+  - [Code](https://github.com/Erbubar23/bubba-machine) — Source repository.
+- **ZP12** — Free 12-bit sampling drum machine firmware: 32 pads at 26.04 kHz, pitched without interpolation so the aliasing is part of the sound, with a browser sample editor (sample from a microphone, interface, or line-in and drop it onto a pad), backup tool, and printable cheat sheet.
+  - [Site](https://zp12.designburgapps.com/) — Project page with installer, sample editor, backup, and video.
+  - [Code](https://github.com/zvenson/zp12) — Source repository ("attempt to SP-12 on FM-1"); an [SMK-37 port](https://github.com/djStrombo/zp12-smk37) also exists.
+- [zp12-fm1-ucun](https://github.com/turbo399/zp12-fm1-ucun) — Unofficial ZP12 2.5 build with support for FM-1 units fitted with UCUN UC25HQ80 flash (while keeping Puya support), plus a Linux sample manager with MIDI loop export. Saving was confirmed on one newer FM-1 only; the repository holds only ZIPs (firmware, source and patch), with no licence declared.
+- **QUARTET** — GPL-3.0 four-track groovebox that simulates a four-piece band (lead, pads, bass, drums): 40 sounds, ten patterns per instrument, step and live recorders, arpeggiator, pedals and mixer.
+  - [Code](https://github.com/MammothCheese/quartet) — Source repository, with `.fwsc` in the releases.
+- [Bump It](https://github.com/epidex/bump-it) — GPL-3.0 build of SLOOP with a purple theme, an oscilloscope whose colours follow the sound's frequency and a custom boot screen (installer HTML in the releases). **Simulator only:** the README says it has never run on a real FM-1; back up first.
+- **Dark Funk Durcal Synt** — GPL-3.0 firmware for dark dance music (acid, breaks, jungle, drum'n'bass, rave, IDM), always in key and made to play live; the same project ships a browser groovebox, a one-click web installer, a Mac/Windows VST3/AU plugin and PDF manuals in English and Spanish. Developed with Claude (Claude co-authored commits).
+  - [Site](https://drophlex.github.io/dark-funk-durcal-synt-fm1/) — Project page, browser version, installer and plugin.
+  - [Code](https://github.com/drophlex/dark-funk-durcal-synt-fm1) — Source repository, with `.fwsc` and installers in the releases.
+- **U0U** — Drum machine firmware (GPL-3.0; `.fwsc`): the 16 white keys are the 16 steps and the 11 black keys the 11 drums, with a per-step FX engine on the master bus, 9 synthesized kits, per-step timing, roll, chance and pitch, 16 patterns chained into a song, two LFOs, Euclidean rhythms and USB MIDI clock. Young project, the README asks you to keep the official `FM-1.fwsc` to return to; **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://youlisse.github.io/U0U/) — Browser version running the same code as the instrument, with the installer at `/install/`.
+  - [Code](https://github.com/youlisse/U0U) — Source repository, with the release and `docs/FLASHING.md`.
+- [FM-1 modes](https://github.com/NikkiKoole/fm1-modes) — Extra modes on top of M-VAVE's official FM1 Open V14 kit (TEKNO, CR-78, rhythm box with 101 rhythms, bass player, six-voice synth, FX rack, loop deck, groovebox, a small game), opened from a launcher with HOME + ARP. **Developed and tested in the browser emulator only, never on a real FM-1;** GPL-3.0 with a linking exception plus proprietary SDK binaries (see `THIRD_PARTY.md`); **AI-assisted** (commit history includes Claude co-authored commits).
+- **OpenVALive FM-1** — MIT live-first virtual analog synth and drum machine on four looping tracks (`.fwsc`, Windows flash script and recovery tools): CAPTURE loops what you play, scene Morph, hold-to-play effects and a Creative Engine; documentation also in French. Sister project of OpenLiveSynth. **AI-assisted** (CLAUDE.md and Claude co-authored commits).
+  - [Site](https://tom-rfid.github.io/OpenVALive_FM-1/) — Project page.
+  - [Code](https://github.com/Tom-Rfid/OpenVALive_FM-1) — Source repository with the release.
+  - [Core](https://github.com/Tom-Rfid/OpenVALive_CORE) — MIT shared engine repository (desktop builds in the releases), with a browser [sound lab](https://tom-rfid.github.io/OpenVALive_CORE/lab/). AI-assisted (the repo has a CLAUDE.md).
+- [SLAP-5](https://github.com/CodingSlapfu/SLAP-5) — MPL-2.0 five-track groovebox (25 synth engines, 128 patches, nine visualizers). **Testing release only:** the README says to keep the package off physical hardware, since timing, flash compatibility and update recovery are unverified.
+- **MASHINA** — GPL-3.0 performance firmware (based on JIANT and Felucca) that turns the FM-1 into a six-track sound module for external MIDI keyboards and pads: ten melodic engines and four drum engines (48 editable pads), sounds assigned to MIDI channels, keyboard splits and velocity layers, up to two Bluetooth MIDI controllers beside the wired one, 128 replaceable presets and 8 projects with instant recall, with the song sequencer disabled. Eight shared synthesis voices across the tracks. Install from the web installer; a web library manages presets and projects, with reading, verification and optional backup.
+  - [Site](https://mishamashinamm.github.io/mashina-fm1-fw/) — Project page, with an emulator, manual and installer.
+  - [Code](https://github.com/MishaMashinaMM/mashina-fm1-fw) — Source repository.
+- **GhettoMachine** (formerly fm1-eight) — GPL-3.0 four-track groovebox firmware (909/808 drums, mono and poly synths or sampler per track, 64-step sequencer with 16 patterns, scene grid, 303 pattern generator, mastering chain). **No release;** it installs with fm1-base's `fm1_install.py` over USB-MIDI onto an FM-1 that already runs an fm1-base or Felucca firmware, at your own risk; **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ghettomachine.bongcult.com) — Browser version (the firmware compiled to WebAssembly) and how-it-works page.
+  - [Code](https://github.com/siddholdenried-del/ghettomachine) — Source repository, with the manual (the old `fm1-eight` name was renamed).
+- **Viber** — GPL-3.0 six-track groovebox firmware for the FM-1 and SMK-37 Pro, based on Skiff and Felucca: wavetable engine, two-page clips mode, on-screen knobs and a master VU meter. `.fwsc` in the releases; **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ant25fr.github.io/viber/webapp/installer/) — Web installer (WebUSB) that also restores the official firmware; the editor and a browser emulator are linked from the README.
+  - [Code](https://github.com/ant25fr/viber) — Source repository.
+- [RAVE FM 2](https://github.com/MorrisKraken/ravefm2) — GPL-3.0 early-hardcore groovebox firmware (`.fwsc` in the releases): six tracks, 108 kick presets, sliced breaks, a 909 kit, rave leads and live FX, sidechain on every track. **AI-assisted** (commit history includes Claude co-authored commits).
+- [MiniTraxFM](https://github.com/GuinanNo1/fm1-minitrax) — MPL-2.0 fork of LOOM-8 cut down to the Novation Circuit Tracks layout: it plays converted Circuit Tracks packs (a converter in `tools/ct2mtx/` turns a `.circuittrackspack` into a backup). **Early and not yet built for or run on a real FM-1** (host simulator only), no release, and the package identity is a placeholder; **AI-assisted** (commit history includes Claude co-authored commits).
+- [RhinoTiger](https://github.com/hacha/rhinotiger) — GPL-3.0 generative psytrance and hi-tech firmware (`.fwsc` and `.rfm1` in the releases, English and Japanese manual): it plays by itself in eight worlds while you steer with macro knobs. **AI-assisted** (commit history includes Claude co-authored commits).
+- [HAKKE](https://github.com/Lazersnake21/hakke) — MPL-2.0 90s Rotterdam gabber groovebox on fm1-base (`.fwsc` in the releases), with techno sounds as an option: ten parts, eight song slots with four sections, drops and black-key performance effects, all synthesized.
+  - [Site](https://lazersnake21.github.io/hakke/) — Browser emulator and installer.
+- [Kiframe Synth](https://github.com/kiframe/kiframe-fm1) — MPL-2.0 pocket groovebox with a band of pixel animals (`.fwsc` in the releases, English manual and Spanish guide): three note tracks and drums, eight chainable patterns, effects and USB audio. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://kiframe.github.io/kiframe-fm1/) — Installer, browser emulator and manual.
+- [RITMO-8](https://github.com/JaviDelgad0/fm1-groovebox) — GPL-3.0 eight-track sample groovebox (Spanish README) with parameter locks and trig conditions. No release, build it yourself (Windows and JieLi's compiler); the README roadmap still lists the test on the device as pending.
+- [Melisma](https://github.com/joelio/melisma-fm1) — GPL-3.0 "four-piece band you sit in with" firmware by Merlin Engines (`.fwsc` with checksums). **AI-assisted** (commit history includes Claude co-authored commits).
+- **BONBLOOP** — GPL-3.0 SLOOP derivative that adds a SYNTH MODE (three oscillators with wavetables, reverse, envelopes, LFOs, a filter and a built FX chain) plus chord voicings and more delay times. No release in the repo; **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://bonbap.com.br/bonbloop/) — Browser installer.
+  - [Code](https://github.com/henribon/bonbloop) — Source repository.
+- **GABBERKIX** — GPL-3.0 hardcore kick designer by Presethead: three layers (909-style midbody, punch, sub) pressed through clippers, played every beat or from keys and MIDI, with a randomizer, 16 presets, MIDI clock and offline rendering of kicks to audio. Built on fm1-base and Felucca's BSP; the installer can put M-VAVE's firmware back; runs on both flash chip variants. `.fwsc`; **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ejtb76.github.io/gabberkix/) — Browser installer and preset renderer.
+  - [Code](https://github.com/ejtb76/gabberkix) — Source repository.
+- **Telegram 101** — GPL-3.0 firmware with a 101-style lead, a Dillo acid bass and an 808 drum machine; "The Band" plays all three from the keys. Build 857 `.fwsc`; no AI markers found in the repository.
+  - [Site](https://thebigbeat.app/fm1/telegram-101/) — Player guide and browser installer.
+  - [Code](https://github.com/TexasRADIO/telegram-101-fm1-firmware) — Source repository and releases.
+- **FM-1 Again** — GPL-3.0 firmware by PolarPatch for warm, chopped, pumping electronic music: a garage groove with chords under the kick, soft electric piano, sung syllables or your own chopped recording on the keys, stutter and tape stop, ARP drops. It also adds Ableton Link over Wi-Fi and notes to a phone over Bluetooth or Wi-Fi MIDI. **AI-assisted** (commit history includes Claude co-authored commits). Early SMK-37 port: [FM-1 Again SMK-37](https://github.com/PolarPatch/FM-1-Again-SMK-37).
+  - [Site](https://polarpatch.github.io/FM-1-Again/) — Browser demo and installer.
+  - [Code](https://github.com/PolarPatch/FM-1-Again) — Source repository and releases.
+- **FREITAKT** — GPL-3.0 fork of Hortator with an Elektron Model:Cycles-style workflow: free polymeter and polyrhythm, parameter and machine locks, per-track arp and retrig. English and Russian manual, SAFE START path back to stock. No release in the repo; **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Code](https://github.com/StripedBear/freitakt) — Source repository.
+  - [Tutorial](https://john.hartnup.uk/fm1-freitakt-tutorial/) — Unofficial hands-on guide to the sequencer and to sound design, illustrated with the firmware's own screens ([source](https://github.com/ukslim/fm1-freitakt-tutorial), Unlicense; **AI-assisted**, Claude co-authored commits).
+- **3310** — Hypnotic techno arranger firmware built on M-VAVE's FM1 Open V14, styled after a two-tone phone screen (eight tracks, new ARRANGE page); GPL-3.0 with the FM1 Open SDK exception (GitHub shows no SPDX licence). **Experimental**: the author says it has not been tested on many physical devices and advises backing up first. No release; **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://orion-musica.github.io/3310_FM-1/) — Web installer.
+  - [Code](https://github.com/orion-musica/3310_FM-1) — Source repository.
+- [DUB](https://github.com/jmfk/dub-fm1) — GPL-3.0 experimental dub-techno firmware: four tracks, up to eight oscillators per synth track, an 11-part sample drum bank, mixer, modulation routing, two delays, reverb and sequencer. Starts at R39 with a prepared install package in the repository (no GitHub release); the author says **hardware performance and listening checks are still pending**.
+- [AutoJam FM-1](https://github.com/nasonliu/AutoJam-FM1) — GPL-3.0 improvising band and drum machine: press PLAY for lead, bass, harmony and drums, or play a phrase after REC and the band answers it over the next chords; styles include pop, 8-bit, synthwave, R&B and swing (Chinese-language README). `.fwsc` with source and checksums.
+- **RIDDIM** — GPL-3.0 roots reggae firmware: rocksteady, one drop, rockers, steppers and dub played live by a synthesized band (drums, sub bass, skank, organ bubble, melodica, horns) with a dub desk; Portuguese and English READMEs. **In development: not released and not yet tested on an FM-1**; **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://saulofilho.github.io/riddim-fm1/) — Project page.
+  - [Code](https://github.com/saulofilho/riddim-fm1) — Source repository.
+- [Percolator](https://github.com/rev3rend/percolator) — GPL-3.0 23-track percussion sequencer on Perry Cook's PhISEM shaker models from the Synthesis ToolKit, with accents, locks, probability, ratchets, songs and MIDI sync. **In development**: only the first milestone is done, tested on the host and in the browser emulator, **not yet on a real FM-1**, no release. **AI-assisted** (`CLAUDE.md`, `.claude` skills, Claude co-authored commits).
+- [MDMA](https://github.com/mdmarinato/MDMA) — GPL-3.0 performance firmware with six layers, four scenes per "city" and a 16-step drum sequencer, with a controls guide and a browser backup tool for your cities. `.fwsc` in the releases.
+- **nullwave** — MPL-2.0 groovebox with six equal channels, each a synth, drum kit, sampler or MIDI output sharing one voice pool; the roadmap adds more engines, an audio looper and a web editor.
+  - [Site](https://nullwave.cc/fm1/) — Browser installer and quick start.
+  - [Code](https://github.com/nullwave-cc/fm1) — Source repository, manual and releases.
+- [Cardbox](https://github.com/alex32125/cardbox) — GPL-3.0 groovebox that records to a DAW-style timeline: jam on one drum lane (eight drums) and four synth lanes (five engines, arpeggiator, scale lock), and the takes become clips you arrange into a song on the device. `.fwsc`, **early beta**. **AI-assisted** (`CLAUDE.md`, `.claude`, Claude co-authored commits).
+- [KNOTS](https://github.com/jaak-stjaaques/Knots) — GPL-3.0 four-track groovebox from ports of Émilie Gillet's Mutable Instruments code: Grids plays the steps, every track is a Plaits voice (8 synth and 3 drum engines) and Rings is the send effect. `.fwsc`; **tested only on a computer, not on a real FM-1 yet**. **AI-assisted** (Claude co-authored commits).
+- [MINIMAL-1](https://github.com/typodok/MINIMAL-1) — GPL-3.0 personal fork of DUB-1 for minimal techno in a two-FM-1 setup: a performance page where the black keys mute the six parts (or open their channel strip) and the white keys trigger DUB-1's sixteen effects, which you can latch, plus Echo Push and DUB-1's sirens, with a browser emulator. No release; the hardware build **has not been installed or validated on a real FM-1 yet**.
+- **roadshow RS-VAVY** — MPL-2.0 four-track groovebox firmware (working name MURMUR) built on fm1-base: grain sampler, synth and drum kit with a step sequencer (track speed, locks), a generative flock, pressure-sensitive punch-in effects, scenes and songs, scale and harp keys, MPE, Bluetooth headphones and a bridge to Ableton Live; the screen follows roadshow's RS-1. The repository also ships M-VAVE's stock V15 image for rollback. AI-assisted (Claude commits).
+  - [Site](https://ammarannex.github.io/rs-vavy/) — Overview, browser installer and field guide.
+  - [Code](https://github.com/AmmarAnnex/rs-vavy) — Source repository and releases.
+- **Breakage** — MPL-2.0 four-part jungle and drum and bass groovebox: BREAK (16 slots of one-bar breaks with slice variations and a per-slice pitch lane), BASS, SFX and dub PADS parts, a four-channel mixer with delay, reverb, modulation and master processing, synced to internal or USB MIDI clock. The firmware carries no sampled breaks: it plays synthesised drums until you upload your own break bank. The recommended install runs through an AI agent CLI (Claude Code, Codex or Antigravity) with bundled skills; manual tools are also provided. AI-assisted.
+  - [Site](https://tnn1t1s.github.io/breakage/) — Browser installer, emulator and manual.
+  - [Code](https://github.com/tnn1t1s/breakage) — Source repository and releases.
+- [CLEPSYDRA](https://github.com/jaak-stjaaques/Clepsydra) — GPL-3.0 percussion-only drum machine of six "dripping taps" driven by the logistic map: each tap's FLOW moves it from straight time through swing and grooves into chaos while keeping its pulse, with eleven synthesised drums, held FLOOD/STILL/HUSH moves and a REC loop freeze. The author states it has not been tested on a real FM-1 yet; no release (build from source). AI-assisted (Claude commits).
+- **PO-77** — GPL-3.0 drum-machine firmware inspired by the PO-12 and Elektron boxes, on fm1-base: 11 synthesized instruments on the black keys, 16 patterns of 16 steps with chains, parameter locks and micro-timing, and a Performance Mode that records the effects you play onto the steps. Tested only in the simulator and emulator, not yet on hardware. AI-assisted.
+  - [Site](https://tutelws.github.io/PO-77/) — Browser installer.
+  - [Code](https://github.com/tutelws/PO-77) — Source repository.
+- **Medieval Monsters Sounds** — MPL-2.0 medieval-bestiary groovebox: the screen is an illuminated folio whose margin beasts play shawm, hurdy-gurdy, psaltery, bells, tabor and a sung Latin chant (alongside the SID chips), with per-step sound locks and eight effects; Portuguese README too. AI-assisted; no tagged release.
+  - [Site](https://saulofilho.github.io/medieval-monsters-sounds/) — Project page, browser emulator, installer and manager.
+  - [Code](https://github.com/saulofilho/medieval-monsters-sounds) — Source repository.
+- **TAWA** — MPL-2.0 generative free-party techno machine (hardtek, tribe, tekno, acid) built on LOAF BREAKER: a kick, rolling bass and 303 line generated from a seed that evolve on their own, with an autopilot that builds and drops every 64 bars. Tested only in fm1-base's simulator. AI-assisted.
+  - [Site](https://gothfeetenjoyer.github.io/TAWA-for-the-FM-1/) — Browser installer.
+  - [Code](https://github.com/gothfeetenjoyer/TAWA-for-the-FM-1) — Source repository.
+- **MD-Modules** — GPL-3.0 drum machines by Mathew (NEST Group): MD|442 techno/house, MD|187 90s hip-hop and MD|888 hard techno, with analogue-style drums, acid bass, dub chords, a sampler, 16 steps, scenes and song mode; CC0 sample packs. Hardware builds cover the FM-1 and the SMK-37 Elite and Pro. AI-assisted.
+  - [Site](https://music.nestgroup.space/md442/) — Browser version and downloads.
+  - [Code](https://github.com/mathewdunn89-ggw/MD-MODULE) — Source repository and [releases](https://github.com/mathewdunn89-ggw/MD-MODULE/releases) (`.fwsc` for FM-1 and SMK-37).
+- **Eight Bells** — Beats and melodies for the FM-1 and its custom firmwares from 28 engines (Euclidean, world cycles, cellular automata, fractals, number patterns, mirror, weighted, drift): pick a genre and get a pattern.
+  - [Site](https://discodave-glitch.github.io/eight-bells/) — Project page.
+  - [Code](https://github.com/Discodave-Glitch/eight-bells) — Source repository.
+- **TONIC** — Digitone-style FM groovebox with FM, VA, and drum engines, 12 voices, and a 64-step sequencer.
+  - [Site](https://rahelpuest.github.io/tonic-fm1/) — Project page.
+  - [Code](https://github.com/RahelPuest/tonic-fm1) — Source repository.
+- **Makohai** — Generative groovebox in the style of early-90s PC tracker music (formerly Espada).
+  - [Site](https://delirioux.github.io/makohai/) — Project page.
+  - [Code](https://github.com/delirioux/makohai) — Source repository.
+- **Elixir** — The Erica Synths LXR-02 drum machine's sound engine and sequencer ported to the FM-1: six voices on seven tracks and 32 patterns.
+  - [Site](https://dmajka.github.io/elixir/) — Project page.
+  - [Code](https://github.com/dmajka/elixir) — Source repository.
+  - [Elixir Mirror (iOS)](https://github.com/andrewmawson/elixir-mirror-ios) — SwiftUI app (build it in Xcode; no licence declared, no release) that mirrors the FM-1's screen over USB-C MIDI SysEx; it needs Elixir with the screen-mirror patch, which has since been merged into Elixir ([PR 5](https://github.com/dmajka/elixir/pull/5)).
+- **PERF-1** — Live-performance firmware with nineteen genres of self-playing music you steer in real time (auto-DJ, drum sequencer, self-answering acid line, DX7-style FM voices, scenes).
+  - [Site](https://deamonslinky.github.io/PERF-1/) — Project page.
+  - [Code](https://github.com/deamonSLINKY/PERF-1) — Source repository.
+  - [PERF-1 SMK (beta)](https://deamonslinky.github.io/PERF-1-SMK/) — PERF-1 on the SMK-37 Pro (see also [its repository](https://github.com/deamonSLINKY/PERF-1-SMK)).
+- **Zombie Core** — Groovebox with an Afterglow web editor and USB MIDI installer (Russian and English).
+  - [Site](https://joolo09.github.io/zombie-fm1-web/) — Editor and installer.
+  - [Code](https://github.com/Joolo09/zombie-fm1-web) — Source repository.
+- **ACID FM** — IDM / braindance firmware (a fork of JIANT FM) in development: virtual analog, FM, chopped breakbeats you load yourself, and a planned on-device song generator.
+  - [Site](https://norfolkhacker.github.io/acid-fm/) — Project page.
+  - [Code](https://github.com/norfolkhacker/acid-fm) — Source repository.
+- **BBL-JAM-BOX** — Live-jamming groovebox (beta) in the style of the Digitone and Model:Cycles, built on Felucca.
+  - [Site](https://unkleblairy.github.io/BBL-JAM-BOX/) — Project page.
+  - [Code](https://github.com/UnkleBlairy/BBL-JAM-BOX) — Source repository.
+- **Acultur8 X0X Extended Edition** — Experimental X0X variant with a development dashboard and browser emulator.
+  - [Site](https://keyboy250.github.io/fm1-x0x-acultur8/) — Project page.
+  - [Code](https://github.com/keyboy250/fm1-x0x-acultur8) — Source repository.
+- **MNM-1** — Six-track monophonic synth firmware with synth and FX machines, forked from Hortator (not to be confused with the Italian-documented MNM-1 above).
+  - [Site](https://galfaroth.github.io/mnm1/) — Project page.
+  - [Code](https://github.com/galfaroth/mnm1) — Source repository.
+- **AMARU OS / BUNKER ADVANCED** — Rough, rugged firmware for hard genres, fusing Bunker Evolved, JIANT tekno, and Carnac/Mycelium chains.
+  - [Site](https://marcocasanova00.github.io/amaru-os/) — Project page.
+  - [Code](https://github.com/MarcoCasanova00/amaru-os) — Source repository.
+- **maqam-dev** — Live groovebox fork aimed at maqam music.
+  - [Site](https://vikramrojo.github.io/maqam-dev/) — Project page.
+  - [Code](https://github.com/vikramrojo/maqam-dev) — Source repository.
+- [DUB-200](https://github.com/Mystereon/FM1-DUB200) — DUB-1 development fork with a 200 BPM ceiling and ten bounded user PCM overlay slots.
+- [Dock](https://github.com/stevensnasdell-cmd/dock) — 70s/80s backing-band firmware built on Melodee, with a browser emulator.
+- **LIVEnPERF** — GPL-3.0 live-performance firmware for the FM-1 and the SMK-37 Pro and Elite, a fork of SLOOP by Jimmhy Araya: a setlist of songs with their own sounds, a SHOW mode that writes nothing to memory, bar-quantized changes, performance controls and a MIDI pedalboard, with a web editor and a manual in English and Spanish. Unofficial, at your own risk; the README recommends having a rescue cable and keeping the unit connected while installing. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://livenperf.jimmhy.band/) — Installer, emulator, manual and web editor.
+  - [Code](https://github.com/jimmhyaraya/livenperf) — Source repository.
+- [The tech Bilionaire molester](https://github.com/Casabonitaproductions/the-tech-bilionaire-molester) — GPL-3.0 noise groovebox firmware, a fork of Dinghy: sample engine, sub synth, six distortions, four reverbs, a glitch slicer and a sequencer. `.fwsc` in the releases, also on The Firmware Hub; supports both flash chips. The README does not say it was tested on a real FM-1.
+- [MOSHPIT](https://github.com/aritenou/moshpit-fm1) — GPL-3.0 metal groovebox, a fork of Felucca: high-gain amp on each track, metal drum kit, riff presets and beat library up to 300 BPM. `.fwsc` and `SHA256SUMS` in the releases; **not yet tested on hardware** per the README. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Overfall FM** — GPL-3.0 live-mixing groovebox after the author's Overfall, on Felucca: a groove track plus up to six tracks built one at a time, patterns chained into songs, and a composer that writes parts or whole grooves. `.fwsc` in the releases; the test build changes often. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://delirioux.github.io/overfall-fm/) — Browser version, installer and cheat sheet.
+  - [Code](https://github.com/delirioux/overfall-fm) — Source repository.
+- **Tranquility Bass** — CC0 80s boom-bap drum machine with generative space ambient and playable keys. No release: the `.fwsc` comes from the GitHub Actions build artifacts. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://smogdog.github.io/tranquilitybass/) — Project page.
+  - [Code](https://github.com/smogdog/tranquilitybass) — Source repository.
+- **WAVE** — GPL-3.0 wavetable groovebox forked from SLOOP: four tracks (bass, pad, lead, drums), eighteen wavetable sounds with an animated picture each, seven effects per track and a sixteen-step sequencer. The README calls it an early beta tested on one FM-1, with screen text in Spanish; `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://kiframe.github.io/wave-fm1/emu/) — Browser emulator, with a [manual](https://kiframe.github.io/wave-fm1/manual/).
+  - [Code](https://github.com/kiframe/wave-fm1) — Source repository.
+- **Hyperlands** — GPL-3.0 industrial, EBM and synthpop firmware on Felucca: four tracks, genre patterns, songs and a setlist, with a browser installer that backs up your songs and returns to the official firmware. No release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://brian-cervino.github.io/hyperlands/) — Project page, [installer](https://brian-cervino.github.io/hyperlands/webapp/installer/) and field guide.
+  - [Code](https://github.com/brian-cervino/hyperlands) — Source repository.
+- [BatuqueBR](https://github.com/heronvitor/batuquebr) — GPL-3.0 Brazilian-rhythms firmware (Portuguese README): baião, forró, maracatu, frevo, piseiro, funk and more, with accordion, fife and steel-drum solos, all synthesized. `.fwsc` in the releases; per the README tested only in the simulator and emulator, not on a real FM-1.
+- **DFD ACID ENGINE** — GPL-3.0 acid-generation system by the same author as ORBITA: a 303-style voice, a pattern generator and drums, in the browser, as a plug-in (beta) and as FM-1 firmware that the README says was tested on a real FM-1.
+  - [Site](https://drophlex.github.io/DFD-ACID-ENGINE/fm1/install/) — FM-1 installer.
+  - [Code](https://github.com/drophlex/DFD-ACID-ENGINE) — Source repository.
+- [SOMNOLENT](https://github.com/jaak-stjaaques/Somnolent) — GPL-3.0 acid dub machine: three MC-202-style monosynths that write their own patterns, a TR-606-style drum machine and a dub desk with tape echo and spring. `.fwsc` in the releases, with SMK-37 builds; the README says it was tested on a real FM-1.
+- **CAMEL GROOVE** — GPL-3.0 five-part groovebox by JiannisCamel (an 808 drum machine, a 303 acid bass, an FM bass and two synths with synthesized bouzouki and baglamas), built on Felucca. `.fwsc` in a beta release; the README says it passed a first hardware smoke test, and has English and Greek manuals.
+  - [Site](https://camel-x0x.netlify.app) — Browser emulator, installer and manuals.
+  - [Code](https://github.com/JiannisCamel/camel-groove) — Source repository and releases.
+- **MuckeFM** — MPL-2.0 live groovebox firmware built on Fune: four tracks and five instruments modelled on the Moog DFAM, Moog Taurus, Mutable Plaits drums, Minimoog and string machines, with scenes and live FX. `.fwsc` in the releases; the README calls it an alpha played on real FM-1s and says both hardware versions are supported. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://marcvannuffel.github.io/MuckeFM/) — Browser version.
+  - [Code](https://github.com/marcvannuffel/MuckeFM) — Source repository and releases.
+- [D.R.E.A.M](https://github.com/saeen007/Dream) — GPL-3.0 dreamwave, chillwave and synthwave groovebox firmware (built on fm1-base): five tracks, a shared night FX bus, a DREAM generator that rolls key, chords and groove, scenes and macro knobs. No release (a development `.fwsc` is in the `builds` folder); the README does not say it was tried on hardware.
+- **UFO BOX** — GPL-3.0 drum-machine firmware, a fork of Sloop: ten styles with complexity, intensity, fills, swing and ghost notes, two drum tracks, punch-in FX and a UFO game that plays itself; the FM-1 stays the tempo master (Start, Stop and MIDI clock over USB-C). `.fwsc` and checksums in the releases; the README calls it a beta and says to install at your own risk.
+  - [Site](https://barfwave.github.io/ufo-box/webapp/installer/) — Browser installer.
+  - [Code](https://github.com/Barfwave/ufo-box) — Source repository and releases.
+- [DEAF](https://github.com/gilhorevai/DEAF) — GPL-3.0 work-in-progress firmware for sample-based hip-hop beats and drum loops with automatic chords, behind a retro-shooter "BUNKER HUD" interface; built on Felucca, with sampler features from PIGEON and chord features from CoralFlower and ChoralRoot. No release: every push builds `deaf.fwsc` on GitHub Actions. Rescue mode: hold OCT- at power-on.
+- [Chord Jam FM-1](https://github.com/winniegotmilk/ChordJam-FM1) — GPL-3.0 beta firmware built on Dinghy: pick one of 12 genres and a small band plays chord progressions as a song (verse, lift, chorus, bridge), with chord and melody keys that stay in the key, an endless mode and step-by-step patterns. `.fwsc` in the releases.
+- **AFTERBURNER** — GPL-3.0 six-part groovebox written in the Strudel pattern language: a beat, bass lines with their own loop lengths and a melody that follows changing chords, with LFOs and filters, played from the hardware knobs and keys. `.fwsc` and checksums in the releases; the README warns that switching through V15 erased patterns and user samples on the author's test device, so back up first.
+  - [Code](https://github.com/kink80/afterburner-fm1) — Source repository and releases; the panel guide and pattern language are in `docs`.
+- [fm1-tona](https://github.com/domenukk/fm1-tona) — `no_std` Rust groovebox firmware built on the tonband audio engine: five starter engines and a per-track effect rack, using the chip's hardware EQ and FFT. No licence and no release, so you build it yourself.
+- **Flare** — GPL-3.0 Elektron-style 8-track drum machine and groovebox, sibling to Crescent: parameter locks on up to 128 steps, 18 track machines, send effects and a master bus. An early development preview with no release.
+  - [Site](https://dr-saff.github.io/flare/install-dev/) — Development web installer.
+  - [Code](https://github.com/dr-saff/flare) — Source repository.
+- [HAKKE 2.0](https://github.com/alienblood6667-dotcom/hakke-2.0) — MPL-2.0 gabber, hardcore and techno groovebox (Mad Noise's version of Daniel Zeug's HAKKE; Spanish repository description): ten parts, eight songs of four sections, performance and master effects, every sound synthesized. Installed from The Firmware Hub; back up first, as it cannot read other firmwares' projects. No release.
+- [Pocket](https://github.com/chalybion37/fm1-pocket) — MPL-2.0 generative drum machine by chalybion37: six original kits, styles that build and return on their own, 27 live effects and drum pads. `.fwsc` in the releases; flash with M-Flasher after a full backup.
+- **RITHIM** — Free drum machine firmware by Darren Lock: sixteen patterns of one to four bars with odd times, triplets and swing, a generator covering 115 styles, fifteen effects and a kit editor. `.fwsc` in the releases; not open source. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://www.darrenlock.com/rithim/) — Browser install, demo, manual and kit editor.
+  - [Releases](https://github.com/EchoNETUK/rithim/releases) — Firmware and checksums.
+- [FM338](https://github.com/quadracollision/fm338) — GPL-3.0 acid groovebox after the ReBirth RB-338: two 303-style synths and 808 and 909 drum machines. `.fwsc` in the releases.
+- [FTEK-1](https://github.com/cryptinq/ftek-1) — MPL-2.0 free-party groovebox (tribe, hardtek, acidcore) with nine drum and five synth tracks, step and live-looping modes; French README. No release: build from source. **AI-assisted** (commit history includes Claude co-authored commits).
+- [GOA-1](https://github.com/fabianv78/goa1) — MPL-2.0 Goa trance groovebox on fm1-base: kick, rolling bass, hats, clap and an acid line, played live from the panel. `.fwsc` in the releases; early, little tested on real units. **AI-assisted** (commit history includes Claude co-authored commits).
+- [AFTAB](https://github.com/saeen007/aftab) — GPL-3.0 S-1 / SH-101 style groovebox with bass lane, drums, sequencer and effects. `.fwsc` in the releases; the README warns that units with newer flash may brick.
+- [CULTBOX](https://github.com/beatcult/cultbox) — GPL-3.0 three-channel machine: drums, a Polivoks-style synth and a dub siren, each with its own sequencer and effects. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Floop](https://github.com/denismtfl/floop) — GPL-3.0 experimental SLOOP 3 firmware with an ESP32-S3 USB sample bridge, Bluetooth audio and a Wi-Fi sample library; packages in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [ROCK-1](https://github.com/youlsaion/rock-1) — GPL-3.0 rock backing tracks: 220 pieces in 22 styles with drums, bass and keyboard to play along to. `.fwsc` in the releases; tested on a real FM-1 by the maintainer.
+- [Terykons](https://github.com/gravkode/gravkode-fm1) — GPL-3.0 synth and groovebox with all 24 Plaits engines, drums, 64-step sequencer and USB multitrack; English and Ukrainian. `.fwsc` in the releases.
+- [LANTERN](https://github.com/PhillipAmend/lantern) — GPL-3.0 cozy-cyberpunk groovebox: drums plus five instruments, eight sections and song chain. `.fwsc` in the releases; boots and updates on a real FM-1. **AI-assisted** (commit history includes Claude co-authored commits).
+- [BoxBap Groovebox](https://github.com/ChrisKincaid/boxbap-groovebap) — GPL-3.0. Four-track groovebox with bass, harmony and melody engines, a sample drum track and step editor with ratchets; software-tested, not yet on hardware. No packaged release.
+- [PlayLoop FM BT](https://github.com/debmasta/playloop-fm) — GPL-3.0. Fork of PlayLoop FM with Bluetooth audio out, more punch-in effects and firmware update from a phone over BLE. Downloads in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Soundclash](https://github.com/imijes/Soundclash) — Dub groove machine with a sound-system clash game and an optional sample bank. `.fwsc` in the releases. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
+- [GRANULAR-1](https://github.com/psharp5/granular-1) — GPL-3.0. Groovebox with granulator, glitch drum set and hardware watchdog. `.fwsc` in the releases.
+- **IDMachine** — PULSE, an IDM groovebox and drum synth with eight polymetric ring tracks, step locks and generative mode; Felucca fork. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://mikepodolak.github.io/IDMachine/)
+  - [Code](https://github.com/mikepodolak/IDMachine)
+- **Walzwerk** — GPL-3.0. Techno groovebox that plays along with you: eleven tracks, six styles and song blending. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://hacha.github.io/walzwerk/)
+  - [Code](https://github.com/hacha/walzwerk)
+- **WaveGraph** — Groovebox with 808 and 909 drums and one-key organ stabs. Downloads in the releases.
+  - [Site](https://wavegraph.org/)
+  - [Code](https://github.com/wavegraph-audio/wavegraph)
+- [MicroDubTechno Machine](https://github.com/pmaojo/microdubtechno-fm1) — MIT. Four-track dub techno and roots dub groovebox written in Rust. No packaged release.
+- [ChordCompanion](https://github.com/Radio32/ChordCompanion) — MPL-2.0. Chord-led band: drone pad, arpeggio, bass, external melody over USB MIDI and drum kit. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Son of Perk** — GPL-3.0. Four-voice drum synth plus additive bass after the Perkons workflow; runs on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://shadybaklawa.github.io/son-of-perk/)
+  - [Code](https://github.com/ShadyBaklawa/son-of-perk)
+- [cursed os](https://github.com/cursedsound-music/CS_FM1) — GPL-3.0. CS_FM1 groovebox with per-track echo throws, dub sirens and one-to-three-page controls. `.fwsc` in the releases.
+- **SM-87** — MPL-2.0. 1987-style studio: MMT-8-like sequencer, sampler and drum machine. `.fwsc` in the releases.
+  - [Site](https://rogerkl.github.io/sm-87/)
+  - [Code](https://github.com/rogerkl/sm-87)
+- **BAP-1** — GPL-3.0. Boom bap beat machine that plays from power-on, fork of HYP-1; the README says it is not tested on a device. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://sinka48.github.io/BAP-1/)
+  - [Code](https://github.com/Sinka48/BAP-1)
+- [FM1-GK](https://github.com/JeghamRahim/FM1-GK) — Groove Keystone live performance fork of M-VAVE's open firmware, with 24 song slots sent from a web app. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [MimmlMomml FM](https://shop.grosserd.com/) — Closed-source name-your-price groovebox with three tracks and Euclid, Step and Turing sequencers. No source repository linked.
+- [Slikk](https://github.com/DanielBreiner/slikk) — GPL-3.0. Six-track groovebox derived from Skiff with a bar-based song timeline. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Blues Box** — GPL-3.0. Blues jam companion with chord progressions, lead scale modes, grooves and keys comping styles. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://provostprovost.github.io/blues/)
+  - [Code](https://github.com/provostprovost/blues)
+- **STARFISH** — MPL-2.0. Groovebox with virtual analog and hypersaw synth, 288 presets, EDM drum sequencer and arpeggiator. `.fwsc` in the releases.
+  - [Site](https://grandsummoner.github.io/starfish/)
+  - [Code](https://github.com/Grandsummoner/starfish)
+- [COME AND PLAY](https://github.com/FranPeeeee/come-and-play-fm1) — GPL-3.0. Generative drum machine that writes and varies six-instrument beats. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **r10.groove** — GPL-3.0. Groovebox with a USB web editor: step grid, piano roll, mixer and patterns. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://r10makesbeats.github.io/r10.groove/)
+  - [Code](https://github.com/r10makesbeats/r10.groove)
+- [SOEDOKU - ORBIT x TRIBE](https://github.com/soedoku1312/soedoku-fm1-public) — GPL-3.0. Experimental hardtek, tribe and gabber groovebox derived from TRIBE with ORBIT parts. `.fwsc` in the releases.
+- [Rooster BB-1](https://github.com/basarunder/rooster-bb1-fm1) — GPL-3.0. Turkish and Anatolian rhythm box with 27 patterns and live percussion. `.fwsc` in the releases.
+- **DIONYSUS** — Psytrance groovebox with style generators, arranger and DJ-style set mixing. No packaged release. No licence declared.
+  - [Site](https://2ononen.github.io/dionysus/)
+  - [Code](https://github.com/2ononen/dionysus)
+- **HADES** — Dark techno groovebox with rumble, hypnotic, industrial and acid generators. No packaged release. No licence declared.
+  - [Site](https://2ononen.github.io/hades/)
+  - [Code](https://github.com/2ononen/hades)
+- **Burger Studio FM-1** — GPL-3.0. Firmware companion to Burger Studio that follows USB or TRS clock. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://perawoga2-coder.github.io/Fm1sampa/)
+  - [Code](https://github.com/perawoga2-coder/Fm1sampa)
+- [FM1-Electro](https://github.com/robtron-byte/FM1-Electro-one) — FM1-Electro groovebox with German release notes; pre-release. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Neural Johnny** — Generative techno player whose on-device neural network continues melodies and drum grooves; tested on hardware. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://orion-musica.github.io/NEURAL-JOHNNY-FM-1/manual/)
+  - [Code](https://github.com/orion-musica/NEURAL-JOHNNY-FM-1)
+- **Vallée** — GPL-3.0. Vallée groovebox with sampled drum kits in a single package. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://tammygucci.github.io/valee/try/)
+  - [Code](https://github.com/tammygucci/valee)
+- **PING OS-1** — MPL-2.0. PING OS-1 four-track rhythm synthesis engine with 69 sound models and 23 effects. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://pingaudio.github.io/PING-OS-1/)
+  - [Code](https://github.com/PINGAUDIO/PING-OS-1)
+- **Drum Peter** — Drum machine with 808, 909, 606 and 707 kits; beta, tested on hardware. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://orion-musica.github.io/6210-FM-1/)
+  - [Code](https://github.com/orion-musica/6210-FM-1)
+- **BGIRL FM-1** — GPL-3.0. Electro groovebox with Miami bass, sample-fed vocoder and SH-01A style bass. `.fwsc` in the releases.
+  - [Site](https://track-forge.github.io/bgirl-fm1/)
+  - [Code](https://github.com/track-forge/bgirl-fm1)
+- **TUNNEL FM-1** — MPL-2.0. Detroit techno groovebox with polymetric tracks and 128 presets; first release, not yet tested on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://fergroan-sketch.github.io/tunnel-fm1/)
+  - [Code](https://github.com/fergroan-sketch/tunnel-fm1)
+- **FM-16** — GPL-3.0. Two-operator FM groovebox with parameter locks and song chain. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://sunjaculley.github.io/fm16-fm1/)
+  - [Code](https://github.com/sunjaculley/fm16-fm1)
+- [FM-1 Battle](https://github.com/MetaCorp/fm1-battle-firmware) — GPL-3.0. SLOOP 2.8.5 with a battle mode for timed online beat competitions. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **KALK** — GPL-3.0. Beat composer after the Limelite workflow; runs on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://thefirmwarehub.com/firmware/kalk/)
+  - [Code](https://github.com/ShadyBaklawa/kalk-fm1)
+- [KO genre firmwares](https://github.com/kosmar/ko-dub) — GPL-3.0. Twelve KO genre firmwares on one engine (dub, house, jazz, IDM, hip-hop, techno and more). No packaged release.
+- **KO KIT** — GPL-3.0. KO KIT drum firmware with sixteen synthesised voices and groove plates. No packaged release.
+  - [Site](https://kosmar.github.io/ko-fm1/?app=deck)
+  - [Code](https://github.com/kosmar/ko-kit)
+- **Nauclerus** — GPL-3.0. Hortator drum machine fork (Nauclerus) with dotted delays and more LFO destinations. `.fwsc` in the releases.
+  - [Site](https://mr-roboto.github.io/nauclerus/)
+  - [Code](https://github.com/Mr-Roboto/nauclerus)
+- **GL!TCH** — GPL-3.0. Neon-noir groovebox derived from GR!MM, with 44 sounds and browser emulator. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://saulofilho.github.io/glitch/)
+  - [Code](https://github.com/saulofilho/glitch)
+- **Manta** — GPL-3.0. Manta groovebox with brass section, bass and harmony modes. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://delirioux.github.io/manta/)
+  - [Code](https://github.com/delirioux/manta)
+
+## Contributing
+
+Pull requests are welcome. Include the tested firmware version, operating system, and a short description of the resource.

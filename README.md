@@ -25,7 +25,15 @@ Each device has its own list with official downloads/manuals, unofficial editors
 
 ### Synthesizers & MIDI Controllers
 
-- [M-VAVE FM-1](lists/awesome-mvave-fm-1.md) — Pocket FM synthesizer
+- [M-VAVE FM-1](lists/awesome-mvave-fm-1.md) — Pocket FM synthesizer: official resources, preset packs, reverse engineering and community
+  - [Grooveboxes and drum machines](lists/awesome-mvave-fm-1-grooveboxes.md)
+  - [Synths, emulations and keyboards](lists/awesome-mvave-fm-1-synths.md)
+  - [Ambient, drone and generative](lists/awesome-mvave-fm-1-ambient.md)
+  - [Sequencers, samplers, effects and MIDI](lists/awesome-mvave-fm-1-sequencers.md)
+  - [Games, learning and novelty](lists/awesome-mvave-fm-1-games.md)
+  - [fm1-dock and its modules](lists/awesome-mvave-fm-1-dock.md)
+  - [Editors, apps and companions](lists/awesome-mvave-fm-1-editors.md)
+  - [Flashing, recovery, emulators and development](lists/awesome-mvave-fm-1-tools.md)
 - [M-VAVE SMK-37 Elite](lists/awesome-mvave-smk-37-elite.md) — MIDI keyboard controller with built-in DX7-style FM synth engine
 - [Donner MEDO](lists/awesome-donner-medo.md) — Portable sampling groovebox and Bluetooth MIDI controller
 - [M-VAVE Chocolate](lists/awesome-mvave-chocolate.md) — Chocolate and Chocolate Plus wireless MIDI foot controllers
