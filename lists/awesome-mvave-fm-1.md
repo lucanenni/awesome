@@ -1725,6 +1725,69 @@
 - [Brick FM](https://github.com/RayceTV/Brick-FM) — Backs up and flashes FM-1 firmware from a TrimUI Brick running KNULLI, with The Firmware Hub and Mutant Cloud catalogues. Free download; no licence declared.
 - [Burger Studio](https://github.com/perawoga2-coder/fm1burger) — Android groovebox app made to play together with the FM-1; debug APK in the releases, no licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
 - [Mutiny](https://mutiny.audio/) — Web platform for FM-1 owners: play together in shared rooms, patch units and ask an assistant about supported firmware.
+- [FM1Player](https://github.com/ronsum/fm1player-zynthian) — GPL-3.0. Plays FM-1 firmwares on a Zynthian. Downloads in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FM1 DJ](https://github.com/jujuwashere99/fm1-dj) — MPL-2.0. Experimental Android two-deck DJ app with a Windows track tool and an FM-1 firmware that turns the unit into its controller and waveform display.
+- [FM-1 player](https://github.com/BambiBenja/synth) — Browser page that plays FM-1 firmwares converted to VIBE FM WebAssembly builds on an on-screen panel, with WebMIDI mapping. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FM1 Studio (mikaelmoran)](https://github.com/mikaelmoran/fm1-studio) — MIT. Mac app on the fm1-emu emulator with firmware picker, MIDI file playback and WAV recording. Downloads in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **FM1 Skiff for iPad** — GPL-3.0. iPad and iPhone app (also a web app) running Skiff offline on a touch FM-1 panel, loading other firmwares into an emulator. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://zabglz.github.io/FM1/)
+  - [Code](https://github.com/zabglz/FM1)
+- [FM1 Mix](https://github.com/RichAldana/FM1-Studio) — GPL-3.0. Android app (FM1 Mix, beta, French) that runs a firmware on the phone and mixes it with a real FM-1; flashing untested on hardware. APK in the releases.
+- [HEXENWERK](https://github.com/ghatmaAndi666/HEXENWERK) — Android emulator app forked from FM1 Droid with gamepad play and a firmware browser, for handhelds.
+- **FM-1 + SAW·CHIP for Novation SL MkIII** — GPL-3.0. Browser page running FM-1 engines in WebAssembly plus a supersaw synth, played from a Novation SL MkIII. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://mvennen.github.io/novation-fm1/)
+  - [Code](https://github.com/mvennen/novation-fm1)
+- [Loop Pilot](https://github.com/marconimtek/fm1-live) — GPL-3.0. Android stage panel for an FM-1 running SLOOP, with setlist and live controls; only those pages tried on a real unit. APK in the releases.
+- **FM-1 x SLOOP 3 Interactive Tutorial** — GPL-3.0. Browser tutorial that runs SLOOP 3 on a clickable FM-1 panel with step-by-step lessons. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://tingyuhuang.github.io/sloop3-fm1-online-manual/)
+  - [Code](https://github.com/TingyuHuang/sloop3-fm1-online-manual)
+- **AMB-1 for iPhone** — Offline iPhone web app running AMB-1's generative engine. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://kalebwf.github.io/amb-1/)
+  - [Code](https://github.com/kalebwf/amb-1)
+- [FM-1 Display (davidzion1)](https://github.com/davidzion1/FM1-Mirror) — MPL-2.0. iPhone and iPad app that mirrors the FM-1 screen over USB-C or Bluetooth MIDI, forked from FM-1 Mirror. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Clipper for Android](https://github.com/Ebinaugustin/clipper-for-android) — GPL-3.0. Android app that runs Clipper's engines on a phone; it does not connect to an FM-1. APK in the releases.
+- [FM1 Link](https://github.com/waxfangs/fm1link) — TrimUI Brick app that checks MIDI notes and knob sweeps to an FM-1 running Tonitor. No licence declared.
+- [M-SUITE](https://github.com/bronskybasevi2019/M-SUITE) — Single-file web pages for an FM-1 running SLOOP: launcher, themed editor with backup, controller mappers.
+- **Monoeater Uploader** — Windows app that flashes .fwsc packages from a folder over USB MIDI. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://monoeater.github.io/FM_1-Monoeater-Firmware-Uploader/)
+  - [Code](https://github.com/monoeater/FM_1-Monoeater-Firmware-Uploader)
+- [FM-1 Desktop](https://github.com/daives01/fm1-desktop) — GPL-3.0. Desktop and web app running native FM-1 firmware packages in an emulator with a mirrored panel. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **FM-1 Pocket Lab** — Installable web app for Android tablets running community firmwares in the fm1-emu emulator. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://edutecnoprofe.github.io/fm1-android/)
+  - [Code](https://github.com/edutecnoprofe/fm1-android)
+- [FM-1 Transporter multiboard](https://github.com/Nicodesy06/FM1Trasmitter-for-pico) — Recovery workspace that adds RP2040 board profiles to FM-1 Transporter, with a Windows launcher. **AI-assisted** (commit history includes Claude co-authored commits).
+- [KAOSS-FM1 Studio](https://github.com/lucaspezeta/FM1-KAOSSPAD-) — Browser app with the FM-1 emulator in a 3D model plus a Kaossilator-style touch pad and looper. No licence declared.
+- **PadKey** — Mac and Windows app that turns an FM-1 with the Macropad Patch into a shortcut pad. Downloads in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://note.com/smeagol/n/n6bf2cc9d7afd)
+  - [Code](https://github.com/smememe/padkey)
+- **Studio FM-1** — MIT. Web MIDI page linking an FM-1 running SLOOP with an MPK mini mk3 and an SMC-PAD; French. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://jamesinvaderbdx.github.io/studio-fm1/)
+  - [Code](https://github.com/JamesInvaderbdx/studio-fm1)
+- [InfeKt-FM1 VST3](https://github.com/efthymik/InfeKt-FM1-plugin) — AGPL-3.0. VST3 version of the InfeKt-FM1 synth.
+- [FM1 Beets Display](https://github.com/mattb/fm1-beets-display) — GPL-3.0. Companion for Beets for FM-1 showing both decks and sending controls, on Mac, iOS and browser.
+- [Voice Lab](https://github.com/kevinsint/voice-lab) — GPL-3.0. Browser page playing the beta test voices of BOURDON. **AI-assisted** (commit history includes Claude co-authored commits).
+- [nullwave editor](https://github.com/nullwave-cc/fm1-editor) — MPL-2.0. Web editor for FM-1 sound packs, sounds and DX7 files.
+- [Program SLX](https://programslx.app/) — Closed web app of short exercises for learning to play the FM-1. No source repository linked.
+- **FM1 Tilt Controller** — iPhone and iPad Bluetooth MIDI controller with XY pad and tilt for FM1 Open. No licence declared.
+  - [Site](https://doohinkus.github.io/fm1-tilt-controller/)
+  - [Code](https://github.com/doohinkus/fm1-tilt-controller)
+- [mvave-hub](https://github.com/yurirusanovskiy/mvave-hub) — GPL-3.0. Browser workbench to audition and install FM-1 and SMK-37 firmware after a verified backup.
+- [FM1-Drydock](https://github.com/rawmnr/fm1-drydock) — GPL-3.0. Standalone firmware loader on a Waveshare ESP32-S3 AMOLED board holding several packages, with rescue mode.
+- [Jigantic](https://github.com/larkindom/Jigantic) — GPL-3.0. Browser desktop for JIANT FM with timeline, piano roll and mixer; untested with hardware. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FM-1 XIAO Wi-Fi Recovery](https://github.com/SenseOfHumor/fm1-xiao-esp32s3-unbrick-over-wifi) — Wireless recovery tool on a XIAO ESP32-S3 that restores stock V15 over Wi-Fi.
+- [Floop Studio](https://github.com/eyfresco/floop-studio) — GPL-3.0. MacOS VST3 and AU plugin with step sequencer and live editor for an FM-1 running SLOOP. Downloads in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FM-1 Pocket Player](https://github.com/slowphase/fm1-pocket-player) — MIT. Browser player for community firmware with a searchable library. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **KO FM-1 player** — Browser player and Web MIDI installer for the KO firmwares. No licence declared.
+  - [Site](https://kosmar.github.io/ko-fm1/)
+  - [Code](https://github.com/kosmar/ko-fm1)
+- [Loom CAFA](https://github.com/osleg/loom-groovebox) — Experimental fork of the Android LOOM Groovebox that uses an FM-1 as controller and audio output. APK in the releases.
+- **TastyWaves plugin** — GPL-3.0. VST3 and CLAP plugin running the TastyWaves synth core in a DAW. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ninjathune-human.github.io/fm1-plugins/)
+  - [Code](https://github.com/Ninjathune-Human/fm1-plugins)
+- [FM1 DECK](https://github.com/TonalPAK/FM1-DECK) — GPL-3.0. Android app running community FM-1 firmwares as instruments in a rack; the altstrument catalogue flags a rights warning. APK in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Luka** — GPL-3.0. Browser player running up to four community firmwares with MIDI learn. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://kamil-in.github.io/luka/)
+  - [Code](https://github.com/kamil-in/luka)
 - [synth-rescue (Cardputer ADV)](https://github.com/jvitkauskas/cardputer-synth-rescue) — MIT unbricker for the FM-1 and SMK-37 using only an M5Stack Cardputer ADV and a USB-C cable: it puts the unit in ROM download mode, backs up the whole 1 MiB flash to the SD card and installs m-bootloader plus a minimal open fm1-base firmware. Early release; it overwrites the whole flash, so keep the backup it makes.
 - [SAMPLER for FM-1 (Cardputer ADV)](https://github.com/Reytian/cardputer-fm1-sampler) — MIT firmware (`.bin` with SHA256SUMS) that turns an M5Stack Cardputer ADV into a 27-slot sampler played by the FM-1 over Bluetooth MIDI, one slot per FM-1 key, with a drum machine that can follow the FM-1's clock, punch-in effects and a 16-step sequencer; sound comes from the Cardputer (mono). English and Chinese docs. **AI-assisted** (Claude co-authored commits).
 - [M-Unbricker](https://jvitkauskas.github.io/m-unbricker/) — MIT rescue for a bricked FM-1 or SMK-37 using a second working unit and a USB-C cable, with no dongle and nothing installed on the working unit (step-by-step page for desktop Chrome/Edge, Android Chrome or iOS MIDIWeb). Tested on an FM-1 and an SMK-37 Pro, both ways. [Source](https://github.com/jvitkauskas/m-unbricker).
@@ -1800,6 +1863,21 @@
 - [NESTALGIA](https://github.com/mashedbymachines/fm1-nestalgia) — MIT fm1-dock module that plays the NES 2A03 sound chip. `.dock` in the releases. **AI-assisted** (the repository carries a `CLAUDE.md`).
 - [NASTRO](https://github.com/santein/fm1-nastro) — GPL-3.0 tape-loop instrument as an fm1-dock module, made for Emuwave. `.dock` in the repository and releases. **AI-assisted** (commit history includes Claude co-authored commits).
 - [WORKORDER](https://github.com/holyymelon/fm1-dock/tree/main/modules/workorder) — GPL-3.0 module in a fork of fm1-dock: rolls a ticket of creative rules (genre, key, tempo, chords) with a four-track sketch. No release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [KR-1 for fm1-dock](https://github.com/cmatsuoka/fm1-dock-module-kr-1) — GPL-3.0. KR-1 rhythm box as an fm1-dock module. `.dock` in the releases.
+- [BLONDA ONE](https://github.com/victorysvensson-dev/blonda-fm1) — GPL-3.0. BLONDA ONE polysynth module for fm1-dock with two engines and 140 sounds. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Santein's fm1-dock instruments** — GPL-3.0 modules (`.dock` in the releases); the READMEs say they have been played in the emulator only so far. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [CONTINUE?](https://github.com/Santein/fm1-continue) — chiptune with a bug game
+  - [ORGANS IMPLANT](https://github.com/Santein/fm1-organs) — ten drawbar organs
+  - [GET IN THE ROBOT, SHINJI](https://github.com/Santein/fm1-getintherobot) — giant-robot synth
+  - [CARPENTERIAN](https://github.com/Santein/fm1-carpenterian) — horror-score polysynth
+  - [COSMIQUE](https://github.com/Santein/fm1-cosmique) — space disco
+  - [EFFIN GUITARS](https://github.com/Santein/fm1-effin) — electric guitar
+  - [HARDER BETTER FARTER STRONGER](https://github.com/Santein/fm1-farter) — fart synthesizer
+  - [HOLLY JOLLY XMAS](https://github.com/Santein/fm1-hollyjolly) — Christmas songs
+  - [KILT](https://github.com/Santein/fm1-kilt) — Highland bagpipe
+  - [LA DISCO GIGIQUE](https://github.com/Santein/fm1-gigique) — italodisco
+  - [ROBOTIQUE](https://github.com/Santein/fm1-robotique) — French-touch robot with talk box
+  - [TOKYO TWILIGHT](https://github.com/Santein/fm1-citypop) — City Pop
 - [fm1-emulator (Rust)](https://github.com/w0ts/fm1-emulator) — Rust emulator for running FM-1 firmwares without flashing a real device.
 - [fm1-grid](https://github.com/jasonbot/fm1-grid) — Desktop app that runs four emulated FM-1s at once in a 2×2 grid, each with its own firmware and screen.
 - [fm1-playwright](https://github.com/dimmkirr/fm1-playwright) and [setup-fm1-emulator](https://github.com/dimmkirr/setup-fm1-emulator) — Playwright test harness for firmware UI testing on the fm1-emu emulator (encoders, buttons, notes, screenshots, GIFs) and a GitHub Action that sets the emulator up for CI.
@@ -2299,6 +2377,369 @@
 - [BROWNOUT](https://github.com/jaak-stjaaques/Brownout) — GPL-3.0 drone instrument built round a starved fuzz. `.fwsc` in the releases for FM-1 and SMK-37; tested on a real FM-1.
 - [Trombone Trainer](https://github.com/BeMaGit/trombone_trainer) — GPL-3.0 slide chart, studies, metronome and quiz for B-flat tenor trombone; German. No release; tried in the simulator only, not on a real FM-1. **AI-assisted** (commit history includes Claude co-authored commits).
 - [Oscuro Viroid](https://kartun83.github.io/oscuro-firmware/) — Free virtual analog firmware with wavetables, deep modulation and twenty effects, for the SMK-37 Elite and FM-1 and compatibles; the site says it was tested on the SMK-37 Pro, Starrykey-37PLAY and MKE-P37. No source repository linked.
+- **AERIAL** — GPL-3.0. Synth played by the Wi-Fi around you: radio statistics drive an eight-slot mod matrix into scale-locked notes; formerly ETHER. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ejtb76.github.io/aerial/)
+  - [Code](https://github.com/ejtb76/aerial)
+- **Blop (pabiz fork)** — GPL-3.0. Fork of the Blop one-finger chord firmware with TRS MIDI clock sync, a recordable chord loop, 40 sounds and 18 drum patterns. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://pabiz.github.io/OSR-1/install/)
+  - [Code](https://github.com/pabiz/OSR-1)
+- [BoxBap Groovebox](https://github.com/ChrisKincaid/boxbap-groovebap) — GPL-3.0. Four-track groovebox with bass, harmony and melody engines, a sample drum track and step editor with ratchets; software-tested, not yet on hardware. No packaged release.
+- **ChoralRoot FM-1 (pabiz fork)** — GPL-3.0. Fork of ChoralRoot FM-1 where CC 64 holds the keys and latches the engine, and chord and bass presets scroll through all engines. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://pabiz.github.io/fm1/)
+  - [Code](https://github.com/pabiz/ChoralRootFM1)
+- [Haze](https://github.com/jsmonzani/haze-fm1) — GPL-3.0. Unofficial copy of Demake with 3/4-friendly sequence lengths, a metronome while recording and longer samples. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Kurare Micro](https://valdlabs.com/) — Free closed-source swarm synthesizer by Vald Labs for the FM-1 and SMK-37 Pro, with generative sequencer, arpeggiator and effects. No source repository linked.
+- [PlayLoop FM BT](https://github.com/debmasta/playloop-fm) — GPL-3.0. Fork of PlayLoop FM with Bluetooth audio out, more punch-in effects and firmware update from a phone over BLE. Downloads in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Quietude** — GPL-3.0. White, pink and brown noise and sleep sound machine with ten textures, sleep timer and wake-up ramp; tested on two units, one per flash chip. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://quietude.tongatron.org/)
+  - [Code](https://github.com/tongatron/quietude)
+- **DIAL-IN** — GPL-3.0. Sound-design trainer: match a target sound with the knobs, sixteen challenges; not yet played on a real FM-1. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://chughes87.github.io/synth-tutor-fm1/install/)
+  - [Code](https://github.com/chughes87/synth-tutor-fm1)
+- **FM1ANX** — GPL-3.0. Virtual analog synth modelled on the Yamaha AN1x, with Free EG, scene morphing, sequencer and AN1x voice loading. No packaged release.
+  - [Site](https://plieuw.github.io/fm1anx/)
+  - [Code](https://github.com/Plieuw/fm1anx)
+- **MASHINA DRUM SAMPLER** — GPL-3.0. 32-pad live sample player with two pad groups, A and B layers, MIDI CC macros and effects. No packaged release.
+  - [Site](https://mishamashinamm.github.io/mashina-sampler/)
+  - [Code](https://github.com/MishaMashinaMM/mashina-sampler)
+- [Soundclash](https://github.com/imijes/Soundclash) — Dub groove machine with a sound-system clash game and an optional sample bank. `.fwsc` in the releases. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Evenkeel FM1** — AGPL-3.0. FM and sample synth that reads SY77 voice files, with a browser test bench; run on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://bestchickcorea.github.io/evenkeel-fm1/)
+  - [Code](https://github.com/BestChickCorea/evenkeel-fm1)
+- [GRANULAR-1](https://github.com/psharp5/granular-1) — GPL-3.0. Groovebox with granulator, glitch drum set and hardware watchdog. `.fwsc` in the releases.
+- **Khoomei** — GPL-3.0. Throat-singing (khoomei) instrument, played on a real FM-1 during development. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://chughes87.github.io/khoomei-fm1/install/)
+  - [Code](https://github.com/chughes87/khoomei-fm1)
+- [NRDLR](https://github.com/BridgeTech-Agent-Lab/nrdlr) — MPL-2.0. Drone instrument with external MIDI transport control and animated keybed lights. `.fwsc` in the releases.
+- **DCO-2** — GPL-3.0. Six-voice synth modelled on the Roland Alpha Juno-2 with 512 tones, Euclidean sequencer, Ableton Link and browser editor. `.fwsc` in the releases.
+  - [Site](https://fredconte-code.github.io/dco-2/)
+  - [Code](https://github.com/fredconte-code/dco-2)
+- **FM-1 USB-MIDI 2.0** — GPL-3.0. Makes the FM-1 a USB-MIDI 2.0 device with per-note pitch bend from three knobs. No packaged release.
+  - [Site](https://atsushieno.github.io/fm1ump/)
+  - [Code](https://github.com/atsushieno/fm1ump)
+- [Kosatka](https://github.com/codesfromspace/kosatka-fm1) — MPL-2.0. The ORCA grid language on the FM-1, with example songs, lessons and USB MIDI out. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [bodhi](https://github.com/aastaneh/bodhi) — GPL-3.0. Chanting-monk voice after Delay Lama, ported from MonkSynth. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FLAT-20](https://github.com/thenewwazoo/FLAT-20) — GPL-3.0. Semi-modular synth after the Korg MS-20, engine checked against the service manual schematics. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FM-2000](https://github.com/Disorientator/fm2000) — Fork of M-VAVE's FM1 Open with DWGS waves measured from the owner's own MS2000. `.fwsc` in the releases.
+- **GENER8-FM1** — MPL-2.0. Generative engine with a master canvas, presets and saved patches. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://gcoulby.github.io/gener8-fm1/)
+  - [Code](https://github.com/gcoulby/gener8-fm1)
+- [DRIFTLAND](https://github.com/PonkFM/driftland) — GPL-3.0. Lo-fi landscape machine: eight pixel scenes with their own key and sounds, seventh chords and a self-playing mode. `.fwsc` in the releases.
+- **IDMachine** — PULSE, an IDM groovebox and drum synth with eight polymetric ring tracks, step locks and generative mode; Felucca fork. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://mikepodolak.github.io/IDMachine/)
+  - [Code](https://github.com/mikepodolak/IDMachine)
+- **Walzwerk** — GPL-3.0. Techno groovebox that plays along with you: eleven tracks, six styles and song blending. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://hacha.github.io/walzwerk/)
+  - [Code](https://github.com/hacha/walzwerk)
+- [Deviant](https://github.com/aastaneh/deviant) — GPL-3.0. Four-voice synth with sixteen Plaits-style engines and speaker-off USB recording; tested on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FM-1 Flip KOM Edition](https://github.com/fragmentalabs/fm1-flip-kom) — GPL-3.0. Flip KOM Edition with English, Spanish and Chinese display languages; pre-release. Downloads in the releases.
+- **M-WORM** — GPL-3.0. Sequencer firmware with bar-accurate pattern switching, post-fader sends and a site installer. `.fwsc` in the releases.
+  - [Site](https://rawjungle.github.io/M-WORM/MANUAL_EN.html)
+  - [Code](https://github.com/RAWJUNGLE/M-WORM)
+- **Skrewell-FM1** — GPL-3.0. Chaotic synth with hold-key parameter locks, song mode, macro recording and live effects. `.fwsc` in the releases.
+  - [Site](https://gomsamurai.github.io/skrewell-fm1/web/)
+  - [Code](https://github.com/GomSamurai/skrewell-fm1)
+- **WaveGraph** — Groovebox with 808 and 909 drums and one-key organ stabs. Downloads in the releases.
+  - [Site](https://wavegraph.org/)
+  - [Code](https://github.com/wavegraph-audio/wavegraph)
+- **FMM-O)))** — MPL-2.0. Drone and doom instrument with split keyboard, sampled strings and six cabinet impulse responses; tuned on real hardware. `.fwsc` in the releases.
+  - [Site](https://tower0fsilence.github.io/FMM-O-/)
+  - [Code](https://github.com/Tower0fSilence/FMM-O-)
+- [MicroDubTechno Machine](https://github.com/pmaojo/microdubtechno-fm1) — MIT. Four-track dub techno and roots dub groovebox written in Rust. No packaged release.
+- **BeatBoxed** — GPL-3.0. Rhythm game with practice mode, 21 songs and three difficulty styles. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://madmooneyham.github.io/BeatBoxed/)
+  - [Code](https://github.com/MadMooneyham/BeatBoxed)
+- [QC-33](https://github.com/quadracollision/qc33) — MPL-2.0. Sequencer-groovebox with pattern copy and per-step sound selection. `.fwsc` in the releases.
+- **Schéma Sound-1** — MIT. Modular-style synth with branch editing, lag and glide per branch, macros and a patch manager. `.fwsc` in the releases.
+  - [Site](https://schema-sound-1.vercel.app/)
+  - [Code](https://github.com/domjancik/schema-fm1)
+- [ChordCompanion](https://github.com/Radio32/ChordCompanion) — MPL-2.0. Chord-led band: drone pad, arpeggio, bass, external melody over USB MIDI and drum kit. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Ellic Remote** — MPL-2.0. Turns the FM-1 into a Bluetooth MIDI or USB remote for the Ellic Studio app. No packaged release.
+  - [Site](https://keremimo.github.io/ellic-remote/)
+  - [Code](https://github.com/keremimo/ellic-remote)
+- **Gabare** — GPL-3.0. KAWA's six-track tracker with 21 synth engines and 578 factory sounds; beta, early versions tried on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://jpa67.github.io/Gabare/)
+  - [Code](https://github.com/jpa67/Gabare)
+- **MISSA** — MIT. Catholic prayerbook: liturgical calendar 2026–2030, reading references, Rosary and five chants and hymns. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://michaelaperry.github.io/MassInMyFM1/)
+  - [Code](https://github.com/MichaelAPerry/MassInMyFM1)
+- **SENPAI PLAYER** — GPL-3.0. Plays your own audio as a music player and soundboard, up to 128 tracks converted and written by a browser manager; owner-tested on a real FM-1. `.fwsc` in the releases.
+  - [Site](https://kosshii01.github.io/senpai-player/)
+  - [Code](https://github.com/kosshii01/senpai-player)
+- [Walkstation](https://github.com/diegoolivas27/walkstation) — GPL-3.0. QY100-style pocket sequencer forked from Polly: styles play an eight-instrument band that follows your chords. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [agent-felucca](https://github.com/ehartye/agent-felucca) — MIT. Plays songs composed in agent-beeps on the four parts, with arrangements and live score. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Son of Perk** — GPL-3.0. Four-voice drum synth plus additive bass after the Perkons workflow; runs on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://shadybaklawa.github.io/son-of-perk/)
+  - [Code](https://github.com/ShadyBaklawa/son-of-perk)
+- [SY1SEQ](https://github.com/jsmonzani/SY1SEQ) — MIT. Unofficial SY1 extension with a four-track free-timing sequencer. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [cursed os](https://github.com/cursedsound-music/CS_FM1) — GPL-3.0. CS_FM1 groovebox with per-track echo throws, dub sirens and one-to-three-page controls. `.fwsc` in the releases.
+- **SM-87** — MPL-2.0. 1987-style studio: MMT-8-like sequencer, sampler and drum machine. `.fwsc` in the releases.
+  - [Site](https://rogerkl.github.io/sm-87/)
+  - [Code](https://github.com/rogerkl/sm-87)
+- **BAP-1** — GPL-3.0. Boom bap beat machine that plays from power-on, fork of HYP-1; the README says it is not tested on a device. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://sinka48.github.io/BAP-1/)
+  - [Code](https://github.com/Sinka48/BAP-1)
+- [DRILL-16](https://github.com/Doriru-Music/FM1-DRILL16) — MPL-2.0. Dark-ambient drone and granular instrument with sixteen oscillators. `.fwsc` in the releases.
+- [ESS-1](https://github.com/Doriru-Music/FM1-ESS1) — MPL-2.0. Four-part wavetable synth inspired by the Ensoniq ESQ-1 and SQ-80. `.fwsc` in the releases.
+- [BS Line Box](https://github.com/enzyme69/bs-line-box) — GPL-3.0. Generative synth where lines drawn on screen are the melody and the waveform; not yet tested on hardware. `.fwsc` in the releases.
+- [MINO-LAB](https://github.com/salamattder/mino-lab) — GPL-3.0. Parallel generative synth after Moog's Labyrinth with two self-rewriting sequencers. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [normalbyproxy synth](https://github.com/sanomies/m-vave-fm-1-Normal-by-Proxy) — SH-101-style voice with MS-20-style filter, effects and piano-roll sequencer. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Kurzhaar, der Basshund](https://github.com/kurzhaar168/kurzhaar) — GPL-3.0. Monophonic bass synth with step sequencer to sit next to a DAW. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Lowrey FM** — GPL-3.0. Lowrey-style FM organ firmware with drum and note sequencer; beta, tested on the author's FM-1. `.fwsc` in the releases.
+  - [Site](https://dialadrone.github.io/Lowrey-FM-v-1.0/)
+  - [Code](https://github.com/dialAdrone/Lowrey-FM-v-1.0)
+- [FM1-Necroform](https://github.com/Erydis666/FM1-Necroform) — MIT. FM firmware with per-operator oscilloscope and DX7 bank loading. `.fwsc` in the releases.
+- [ProvSynth](https://github.com/provcha/ProvSynth) — GPL-3.0. Experimental synth built on Dinghy. `.fwsc` in the releases.
+- **D.S.B. for FM-1** — MIT. Experimental Foma firmware with tine electric piano, phrase chops and 808 drums. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://hsdsb.app)
+  - [Code](https://github.com/Holla-Back-Entertainment/henryskillz-mpc-sample-mod-kit/tree/main/fm1)
+- [FM1-GK](https://github.com/JeghamRahim/FM1-GK) — Groove Keystone live performance fork of M-VAVE's open firmware, with 24 song slots sent from a web app. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [MimmlMomml FM](https://shop.grosserd.com/) — Closed-source name-your-price groovebox with three tracks and Euclid, Step and Turing sequencers. No source repository linked.
+- **SCRIPTURE** — GPL-3.0. Monophonic vocal and formant synth derived from RUPTURE: type a phrase and have it spoken or sung. `.fwsc` in the releases.
+  - [Site](https://sikkenworks.github.io/SCRIPTURE/WebInstaller.html)
+  - [Code](https://github.com/SikkenWorks/SCRIPTURE)
+- [Slikk](https://github.com/DanielBreiner/slikk) — GPL-3.0. Six-track groovebox derived from Skiff with a bar-based song timeline. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [WHYWHYWHY](https://github.com/jaak-stjaaques/whywhywhy) — GPL-3.0. Wordless exploration synth with six algorithms, polymetric tracks and abstract animations; tested on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Zen-Lite](https://github.com/Hi-Fi-Hopes/Zen-Lite) — GPL-3.0. Cut-down port of the Zenthesizer plugin with 179 presets, chord keys and 16-step sequencer. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Blues Box** — GPL-3.0. Blues jam companion with chord progressions, lead scale modes, grooves and keys comping styles. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://provostprovost.github.io/blues/)
+  - [Code](https://github.com/provostprovost/blues)
+- **PRO8** — GPL-3.0. A port of an eight-voice Behringer PRO-800 emulation. `.fwsc` in the releases.
+  - [Site](http://konsumer.js.org/fm1-PRO8/)
+  - [Code](https://github.com/konsumer/fm1-PRO8)
+- [BIG SCREEN BIRDS OF THE WORLD](https://github.com/pfkellogg/fm1-birds) — 27 bird songs traced from field recordings, one per key, with photos, a dawn chorus and a quiz. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [fMOP-1](https://github.com/webstoremoment-boop/fMOP---1) — FM1 Open V14 with screens redrawn in OP-1 style. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **HECKLER** — GPL-3.0. Talking-robot practice companion: grading metronome, note call-out and ear quiz. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://donkthelonk.github.io/heckler-fm1/)
+  - [Code](https://github.com/donkthelonk/heckler-fm1)
+- **JIANT BYTE** — GPL-3.0. Bytebeat and floatbeat firmware where every sound is a formula of time, on six sequenced tracks. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://juanjiant-bit.github.io/JIANT-BYTE/emu/)
+  - [Code](https://github.com/juanjiant-bit/JIANT-BYTE)
+- **LIMINAL** — GPL-3.0. Experimental Morphic Keyboard where each note sets pitch, timbre, motion, rhythm and space; newer builds beta. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://plieuw.github.io/LIMINAL-FM1/)
+  - [Code](https://github.com/Plieuw/LIMINAL-FM1)
+- **STARFISH** — MPL-2.0. Groovebox with virtual analog and hypersaw synth, 288 presets, EDM drum sequencer and arpeggiator. `.fwsc` in the releases.
+  - [Site](https://grandsummoner.github.io/starfish/)
+  - [Code](https://github.com/Grandsummoner/starfish)
+- **After Images** — MPL-2.0. Generative ambient composer: press REC and it writes a four-layer piece. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://TheGrizard.github.io/After-Images/install/)
+  - [Code](https://github.com/TheGrizard/After-Images)
+- **Bark EP** — GPL-3.0. Electric-piano fork of Frodhes, also as an fm1-dock module. `.fwsc` in the releases. **AI-assisted** (the repository carries Claude project files).
+  - [Site](https://areichow.github.io/bark-ep/)
+  - [Code](https://github.com/areichow/bark-ep)
+- [COME AND PLAY](https://github.com/FranPeeeee/come-and-play-fm1) — GPL-3.0. Generative drum machine that writes and varies six-instrument beats. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **h1-grid** — MIT. Grid sequencer with automation and song parts. Downloads in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://prizerator.github.io/h1-grid/)
+  - [Code](https://github.com/prizerator/h1-grid)
+- **r10.groove** — GPL-3.0. Groovebox with a USB web editor: step grid, piano roll, mixer and patterns. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://r10makesbeats.github.io/r10.groove/)
+  - [Code](https://github.com/r10makesbeats/r10.groove)
+- **RoboSeq** — GPL-3.0. RoboSeq sequencer with two engines and a battle game; pre-release, runs on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://joakimskurk.github.io/fm1roboseq/)
+  - [Code](https://github.com/joakimskurk/fm1roboseq)
+- [JAZZBIENT](https://github.com/sethgraves/fm1-jazz) — MPL-2.0. Ambient jazz instrument: chords on the left, melody on the right over pad, bass and drone; work in progress. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [SOEDOKU - ORBIT x TRIBE](https://github.com/soedoku1312/soedoku-fm1-public) — GPL-3.0. Experimental hardtek, tribe and gabber groovebox derived from TRIBE with ORBIT parts. `.fwsc` in the releases.
+- **Rainbow Wave** — GPL-3.0. Wavetable synth for small children with fourteen animal friends; early, not yet tried on a real FM-1. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://joshbartlettband-web.github.io/rainbow-wave/)
+  - [Code](https://github.com/joshbartlettband-web/rainbow-wave)
+- [Rooster BB-1](https://github.com/basarunder/rooster-bb1-fm1) — GPL-3.0. Turkish and Anatolian rhythm box with 27 patterns and live percussion. `.fwsc` in the releases.
+- **ZX TRACK** — GPL-3.0. ZX Spectrum AY music tracker; tried only in the emulator. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://albertocsouto.github.io/zxtrack-fm1/)
+  - [Code](https://github.com/albertocsouto/zxtrack-fm1)
+- **ZZFM-1** — Early ZzFX sound-generator synth on the fm1-base template. No packaged release. No licence declared.
+  - [Site](https://jimmarshall35.github.io/ZZFM-1/)
+  - [Code](https://github.com/JimMarshall35/ZZFM-1)
+- [ARP WAV 09](https://github.com/wav0902/arp-wav) — GPL-3.0. Dinghy-based ARP WAV 09 with SMK-37 packages; 0.3 tested on the FM-1. `.fwsc` in the releases.
+- [DARK AMB-1](https://github.com/MauriceRays/fm1-space-amb) — MPL-2.0. Darker AMB-1 edit without hi-hats, with a space-themed screen; pre-release. `.fwsc` in the releases.
+- **DIONYSUS** — Psytrance groovebox with style generators, arranger and DJ-style set mixing. No packaged release. No licence declared.
+  - [Site](https://2ononen.github.io/dionysus/)
+  - [Code](https://github.com/2ononen/dionysus)
+- **Drelva Vave** — Melodee-based six-track synth with USB multitrack audio and browser emulator. Downloads in the releases. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://mordf0kas.github.io/drelva-vave/)
+  - [Code](https://github.com/mordf0kas/drelva-vave)
+- **HADES** — Dark techno groovebox with rumble, hypnotic, industrial and acid generators. No packaged release. No licence declared.
+  - [Site](https://2ononen.github.io/hades/)
+  - [Code](https://github.com/2ononen/hades)
+- **BAILE Tracker** — GPL-3.0. BAILE tracker for Brazilian funk; Portuguese and English. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://saulofilho.github.io/baile-fm1/)
+  - [Code](https://github.com/saulofilho/baile-fm1)
+- **Burger Studio FM-1** — GPL-3.0. Firmware companion to Burger Studio that follows USB or TRS clock. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://perawoga2-coder.github.io/Fm1sampa/)
+  - [Code](https://github.com/perawoga2-coder/Fm1sampa)
+- [Seamonster Choir](https://github.com/cofab-apps/abyss-1/blob/main/docs/MANUAL.md) — MPL-2.0. Seamonster Choir sampler-choir firmware from abyss-1; pre-release. `.fwsc` in the releases.
+- [GlyphBox Pocket](https://github.com/NoxBright/GlyphBox-FM-1-Pocket) — MIT. Eight-track tracker with 16-step phrases and eight sound engines. `.fwsc` in the releases.
+- [FM1-Electro](https://github.com/robtron-byte/FM1-Electro-one) — FM1-Electro groovebox with German release notes; pre-release. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **EMPYREAN** — Generative ambient instrument with nine self-playing worlds and shimmer reverb. No packaged release. No licence declared.
+  - [Site](https://2ononen.github.io/empyrean/)
+  - [Code](https://github.com/2ononen/empyrean)
+- [JT-80x0 Fingered Portamento](https://github.com/vincenzzograpelli-cell/fm1-fingered-portamento) — GPL-3.0. JT-80x0 variant where portamento glides only between overlapping notes; in development. `.fwsc` in the releases.
+- **SEBASTIAN** — MIT. Binaural hybrid polysynth with ladder filter, chords and 16-step sequencer. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://choom-engineering.github.io/JFM-SEBASTIAN/install/)
+  - [Code](https://github.com/Choom-engineering/JFM-SEBASTIAN/blob/main/app/docs/MANUAL.md)
+- **SLOOP + FM-1 TOUR** — GPL-3.0. SLOOP 2.8.5 with a hidden beach-bar crowd game that reacts to your music. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://boysclubcabo-prog.github.io/tour-sloop-fm1/)
+  - [Code](https://github.com/boysclubcabo-prog/tour-sloop-fm1/blob/main/TOUR.md)
+- **SURF SLOOP** — GPL-3.0. SLOOP 2.8.5 with a hidden surf game that drives filter and tempo effects. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://boysclubcabo-prog.github.io/surf-sloop-fm1/)
+  - [Code](https://github.com/boysclubcabo-prog/surf-sloop-fm1/blob/main/SURF.md)
+- [BeatBax FM-1](https://github.com/kadraman/beatbax-fm1) — Apache-2.0. Plays compiled BeatBax Game Boy songs; early firmware. No packaged release.
+- **Neural Johnny** — Generative techno player whose on-device neural network continues melodies and drum grooves; tested on hardware. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://orion-musica.github.io/NEURAL-JOHNNY-FM-1/manual/)
+  - [Code](https://github.com/orion-musica/NEURAL-JOHNNY-FM-1)
+- [Sorso 4](https://github.com/8blend/fm1-granulare) — Granular synth after the Torso S-4 on M-VAVE's open firmware kit. No packaged release.
+- **Vallée** — GPL-3.0. Vallée groovebox with sampled drum kits in a single package. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://tammygucci.github.io/valee/try/)
+  - [Code](https://github.com/tammygucci/valee)
+- [CIANI](https://github.com/sethgraves/fm1-ciani) — MPL-2.0. Generative Buchla-style voice after Suzanne Ciani; work in progress. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **FM1_GTA Multiplayer** — GPL-3.0. Multiplayer FM1_GTA over Wi-Fi with a relay for browser emulators. `.fwsc` in the releases.
+  - [Site](https://mlwilki.github.io/FM1_GTA_multiplayer/)
+  - [Code](https://github.com/mlwilki/FM1_GTA_multiplayer)
+- **FM1_GTA Network** — FM1_GTA variant with Wi-Fi peer-to-peer multiplayer. `.fwsc` in the releases. No licence declared.
+  - [Site](https://mlwilki.github.io/FM1_GTA-Wi-Fi-P2P-Multiplayer/)
+  - [Code](https://github.com/mlwilki/FM1_GTA-Wi-Fi-P2P-Multiplayer)
+- **FM-1 ZX** — GPL-3.0. Runs ZX Spectrum games, with music for the built-in ones; tested on a real FM-1. `.fwsc` in the releases.
+  - [Site](https://dev-gh.nisdom.com/fm1-zx/)
+  - [Code](https://github.com/okulik/fm1-zx/releases/tag/v1.3.0)
+- **FM1_GTA** — GPL-3.0. Top-down open-world crime game with story missions and synth radio. `.fwsc` in the releases.
+  - [Site](https://mlwilki.github.io/FM1_GTA/)
+  - [Code](https://github.com/mlwilki/FM1_GTA)
+- **Viscera** — Four-track tape looper in Portastudio style; being tested on hardware. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://de-pattern.github.io/viscera/)
+  - [Code](https://github.com/De-Pattern/viscera)
+- **PING OS-1** — MPL-2.0. PING OS-1 four-track rhythm synthesis engine with 69 sound models and 23 effects. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://pingaudio.github.io/PING-OS-1/)
+  - [Code](https://github.com/PINGAUDIO/PING-OS-1)
+- [Dino Band](https://github.com/maasanto/dino-band) — GPL-3.0. Toddler looper with six dinosaurs built on Rainbow mode. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Drum Peter** — Drum machine with 808, 909, 606 and 707 kits; beta, tested on hardware. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://orion-musica.github.io/6210-FM-1/)
+  - [Code](https://github.com/orion-musica/6210-FM-1)
+- [FM1 Orchestral Engine](https://github.com/Plieuw/fm1orkestpm/tree/v0.7.1-beta) — GPL-3.0. Physical-modelling orchestra with 30 instruments on eight parts; beta. `.fwsc` in the releases.
+- [FM1 Vocal Trainer](https://github.com/Eaglegor/fm1-vocal-trainer) — Vocal practice with exercises scoring sung pitch via a Windows microphone companion; early. No packaged release. No licence declared.
+- **Timer Tom** — Kitchen multi-timer with four timers and layered percussion; beta, tested on hardware. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://orion-musica.github.io/timer-tom-FM-1/)
+  - [Code](https://github.com/orion-musica/timer-tom-FM-1)
+- [oual FM-1](https://github.com/niceoceanco-charlie/oual-fm1) — GPL-3.0. Port of Philip Meyer's oual_qroccss Max patch, ten looping sample voices; runs on the author's unit only. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Shruthi FM-1** — Mutable Instruments Shruthi-1 voice as a Felucca engine, with installer and browser demo. No packaged release. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://bowzee303.github.io/shruthi-fm1/)
+  - [Code](https://github.com/Bowzee303/shruthi-fm1)
+- **DØG-5** — GPL-3.0. Aggressive virtual-analog synth fork of OberVave for the band DØGS; tested on one unit with the older flash chip. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://vincentzsk-prod.github.io/dog5/)
+  - [Code](https://github.com/vincentzsk-prod/dog5)
+- [GLORY PAD](https://github.com/juampygalan93-bit/glory-pad-fm1) — GPL-3.0. Worship-style ambient pad with 20 presets, shimmer and long reverb. No packaged release.
+- **HamsterSynth** — GPL-3.0. Eight singing hamsters with sequencer, song mode and drums; Norwegian README. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://joakimskurk.github.io/fm1hamstersynth/)
+  - [Code](https://github.com/joakimskurk/fm1hamstersynth)
+- [FM-1 MusiCraft](https://github.com/stevexfer/FM1_MusiCraft) — GPL-3.0. Walkable voxel world with four step sequencers built into the landscape. No packaged release.
+- **Nano Freak** — GPL-3.0. uFreak-style synth fork of FMini-1; tested on a real FM-1, SMK-37 builds untested. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://virusiinstaller.github.io/nano-freak-fm1/)
+  - [Code](https://github.com/Virusiinstaller/nano-freak-fm1)
+- **STRABBLEDROME** — MPL-2.0. PALINDROME and BabbleBeat experimental instruments from the STRATA repository; hardware validation pending. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://savageperson334.github.io/strata-fm1/strabbledrome/)
+  - [Code](https://github.com/Savageperson334/strata-fm1/tree/main/instruments/strabbledrome)
+- **BGIRL FM-1** — GPL-3.0. Electro groovebox with Miami bass, sample-fed vocoder and SH-01A style bass. `.fwsc` in the releases.
+  - [Site](https://track-forge.github.io/bgirl-fm1/)
+  - [Code](https://github.com/track-forge/bgirl-fm1)
+- [KIST](https://github.com/78Hz/kist) — MPL-2.0. A physically modelled continuo organ after Dutch box organs, with a plate-reverb variant and FM-1 Manager. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **BARLINE** — GPL-3.0. Five-track techno clip sketchpad that sends projects to Ableton Live. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://sunjaculley.github.io/barline-fm1/)
+  - [Code](https://github.com/sunjaculley/barline-fm1)
+- [CLOCKBOX](https://github.com/andymann/clockbox-v3-mvave-fm1) — MPL-2.0. ClockBox v3 MIDI master clock with USB and Bluetooth MIDI and audio sync pulse. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **FM-GB** — MPL-2.0. Game Boy emulator that packs your own ROM in the browser; not yet run on a physical FM-1. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://josh-mcfarlin.github.io/fm1-gb/)
+  - [Code](https://github.com/Josh-McFarlin/fm1-gb)
+- [fm1-hv](https://github.com/brianmccalla/fm1-hv) — GPL-3.0. Virus-inspired synth that reads Virus single patches; early, not yet run on a real FM-1. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **MUMBLE** — GPL-3.0. Eight retro-game characters sing a typed line with formant synthesis. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://kdziamura.github.io/fm1-mumble)
+  - [Code](https://github.com/kdziamura/fm1-mumble)
+- **TUNNEL FM-1** — MPL-2.0. Detroit techno groovebox with polymetric tracks and 128 presets; first release, not yet tested on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://fergroan-sketch.github.io/tunnel-fm1/)
+  - [Code](https://github.com/fergroan-sketch/tunnel-fm1)
+- **M-vance** — GPL-3.0. JT-8000-style synth (M-vance) with builds for FM-1 and SMK-37; in development. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://bk40-home.github.io/M-vance/)
+  - [Code](https://github.com/bk40-home/M-vance)
+- **FM-16** — GPL-3.0. Two-operator FM groovebox with parameter locks and song chain. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://sunjaculley.github.io/fm16-fm1/)
+  - [Code](https://github.com/sunjaculley/fm16-fm1)
+- [FM-1 Battle](https://github.com/MetaCorp/fm1-battle-firmware) — GPL-3.0. SLOOP 2.8.5 with a battle mode for timed online beat competitions. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **NotBad DJ for FM1** — MIT. DJ controller with headphone cue over USB audio and a browser mixer; installer blocked in the app pending hardware tests. `.fwsc` in the releases.
+  - [Site](https://teutonick.github.io/NotBad-DJ-for-FM1/)
+  - [Code](https://github.com/Teutonick/NotBad-DJ-for-FM1)
+- **OP dream** — GPL-3.0. A Skiff fork recording onto a six-track tape without a step grid. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://bertrandhustle2.github.io/skiff/)
+  - [Code](https://github.com/bertrandhustle2/skiff)
+- **ORBIT DRIFT** — GPL-3.0. Polymetric FM synth and FM drum machine with morph pad. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://sunjaculley.github.io/orbit-drift-fm1/)
+  - [Code](https://github.com/sunjaculley/orbit-drift-fm1)
+- **SCENEDRIFT** — GPL-3.0. Four-lane polyrhythmic saw and FM sequencer with an XY morph pad. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://sunjaculley.github.io/scenedrift-fm1/)
+  - [Code](https://github.com/sunjaculley/scenedrift-fm1)
+- **Tangram** — A generative MIDI sequencer and composer forked from Berlinan; makes no sound itself. `.fwsc` in the releases.
+  - [Site](https://mr-roboto.github.io/fm1-tangram/)
+  - [Code](https://github.com/Mr-Roboto/fm1-tangram)
+- [FM1-800](https://github.com/morbious22/FM1-800) — GPL-3.0. Fan-made Korg Poly-800 with factory programs and a 256-note sequencer; the altstrument catalogue flags a rights warning. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- **KALK** — GPL-3.0. Beat composer after the Limelite workflow; runs on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://thefirmwarehub.com/firmware/kalk/)
+  - [Code](https://github.com/ShadyBaklawa/kalk-fm1)
+- **KO BASS** — GPL-3.0. Bass-line firmware with acid, sub, reese and other eras. No packaged release.
+  - [Site](https://kosmar.github.io/ko-fm1/?app=bass)
+  - [Code](https://github.com/kosmar/ko-bass)
+- [KO genre firmwares](https://github.com/kosmar/ko-dub) — GPL-3.0. Twelve KO genre firmwares on one engine (dub, house, jazz, IDM, hip-hop, techno and more). No packaged release.
+- **KO JET** — GPL-3.0. KO JET synth and sequencer, work in progress; browser emulator only, not yet on hardware. No packaged release.
+  - [Site](https://kosmar.github.io/ko-fm1/?app=jet)
+  - [Code](https://github.com/kosmar/ko-jet)
+- **KO KIT** — GPL-3.0. KO KIT drum firmware with sixteen synthesised voices and groove plates. No packaged release.
+  - [Site](https://kosmar.github.io/ko-fm1/?app=deck)
+  - [Code](https://github.com/kosmar/ko-kit)
+- [FM1 Bass Station](https://github.com/Kayman18/FM1-NovationBassStation) — A port inspired by the Novation Bass Station plug-in, with USB-C editor. `.fwsc` in the releases. No licence declared.
+- [FM1 V-Station](https://github.com/Kayman18/FM1-VStation) — An eight-voice port inspired by the Novation V-Station; release candidate. `.fwsc` in the releases. No licence declared.
+- **Nauclerus** — GPL-3.0. Hortator drum machine fork (Nauclerus) with dotted delays and more LFO destinations. `.fwsc` in the releases.
+  - [Site](https://mr-roboto.github.io/nauclerus/)
+  - [Code](https://github.com/Mr-Roboto/nauclerus)
+- **ZENITH-1** — MPL-2.0. Generative ambient firmware on AMB-1 that travels through eight worlds. `.fwsc` in the releases.
+  - [Site](https://sparky480v.github.io/zenith-1/install/)
+  - [Code](https://github.com/sparky480v/zenith-1)
+- **SQ-80** — GPL-3.0. Cross-wave synth after the Ensoniq SQ-80; bring your own program banks. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://leonardolopezchavira.github.io/sq80-fm1/)
+  - [Code](https://github.com/leonardolopezchavira/sq80-fm1)
+- **Windsynth** — GPL-3.0. Breath-style wind synth; pre-release, tested on real hardware. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://jcroft.github.io/fm1-windsynth/)
+  - [Code](https://github.com/jcroft/fm1-windsynth)
+- **ANDROMEDA FM-1** — GPL-3.0. Felucca with six ambient pages, mood generator and tape echo. `.fwsc` in the releases.
+  - [Site](https://thefirmwarehub.com/firmware/andromeda/)
+  - [Code](https://github.com/drophlex/ANDROMEDAFM1)
+- [DAYV-X](https://github.com/halfman73/dayv-x) — GPL-3.0. Felucca fork with drifting oscillator engine, tape ageing and dusty drum kit; run on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Atl-Atl: The Atltuner](https://github.com/jasonbot/atl-atl) — GPL-3.0. The Atltuner: USB audio sink that retunes computer audio to the held key, with a sampler. `.fwsc` in the releases. **AI-assisted** (the repository carries Claude project files).
+- **GL!TCH** — GPL-3.0. Neon-noir groovebox derived from GR!MM, with 44 sounds and browser emulator. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://saulofilho.github.io/glitch/)
+  - [Code](https://github.com/saulofilho/glitch)
+- **Memetek FM1** — GPL-3.0. Groovebox for 8-bit memetek with 96 meme sounds; not yet tested on real hardware. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://g0rst.github.io/memetek-fm1/)
+  - [Code](https://github.com/g0rst/memetek-fm1)
+- [Mini-Ju08](https://github.com/eldontyrellcorp/Mini-Ju08) — GPL-3.0. Jupiter-8 style synth on the Mini-Tone platform with 64 patches and piano-roll sequencer. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+- [WT Lab](https://github.com/jsmith13/wt_lab) — GPL-3.0. Wavetable synth with morphing tables, phrase looper and 256 user slots. `.fwsc` in the releases.
+- **EVILGENIUS** — MPL-2.0. EVILGENIUS synth with web sound manager and preset library. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://quixotic7.github.io/evilgenius/)
+  - [Code](https://github.com/Quixotic7/evilgenius)
+- **Manta** — GPL-3.0. Manta groovebox with brass section, bass and harmony modes. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://delirioux.github.io/manta/)
+  - [Code](https://github.com/delirioux/manta)
+- **swtdr34mz's firmwares** — Instruments on fm1-base that answer MIDI CC on every knob (mostly MPL-2.0, `.fwsc` in the releases). **AI-assisted** (commit history includes Claude co-authored commits).
+  - [CHORD RUN](https://github.com/swtdr34mz-afk/CHORD_RUN) — one-finger song chords, built on Blop
+  - [COLLAPSE](https://github.com/swtdr34mz-afk/COLLAPSE) — physics drum machine on a web of springs
+  - [FIKH-S](https://github.com/swtdr34mz-afk/FIKH-S) — experimental drones and noise after the Forge TME VHIKK X
+  - [GARGOYLE](https://github.com/swtdr34mz-afk/GARGOYLE) — 8-bit drones from old computer and console sound chips
+  - [GRAIN PIANO](https://github.com/swtdr34mz-afk/GRAIN_PIANO) — granulated sampled grand piano
+  - [MONSUN](https://github.com/swtdr34mz-afk/MONSUN) — mono synth in the spirit of the Dreadbox Typhon
+  - [OFFWORLD](https://github.com/swtdr34mz-afk/OFFWORLD) — drone synth after 1980s sci-fi scores
+  - [SIX MACHINES](https://github.com/swtdr34mz-afk/SIX_MACHINES) — performance drum machine
+  - [STRANGER SYNTH](https://github.com/swtdr34mz-afk/STRANGER_SYNTH) — performance synth after 1980s film scores
+- **Danzai Music firmwares** — Free closed-source FM-1 firmware from one maker; no source repository.
+  - [BANG BANG](https://danzaimusic.com/firmware/bangbang/) — auto music machine that writes and plays tracks
+  - [Ghost in the Machine](https://danzaimusic.com/firmware/ghost/) — Wi-Fi theremin and groovebox
+  - [INTREPID](https://danzaimusic.com/firmware/intrepid/) — weather and location radio
+  - [SAMPLA](https://danzaimusic.com/firmware/sampla/) — 16-pad sampler with sequencer
+  - [STEPPA](https://danzaimusic.com/firmware/steppa/) — genre-song groovebox
+  - [SUPER16](https://danzaimusic.com/firmware/super16/) — 16-bit console sounds
 
 ## Preset Packs
 
@@ -2343,6 +2784,12 @@
 - [fm1-rust](https://github.com/fm1-rust/fm1-rust) — Bare-metal Rust board support package for the FM-1 (`fm1` crate: CPU0 of the JieLi AC791N, `embedded-hal` 1.0, no allocator), built on Julius Vitkauskas's `fm1-blink-rust` proof of concept; blink, display and tone examples observed on an FM-1 with M-Bootloader 2.4. Builds firmware with the community pi32v2 toolchain. **AI-assisted** (commit history includes Claude co-authored commits).
 - [fm-1-pattern-upload](https://github.com/EternalNooblet/fm-1-pattern-upload) — GPL-3.0 research and tool for loading sequencer patterns into an FM-1 that keeps M-VAVE's V16: it decodes the `SEQ64` flash bank, patches a pattern, rewrites both CRC32s and writes only those sectors; tested end-to-end in fm1-emu and against a simulated device rather than reported on hardware.
 - [Amiga-FM1](https://github.com/mattankers/Amiga-FM1) — MIT first stage of an FM-1 emulator for 68k Amigas (PiStorm, Vampire): it runs the first 46.7 million instructions of a real firmware in step with fm1-emu, with no screen, sound or controls yet.
+- [STINK.FM](https://github.com/StinkWind/STINK.FM) — MIT. Engineering reference: three agent skills and a 55-page PDF field guide on hardware, DSP, storage and device safety.
+- [Melodee module SDK](https://github.com/keremimo/melodee-module-sdk) — MPL-2.0. C SDK and builder for Melodee synth modules on the FM-1 and SMK-37.
+- [TATER](https://github.com/davydegravy/tater-fm1) — GPL-3.0. Framework for adding interactive lessons to an FM-1 firmware, with a C player and Markdown-to-pack tools. **AI-assisted** (commit history includes Claude co-authored commits).
+- [fm1-dock-mf](https://github.com/joakimeriksson/fm1-dock-mf) — GPL-3.0. Module factory for fm1-dock with sanitizer and emulator checks. **AI-assisted** (commit history includes Claude co-authored commits).
+- [fm1-lab modules](https://github.com/phixofor/fm1-lab) — MIT. Small C99 modules for firmware authors: loop capture, Markov phrases and take sharing. **AI-assisted** (commit history includes Claude co-authored commits).
+- [fm1-kit (bk40-home)](https://github.com/bk40-home/fm1-kit) — GPL-3.0. Shared web code for one author's firmwares: patch librarian and installer pages. **AI-assisted** (commit history includes Claude co-authored commits).
 
 ## Community and Reviews
 
