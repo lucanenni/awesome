@@ -252,6 +252,15 @@
 - [FM-1 Crate](https://github.com/toonvank/fm1-crate) — GPL-3.0 Android app (APK in the releases) to discover, try in an emulator, collect and install community firmwares. Early version: the README says installing has been tested only against a simulated FM-1, so back up first.
 - [Loom port kit](https://github.com/les-audio/loom-port-kit) — MIT kit that gives an FM-1 firmware patch points for the Loom on mutiny.audio, with port header, manifest format, checker and examples.
 - [pi32v2-llc](https://github.com/tugboat-synth/pi32v2-llc) — Apache-2.0 LLVM back end, assembler and ISA tables for JieLi's pi32v2 CPU, from the Tugboat author as an independent cross-check; developer work in progress. **AI-assisted** (commit history includes Claude co-authored commits).
+- **FM-1 Foundation** — MPL-2.0 starting point for new native instruments on fm1-base: controls, screen, MIDI, saving, tests and packaging. Demo `.fwsc` in the releases.
+  - [Site](https://bridgetech-agent-lab.github.io/foundation/)
+  - [Code](https://github.com/BridgeTech-Agent-Lab/foundation)
+- [Laboratory](https://github.com/BridgeTech-Agent-Lab/foundation-laboratory) — MPL-2.0 firmware that turns the FM-1 into a function generator, two-channel oscilloscope and effect test bench. `.fwsc` in the releases.
+- **Vaver** — BSD-3-Clause offline web app that emulates the FM-1 on phones, tablets and computers and runs community firmwares from the Firmware Hub or a local `.fwsc`. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://agallant.github.io/vaver/)
+  - [Code](https://github.com/agallant/vaver)
+- [Trombone Trainer](https://github.com/Phantazometha-Studios/trombone_trainer) — GPL-3.0 practice firmware for tenor trombone (German): slide positions, etudes, metronome and quiz. `.fwsc` in `dist/`; not yet tried on a real FM-1. **AI-assisted** (commit history includes Claude co-authored commits).
+
 
 ## Contributing
 

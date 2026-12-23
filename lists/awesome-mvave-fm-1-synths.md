@@ -745,6 +745,20 @@
 - **G1** — MIT experimental firmware (Spanish documentation), a fork of h1 adding an optional FreeRTOS base, a Forth layer and its own G1FS file system with projects and replaceable sounds. No packaged release: you build the `.fwsc` yourself, and h1's install instructions do not apply to it.
   - [Code](https://github.com/salva/fm1-g1) — Firmware source.
   - [G1 Companion](https://github.com/salva/fm1-g1-companion) — Desktop and mobile app to back up, edit, export and update G1 over USB MIDI. No licence declared.
+- **BIANCOSARTI** — MPL-2.0. Eight classic keyboards (CP70, Juno-106, Rhodes and more); beta, the README says not yet tested on a real FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://gmpanzironi.github.io/biancosarti/)
+  - [Code](https://github.com/gmpanzironi/biancosarti)
+- **BGK Station** — GPL-3.0. Novation K-Station-style sounds built on Clipper, with a browser installer. Back up your sounds first: the README warns that one older version can overwrite user slots. No packaged release.
+  - [Site](https://bubbahewitt.github.io/BGK-Station/)
+  - [Code](https://github.com/bubbahewitt/bgk-station)
+- **GGGZZZ** — MPL-2.0. 48-oscillator drone synth on fm1-base, with browser emulator and installer; development version that runs on a real FM-1. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://bestchickcorea.github.io/gggzzz-fm1/)
+  - [Code](https://github.com/bestchickcorea/gggzzz-fm1)
+- **FM-1 Xenosynth** — GPL-3.0. Felucca fork with a microtonal additive engine and live dissonance, spectrum and spectrogram views. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://diogocarapito.github.io/fm1-xenosynth/)
+  - [Code](https://github.com/diogocarapito/fm1-xenosynth)
+- [West Coast Cookbook](https://github.com/salteedog/suzanne) — GPL-3.0. Felucca fork replaced by a generative Buchla-style instrument transcribed from a 1976 report. No packaged release.
+
 
 ## Contributing
 

@@ -341,6 +341,20 @@
 - **ANDROMEDA FM-1** — GPL-3.0. Felucca with six ambient pages, mood generator and tape echo. `.fwsc` in the releases.
   - [Site](https://thefirmwarehub.com/firmware/andromeda/)
   - [Code](https://github.com/drophlex/ANDROMEDAFM1)
+- **Cursed Chalice** — GPL-3.0. Polyphonic drone synth with seven engines, effects and heavy modulation; may overwrite other firmwares' projects and samples. `.fwsc` in the releases.
+  - [Site](https://daniel-mueller.github.io/cursed-chalice/)
+  - [Code](https://github.com/daniel-mueller/cursed-chalice)
+- **Slow Drift** — MPL-2.0. Self-playing generative worlds with browser emulator; saving may overwrite another firmware's data. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ctro.net/slow-drift/)
+  - [Code](https://github.com/ctro/slow-drift)
+- **HYDRA** — MPL-2.0. Library of 52 liquid-sound scenes, played in tune and layered over drums and synths. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://koobcew.com/hydra/)
+  - [Code](https://github.com/KOOBCeW/hydra)
+- [PLAY CHANNEL](https://github.com/jsmonzani/playchannel) — GPL-3.0. Fork of NULL CHANNEL (a late-night TV of generative music and pictures) with playable keys. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [GALUN](https://github.com/galunspace/galun) — MPL-2.0. Vocal granular tape looper and beatbox machine, forked from AMB-1. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [GRDN-1](https://github.com/goldthorp/fm1-grdn) — MPL-2.0. Garden-themed screen and controls over AMB-1, same sound engine; build it yourself. No packaged release.
+- [Phasewalk](https://github.com/BridgeTech-Agent-Lab/phasewalk) — MPL-2.0. Binaural tone instrument with preset listening scenes, for headphones; early audio stage. `.fwsc` in the releases.
+
 
 ## Contributing
 

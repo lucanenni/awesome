@@ -304,6 +304,17 @@
 - **SQ-80** — GPL-3.0. Cross-wave synth after the Ensoniq SQ-80; bring your own program banks. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Site](https://leonardolopezchavira.github.io/sq80-fm1/)
   - [Code](https://github.com/leonardolopezchavira/sq80-fm1)
+- **skiff-sonar** — GPL-3.0 patch of Skiff adding Bluetooth MIDI (to drive an FM-1 in sync) and a DAW mode; beta, tested only on the SMK-37 Elite. `.fwsc` in the releases.
+  - [Site](https://atypix734.github.io/skiff-sonar/)
+  - [Code](https://github.com/Atypix734/skiff-sonar)
+- **AURA Keys** — GPL-3.0 SMK-37 Pro synth firmware (Portuguese) built on Felucca, with 28 presets, arpeggiator, effects, browser installer and editor. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ledixplugins.com.br/firmware/aura-keys/)
+  - [Code](https://github.com/ledixplugins/aura-keys)
+- **SMK-420** — GPL-3.0 SMK-37 firmware built on Melodee. No packaged release.
+  - [Site](https://anentrypoint.github.io/SMK-420/)
+  - [Code](https://github.com/AnEntrypoint/SMK-420)
+- [smk37-emulator](https://github.com/AnEntrypoint/smk37-emulator) — MIT emulator that runs unchanged SMK-37 Elite firmware packages, with a browser page to play them.
+
 - [altstrument](https://altstrument.org/) — Directory of custom firmware and tools for music hardware (480 devices), including the SMK-37 Pro and Elite.
 - [m-store](https://github.com/jvitkauskas/m-store) — MIT files behind the on-device store for the SMK-37 and FM-1: open-source firmwares mirrored from their authors' tagged GitHub releases with a signed catalogue per model.
 - [SMK37 Firmware Drawer (Korean)](https://thegreatcjpark.github.io/SMK37-Firmware-Drawer/) — GPL-3.0 PWA catalogue that checks and installs the existing public SMK-37 and FM-1 packages (plus sloopDX experimental ports), keeps backups and offers a Windows download helper for +VA builds; Android USB installation is unverified ([source](https://github.com/THEGREATCJPark/SMK37-Firmware-Drawer)).

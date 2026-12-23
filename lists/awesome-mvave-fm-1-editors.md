@@ -160,6 +160,11 @@
 - [synthclone](https://github.com/jamesbiederbeck/synthclone) — Work-in-progress sound matching for SLOOP (FM-1): a matcher with CLAP embeddings and a plan for a residual MLP; model weights in a release. No README and no licence.
 - [FM-1 Recorder](https://github.com/toonvank/fm1-recorder) — GPL-3.0 Linux recorder (PulseAudio or PipeWire): each take becomes a timestamped stereo FLAC with live meters and playback, and optional Google Drive upload. It needs an FM-1 firmware that sends audio over USB and does not install firmware.
 - [FM-1 Station](https://github.com/atlas-asittley/fm1-station) — GPL-3.0 Android app that saves and restores a whole SLOOP FM-1 (songs, sounds, samples, settings) to a file on the phone in the SLOOP editor's own backup format, and records the FM-1's USB audio straight off the cable to avoid the clicks Android's audio path adds on Pixel phones. APK in the releases; the README calls it early and says it was tested on a Pixel with SLOOP. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Clipper Live (LILITH)](https://github.com/iunikon/lilith) — GPL-3.0 fork of Clipper adding a favourites page and a web app for a tablet or phone beside the synth; marked in testing. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- **FrankenLucca Unleashed** — GPL-3.0 synth workstation derived from Felucca for Android, Windows and Raspberry Pi, with VST3/CLAP/LV2 plugins. The README says it does **not** run on FM-1 hardware.
+  - [Site](https://cibernakaq.github.io/FrankenLucca/)
+  - [Code](https://github.com/cibernakaq/frankenlucca)
+
 
 ## Contributing
 

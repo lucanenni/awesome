@@ -19,6 +19,8 @@
 - [KR-1 for fm1-dock](https://github.com/cmatsuoka/fm1-dock-module-kr-1) — GPL-3.0. KR-1 rhythm box as an fm1-dock module. `.dock` in the releases.
 - [BLONDA ONE](https://github.com/victorysvensson-dev/blonda-fm1) — GPL-3.0. BLONDA ONE polysynth module for fm1-dock with two engines and 140 sounds. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
 - **Santein's fm1-dock instruments** — GPL-3.0 modules (`.dock` in the releases); the READMEs say they have been played in the emulator only so far. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [HERO'S JOURNEY](https://github.com/Santein/fm1-herosjourney) — medieval music in twelve illuminated stages
+  - [IBISCUS](https://github.com/Santein/fm1-ibiscus) — one-finger chords with strums, bass, beats and looper
   - [CONTINUE?](https://github.com/Santein/fm1-continue) — chiptune with a bug game
   - [ORGANS IMPLANT](https://github.com/Santein/fm1-organs) — ten drawbar organs
   - [GET IN THE ROBOT, SHINJI](https://github.com/Santein/fm1-getintherobot) — giant-robot synth

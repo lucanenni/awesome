@@ -96,6 +96,7 @@ Custom firmware and tools are split by category:
 - [Piano & Synth Magazine: FM-1+VA](https://pianoandsynth.com/m-vave-fm-1-custom-firmware-with-added-virtual-analog-drops/) — Coverage of the FM-1+VA custom firmware release.
 - [Synth Anatomy: patch librarian](https://synthanatomy.com/2026/07/m-vave-fm-1-patch-librarian.html) — Coverage of the browser-based patch librarian simplifying DX7 sound transfer.
 - [cicloid/awesome-fm-1](https://github.com/cicloid/awesome-fm-1) — Another curated FM-1 list with firmware, tools, and recovery notes.
+- [Lapin/awesome-music-gear-firmware](https://github.com/Lapin/awesome-music-gear-firmware) — CC0 links-only list of custom firmware for music gear, FM-1 and SMK-37 included.
 - [Piano & Synth: custom firmware collection](https://pianoandsynth.com/m-vave-fm-1-custom-firmware-collection/) — Comparison table of the FM-1 custom firmwares.
 - [Time To House: FM-1 article](https://timetohouse.com/en/articles/m-vave-fm-1-budget-dx7-fm-synth) — Launch article on the budget DX7-style synth.
 - [Noizefield: SLOOP](https://www.noizefield.com/news/sloop-custom-firmware-turns-m-vave-fm-1-into-4-track-groovebox) — News coverage of the SLOOP groovebox firmware.

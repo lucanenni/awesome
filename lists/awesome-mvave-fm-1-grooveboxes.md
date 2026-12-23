@@ -621,6 +621,14 @@
 - **Manta** — GPL-3.0. Manta groovebox with brass section, bass and harmony modes. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Site](https://delirioux.github.io/manta/)
   - [Code](https://github.com/delirioux/manta)
+- **Vibe Zoo** — MPL-2.0. Beginner-friendly house and techno loop maker with seven animal styles and a browser emulator. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://hiddenforest-ent.github.io/vibe-zoo/)
+  - [Code](https://github.com/hiddenforest-ent/vibe-zoo)
+- [SY1](https://github.com/C0DED00D/fm1-sy1) — GPL-3.0. Nine-track analog-style drum machine after the Pearl Syncussion SY-1, on M-VAVE's `fm1_open` SDK. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Canoe](https://github.com/caseybryan/canoe) — GPL-3.0. Felucca fork for kids: drum grid, loops, songs with verse and chorus. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
+- [Willware](https://github.com/hatboysam/willware) — GPL-3.0. Felucca fork for very young kids: pick a music style, three tracks play by themselves and every key of the fourth is in scale. No packaged release.
+- [Topo](https://github.com/apelley42-blip/topo) — GPL-3.0. Felucca fork adding a TOPO engine with distinct modes, ratchet glitches and shifting probabilities. No packaged release.
+
 
 ## Contributing
 
