@@ -249,6 +249,9 @@
   - [Site](https://subsubl.github.io/SubFM-1/) — Catalog and web flasher.
   - [Code](https://github.com/subsubl/SubFM-1) — Source and [releases](https://github.com/subsubl/SubFM-1/releases).
 - [fm1-firmware-review](https://github.com/lucasegea/fm1-firmware-review) — MIT web service (report in Spanish) that researches whether an FM-1 firmware looks safe to install, using your own DeepSeek API key; its verdict is a source check, not a test on hardware, and no hosted instance is linked. **AI-assisted** (commit history includes Claude co-authored commits).
+- [FM-1 Crate](https://github.com/toonvank/fm1-crate) — GPL-3.0 Android app (APK in the releases) to discover, try in an emulator, collect and install community firmwares. Early version: the README says installing has been tested only against a simulated FM-1, so back up first.
+- [Loom port kit](https://github.com/les-audio/loom-port-kit) — MIT kit that gives an FM-1 firmware patch points for the Loom on mutiny.audio, with port header, manifest format, checker and examples.
+- [pi32v2-llc](https://github.com/tugboat-synth/pi32v2-llc) — Apache-2.0 LLVM back end, assembler and ISA tables for JieLi's pi32v2 CPU, from the Tugboat author as an independent cross-check; developer work in progress. **AI-assisted** (commit history includes Claude co-authored commits).
 
 ## Contributing
 

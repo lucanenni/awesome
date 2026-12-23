@@ -270,6 +270,7 @@
 - **Memetek FM1** — GPL-3.0. Groovebox for 8-bit memetek with 96 meme sounds; not yet tested on real hardware. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Site](https://g0rst.github.io/memetek-fm1/)
   - [Code](https://github.com/g0rst/memetek-fm1)
+- [Sprunked and Godzilla](https://github.com/beezchurgin/Mvave-Fm-1-firmware) — Kid-friendly loop-and-piano fan firmwares using third-party characters and sounds (not affiliated). `.fwsc` files stored base64-encoded, no releases, no source code, no licence declared; back up first.
 
 ## Contributing
 

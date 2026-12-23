@@ -5,6 +5,7 @@
 ## Contents
 
 - [Official](#official)
+- [Unofficial Tools](#unofficial-tools)
 - [Community and Reviews](#community-and-reviews)
 - [Demo Videos](#demo-videos)
 
@@ -16,6 +17,10 @@
 - [AC-2/AC-3 Supplementary Manual v1.1 (PDF)](https://zoomcorp.com/media/documents/E_AC-2_AC-3_v1.1_2.pdf) — Shared supplementary manual (369 KB) documenting changes and additions introduced after firmware v1.1 for AC-2 and AC-3.
 - [AC-2 Windows firmware v1.10](https://zoomcorp.com/documents/116/AC-2_Win_v1.10_E.zip) — Official Windows firmware updater package, confirmed as a working ZIP containing the "ZOOM AC-2 System v1.10 Updater" executable.
 - [AC-2 Mac firmware v1.10](https://zoomcorp.com/documents/117/AC-2_Mac_v1.10_E_2.zip) — Official macOS firmware updater package, version 1.10.
+
+## Unofficial Tools
+
+- [Zoom Firmware Editor](https://github.com/Barsik-Barbosik/Zoom-Firmware-Editor) — MIT Java tool that modifies Zoom firmware updater files (add, remove or swap effects) and lists the AC-2 among its supported pedals. Flashing a modified firmware carries a brick risk.
 
 ## Community and Reviews
 
