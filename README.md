@@ -37,6 +37,7 @@ Each device has its own list with official downloads/manuals, unofficial editors
 - [M-VAVE SMK-37 Elite](lists/awesome-mvave-smk-37-elite.md) — MIDI keyboard controller with built-in DX7-style FM synth engine
 - [Donner MEDO](lists/awesome-donner-medo.md) — Portable sampling groovebox and Bluetooth MIDI controller
 - [M-VAVE Chocolate](lists/awesome-mvave-chocolate.md) — Chocolate and Chocolate Plus wireless MIDI foot controllers
+- [JamJum P5 (Rainbow)](lists/awesome-jamjum-p5.md) — Five-switch Bluetooth and USB MIDI foot controller
 
 ### Guitars
 
