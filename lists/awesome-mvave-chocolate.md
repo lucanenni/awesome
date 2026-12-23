@@ -72,6 +72,7 @@
 - [chocolate-midi](https://github.com/jardous/chocolate-midi) — CircuitPython `code.py` for replacing the internals of a dead Chocolate with a Seeed XIAO board; USB MIDI works, BLE is not supported (README, 2025).
 - [Pedal Player](https://timeipert.github.io/pedal-player/) — Setlist player for live performance (web app and Android APK, which makes Spotify the default music source) that plays a fixed list of audio files on the phone and is operated by a Bluetooth foot pedal in keyboard mode, such as the Chocolate, with an automatic Bluetooth LE reconnect on Android ([source](https://github.com/timeipert/pedal-player); no licence declared). The author lists a real Chocolate as not checked yet. AI-assisted (Claude commits).
 - [namzero-lite](https://github.com/raffaeleguidi/namzero-lite) — Italian-language realtime guitar engine for the Raspberry Pi Zero 2W (NAM lite models, fixed-slot chain, web UI, `.deb` releases) that can be footswitched by a Chocolate through a separate BLE MIDI bridge. No licence declared.
+- [Pedal Intro Player](https://github.com/rodo1985/m-vave-chocolate-intro-player) — MIT installable web app that fires up to four intros or backing tracks from a Chocolate in keyboard mode.
 
 ## Reverse Engineering
 

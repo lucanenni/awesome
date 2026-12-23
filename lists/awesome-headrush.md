@@ -152,6 +152,7 @@
 - [linux-kernel-rk3288](https://github.com/tertiumndatur/linux-kernel-rk3288) — Linux kernel fork "for RK3288 inmusic devices (Legacy Headrush)": a GitHub workflow builds an ARM real-time kernel and publishes `zImage`, `modules.tar.gz`, `kernel.config`, `build-info.txt` and `SHA256SUMS` as a release (tag `kernel-6.18.44-rt6-…`). The README is the stock Linux README, so it gives no install steps for a HeadRush, and the licence is the kernel's own `COPYING`. **Brick risk:** the README does not say it has been tried on a unit.
 - [QEngine](https://github.com/Peyton-C/QEngine) — MIT scripts that run inMusic firmware (Engine DJ, Akai MPC and HeadRush) unmodified in QEMU: the README's support matrix lists Prime, Flex Prime and Core firmware 4.1.1–5.2.0 and Pedalboard, Gigboard and MX5 2.7. For exploring the software without the hardware; you supply the firmware image.
 - [Algunos Indios HeadRush Manager](https://github.com/educanovas93/algunos-indios-headrush) — Read-only PowerShell inspector (Spanish) for the large Prime with Remote on: shows the current rig's blocks and footswitches through the local web API, checked on firmware 5.2 according to the README. No licence or release.
+- [Renexus](https://github.com/SiulGalvan/ReNexus) — GPL-3.0 tool that builds a custom update package for legacy HeadRush units from the Flex Prime 5.2.0 system and the MX5 2.7 container; no proprietary firmware is distributed. Modified firmware can render the unit unusable.
 
 ## Notes
 
