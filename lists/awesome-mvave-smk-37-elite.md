@@ -75,7 +75,6 @@ Projects not found on altstrument, mutant.cloud (SMK-37 filter), Awesome SMK-37,
 - [mdsmk](https://github.com/konsumer/mdsmk) — GPL-3.0 fork of Mutable Dreams built for both the FM-1 and the SMK-37.
 - [Coracle](https://github.com/slicetwo/Coracle) — GPL-3.0 fork of Skiff, built from source for the SMK-37; **AI-assisted**; listed on mutant.cloud for the FM-1 only.
 - [PERF-1 SMK](https://github.com/deamonSLINKY/PERF-1-SMK) — GPL-3.0 beta groovebox for the SMK-37 Pro ([installer](https://deamonslinky.github.io/PERF-1-SMK/)).
-- [RainFM](https://github.com/hericdk/RainFM) — GPL-3.0 firmware on SLOOP with an SMK-37 Pro version; installs from a macOS terminal only, barely tested on hardware.
 - [SMK-420](https://github.com/AnEntrypoint/SMK-420) — GPL-3.0 firmware built on Melodee; no packaged release.
 - [MIDI HA](https://github.com/JeanJunior18/midiha) — Turns the SMK-37 Pro into a Home Assistant remote over Bluetooth; no release.
 - [SMK37 RHODES MK1](https://github.com/michelcury7-dev/smk37_open) — SMK37 OPEN with an electric-piano layer; packages are GitHub Actions artifacts.
@@ -87,7 +86,6 @@ Projects not found on altstrument, mutant.cloud (SMK-37 filter), Awesome SMK-37,
 ### Apps and tools
 
 - [DnBOX Nightly](https://github.com/gobbajogger/DnBOX-nightly) — Beta channel of the DnBOX groovebox, with untested builds.
-- [smk37-emulator](https://github.com/AnEntrypoint/smk37-emulator) — MIT emulator that runs SMK-37 Elite firmware packages.
 - [SMK Lab](https://chancethemaker.github.io/smklab/) — Hub of ChanceTheMaker's SMK-37 firmware, browser studios and simulators ([source](https://github.com/ChanceTheMaker/smklab)).
 - [SMK-37 Pro Chord Lab](https://github.com/leoportogtr86/smk37-pro-chord-lab) — Portuguese web studio for chords and progressions, run on a computer.
 - [SMK37 Companion](https://github.com/matheusvini-art/SMK37PRO) — Android app for SoundFonts, drum pads and pad lighting on the SMK-37 Pro; no release.

@@ -107,7 +107,6 @@ Projects that fm1-editor.com, mutant.cloud and altstrument did not list, or list
 - [WARP-8](https://github.com/davidpryan/drum-8) — GPL-3.0 drum machine, a LOOM-8 fork with Hortator drum models; simulator tests only.
 - [zp12-fm1-ucun](https://github.com/turbo399/zp12-fm1-ucun) — ZP12 2.5 build for units with UCUN flash; ZIPs only, no licence.
 - [ACID FM](https://github.com/norfolkhacker/acid-fm) — IDM / braindance fork of JIANT FM, in development ([site](https://norfolkhacker.github.io/acid-fm/)).
-- [MOONSUITE](https://github.com/guilhermeprimata/moonsuite) — GPL-3.0 4-in-1 groovebox (303, lo-fi, drums, hop); no README ([site](https://audiotech.projetoprimata.com/moonsuite/)).
 
 ### Synths
 
@@ -118,7 +117,6 @@ Projects that fm1-editor.com, mutant.cloud and altstrument did not list, or list
 - [mdsmk](https://github.com/konsumer/mdsmk) — GPL-3.0 Mutable Dreams fork with SMK-37 builds.
 - [Drift](https://github.com/thebrodi/fm1-drift) — Simple ambient Felucca fork.
 - [genAMB](https://github.com/Kayman18/genAMB) — Generative firmware based on AMB-1, with piano and scale modes.
-- [Phasewalk](https://github.com/BridgeTech-Agent-Lab/phasewalk) — MPL-2.0 binaural tone instrument, early stage.
 
 ### Sequencers and samplers
 
@@ -143,7 +141,6 @@ Projects that fm1-editor.com, mutant.cloud and altstrument did not list, or list
 
 - [ac791n-fft](https://github.com/micrubdev/ac791n-fft) — Apache-2.0 Rust FFT spectrum analyzer library. **AI-assisted**.
 - [fm1-firmware-review](https://github.com/lucasegea/fm1-firmware-review) — MIT source-safety review service (Spanish report); not a hardware test. **AI-assisted**.
-- [Trombone Trainer](https://github.com/Phantazometha-Studios/trombone_trainer) — GPL-3.0 trombone practice firmware, not tried on hardware. **AI-assisted**.
 - [FM-1 Bootloader check](https://fm-1.drewr.dev/bootloader-check/) — Note on firmwares that can trap users with a changed bootloader.
 - [SLOOP web emulator](https://sabliran.github.io/sloop-web-emu/) — SLOOP or Felucca in the browser ([source](https://github.com/sabliran/sloop-web-emu)).
 - [FM-1 for Android](https://github.com/NaustudentX18/fm1-android) — APK of the fm1-emu emulator; no source or licence.

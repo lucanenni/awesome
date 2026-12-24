@@ -74,6 +74,7 @@
 - [namzero-lite](https://github.com/raffaeleguidi/namzero-lite) — Italian-language realtime guitar engine for the Raspberry Pi Zero 2W (NAM lite models, fixed-slot chain, web UI, `.deb` releases) that can be footswitched by a Chocolate through a separate BLE MIDI bridge. No licence declared.
 - [Pedal Intro Player](https://github.com/rodo1985/m-vave-chocolate-intro-player) — MIT installable web app that fires up to four intros or backing tracks from a Chocolate in keyboard mode.
 - [Midi Lab](https://tim3aa.github.io/midi-lab/) — MIT Portuguese-language web configurator and research notes for the Chocolate Plus (firmware 142) and Tank Pro: switch editor, MIDI Learn on the host, live monitor. The project also mentions its own unofficial firmware packages; flash at your own risk ([source](https://github.com/tim3aa/midi-lab)).
+- [MIDI Patch Studio](https://epo8541.github.io/midi-patch-studio/) — Browser patcher (Japanese interface) that builds footswitch banks and writes them over SysEx to a Chocolate Plus (Advanced Custom mode) or a NEXFOOT with community firmware, with presets for a few effects units, JSON import/export and a demo mode. No licence declared, no release and no hardware test stated; back up first. [Source](https://github.com/epo8541/midi-patch-studio).
 
 ## Reverse Engineering
 
