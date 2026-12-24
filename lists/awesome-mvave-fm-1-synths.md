@@ -763,7 +763,6 @@
   - [Site](https://olegmedv.github.io/sid-omni/)
   - [Code](https://github.com/olegmedv/sid-omni)
 
-
 ## Contributing
 
 Pull requests are welcome. Include the tested firmware version, operating system, and a short description of the resource.

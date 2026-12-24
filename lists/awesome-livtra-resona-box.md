@@ -63,7 +63,6 @@
 - [ResonaBox (jemaeld)](https://github.com/jemaeld/ResonaBox) — GPL-3.0 personal Spanish-language development repository for Resona Box Sound Modules in C++ with the Creator Lab SDK: a trance saw lead (YIN pitch tracking, scoop, glide, filter envelope, delay) and a Faithless-style resonant pluck, both marked "tested on PC" with a host-side WAV render and stability harness. It holds a copy of the SDK docs and the ISAMU the Guitar repositories as submodules. No release, and the README does not say they were tried on a pedal.
 - [UnusualFxs](https://github.com/ta-sato-nslab/RESONABOX-UnusualFxs) — GPL-3.0 pack (English and Japanese README) of seven special effects (feedbacker, pitch bend, frequency shifter, glitch freeze, slicer, tape warble, tape stop) plus a tuner. Build and install with Resona Lab; no release.
 
-
 ## Community and Reviews
 
 - [LIVTRA RESONA BOX (VGuitar Forums)](https://www.vguitarforums.com/smf/index.php?topic=40277.0) — Community thread on the Resona Box.

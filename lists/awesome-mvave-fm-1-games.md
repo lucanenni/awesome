@@ -275,7 +275,6 @@
   - [Site](https://ephemeralwaves.github.io/koi-fm1/)
   - [Code](https://github.com/ephemeralwaves/koi-fm1)
 
-
 ## Contributing
 
 Pull requests are welcome. Include the tested firmware version, operating system, and a short description of the resource.

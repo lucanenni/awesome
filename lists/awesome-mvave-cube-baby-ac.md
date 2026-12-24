@@ -29,7 +29,6 @@
   - [Site](https://editor-m-vave-ac.vercel.app) — The editor.
   - [Code](https://github.com/mdmappmob/Editor-M-VAVE-AC) — Source repository.
 
-
 ## Reverse Engineering
 
 - [cuvave-midi](https://github.com/pferreir/cuvave-midi) — Early-stage Rust project reverse-engineering the SysEx MIDI protocol used by the Cuvave Cube Baby platform, documenting a memory map covering presets, USB loopback settings, IR cabinet slots, and RAM/ROM parameter storage; targets the base Cube Baby firmware family shared with the Cube Baby AC.

@@ -43,6 +43,7 @@
 - [Tonebank](https://github.com/fauxparse/tonebank) — Local web app that asks an AI client for GP-150 tones by song or album and lets you edit and save them, with a [read-only public library](https://fauxpar.se/tonebank/). No licence declared.
 - [VFX Firmware Effects Extractor](https://ricardojlrufino.github.io/vfx-firmware-effects-extractor/) — GPL-3.0 browser tool that extracts the factory effects and cabinets from GP-150 and GP-180 firmware as `.vfx` files ([source](https://github.com/ricardojlrufino/vfx-firmware-effects-extractor)).
 - [ToneFX VFX Effects SDK](https://github.com/ricardojlrufino/tonefx-vfx-effects-sdk) — MIT kit to write effects in C and build them for the GP-150, GP-180 and other pedals, with publishing on [ToneFX Hub](https://tonefx-hub.com/). Alpha; loading effects needs unofficial firmware, which can brick the pedal and voids the warranty.
+- [GP200 Studio: GP-150 and GP-180 page](https://gp200studio.com/guide/gp-150-gp-180) — Browser patch editor (Chrome or Edge) from the GP-200 project: open and edit `.prst` files, read and back up the 200 patches; live edits and writing are experimental and can lose a patch. Its authors say it has not been tried on a real GP-150 or GP-180 ([source](https://github.com/kabir0st/gp200-studio)).
 
 ## NAM and TONE3000
 

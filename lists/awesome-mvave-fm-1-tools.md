@@ -261,7 +261,6 @@
   - [Code](https://github.com/agallant/vaver)
 - [Trombone Trainer](https://github.com/Phantazometha-Studios/trombone_trainer) — GPL-3.0 practice firmware for tenor trombone (German): slide positions, etudes, metronome and quiz. `.fwsc` in `dist/`; not yet tried on a real FM-1. **AI-assisted** (commit history includes Claude co-authored commits).
 
-
 ## Contributing
 
 Pull requests are welcome. Include the tested firmware version, operating system, and a short description of the resource.

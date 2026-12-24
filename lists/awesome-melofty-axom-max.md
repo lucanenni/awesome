@@ -36,6 +36,7 @@
 - [gearnews: Melofty Axom Max Audio Processor](https://www.gearnews.com/melofty-axom-max-audio-processor-guitar/) — Overview and first impression covering the modeler, guitar synth, vocal effects, looper and connections.
 - [Thomann: Melofty Axom Max](https://www.thomann.de/gb/melofty_axom_max_audio_processor.htm) — Retailer page with specifications (over 400 amp models listed).
 - [Guitar World: More than just a modeler](https://www.guitarworld.com/gear/amp-modeler-pedals/melofty-axom-max-will-change-the-way-you-think-about-guitar-tone) — Sponsor content created with Melofty, so treat it as marketing, not an independent review.
+- [Melofty Audio — Axom Max (The Gear Forum)](https://thegearforum.com/threads/melofty-audio-axom-max.11919/) — Long-running user discussion with first impressions of the touchscreen, synth and acoustic sounds and MIDI control.
 
 ## Videos
 

@@ -632,7 +632,6 @@
   - [Site](https://hericdk.github.io/RainFM/)
   - [Code](https://github.com/hericdk/RainFM)
 
-
 ## Contributing
 
 Pull requests are welcome. Include the tested firmware version, operating system, and a short description of the resource.

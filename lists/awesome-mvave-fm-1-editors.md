@@ -165,7 +165,6 @@
   - [Site](https://cibernakaq.github.io/FrankenLucca/)
   - [Code](https://github.com/cibernakaq/frankenlucca)
 
-
 ## Contributing
 
 Pull requests are welcome. Include the tested firmware version, operating system, and a short description of the resource.

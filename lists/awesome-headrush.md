@@ -80,6 +80,7 @@
 - [headrush-cli](https://github.com/kungbi/headrush-cli) — Unofficial local-first, schema-aware command-line tool for inspecting a rig, planning a tone, and applying changes, designed for players, automation, and AI agents.
 - [ToneCommand (monzta1)](https://github.com/monzta1/ToneCommand) — Apache-2.0 multi-device natural-language tone control (unrelated to LIVTRA's ToneCommand app): describe a tone, review the exact changes and apply them. Its HeadRush support, contributed by the author of HeadRush Rig Builder, reads and edits rigs and parameters over the network; the project calls it unfinished and records a defect where the device acknowledges a rig load before the chain is actually replaced.
   - [Site](https://tonecommand.com) — Project site.
+- [headrush-flex-prime-mcp](https://github.com/Fabricio011001/headrush-flex-prime-mcp) — MIT local MCP server that lets an AI assistant inspect a Flex Prime and build rigs (chains, scenes, footswitches, expression, NAM captures from TONE3000) over your network; writes are off by default. Tested only on a Flex Prime; unofficial API that updates may break. **AI-assisted** (commit history includes Claude co-authored commits).
 
 ## Preset Packs and IRs
 

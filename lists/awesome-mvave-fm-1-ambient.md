@@ -355,7 +355,6 @@
 - [GRDN-1](https://github.com/goldthorp/fm1-grdn) — MPL-2.0. Garden-themed screen and controls over AMB-1, same sound engine; build it yourself. No packaged release.
 - [Phasewalk](https://github.com/BridgeTech-Agent-Lab/phasewalk) — MPL-2.0. Binaural tone instrument with preset listening scenes, for headphones; early audio stage. `.fwsc` in the releases.
 
-
 ## Contributing
 
 Pull requests are welcome. Include the tested firmware version, operating system, and a short description of the resource.
