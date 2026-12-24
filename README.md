@@ -26,7 +26,7 @@ Each device has its own list with official downloads/manuals, unofficial editors
 ### Synthesizers & MIDI Controllers
 
 - [M-VAVE FM-1](lists/awesome-mvave-fm-1.md) — Pocket FM synthesizer: official resources, recovery, preset packs, community and links to firmware indexes
-- [M-VAVE SMK-37 Elite](lists/awesome-mvave-smk-37-elite.md) — MIDI keyboard controller with built-in DX7-style FM synth engine
+- [M-VAVE SMK-37 Elite](lists/awesome-mvave-smk-37-elite.md) — MIDI keyboard controller with built-in DX7-style FM synth engine; official resources, recovery, community and links to firmware indexes
 - [Donner MEDO](lists/awesome-donner-medo.md) — Portable sampling groovebox and Bluetooth MIDI controller
 - [M-VAVE Chocolate](lists/awesome-mvave-chocolate.md) — Chocolate and Chocolate Plus wireless MIDI foot controllers
 - [JamJum P5 (Rainbow)](lists/awesome-jamjum-p5.md) — Five-switch Bluetooth and USB MIDI foot controller
