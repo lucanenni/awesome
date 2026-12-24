@@ -631,6 +631,9 @@
 - **RainFM** — GPL-3.0 firmware on SLOOP 2.8.5 with English or Portuguese screens. FM-1 and SMK-37 PRO files are not interchangeable; the README says the web installer is not yet tested on a real FM-1. `.fwsc` in the releases.
   - [Site](https://hericdk.github.io/RainFM/)
   - [Code](https://github.com/hericdk/RainFM)
+- **MOONSUITE** — GPL-3.0 4-in-1 groovebox firmware built on felucca-bsp: MoonAcid (303 and rave), MoonLoFi, MoonDrum (11-track drums) and MoonHop, picked from a launcher and each with its own flash partition. Release v1.0.0 has a `.fwsc` with its SHA-256; no README.
+  - [Site](https://audiotech.projetoprimata.com/moonsuite/) — Project web page.
+  - [Code](https://github.com/guilhermeprimata/moonsuite) — Source repository and releases.
 
 ## Contributing
 
