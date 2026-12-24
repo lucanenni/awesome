@@ -758,6 +758,10 @@
   - [Site](https://diogocarapito.github.io/fm1-xenosynth/)
   - [Code](https://github.com/diogocarapito/fm1-xenosynth)
 - [West Coast Cookbook](https://github.com/salteedog/suzanne) — GPL-3.0. Felucca fork replaced by a generative Buchla-style instrument transcribed from a 1976 report. No packaged release.
+- [TĀLA](https://github.com/krachmaninoff/TALA-FM1) — MPL-2.0. Shruti box, tanpura and tabla accompaniment instrument with drones, 20 practice rhythms and Carnatic (Melakarta) scales. `.fwsc` in the releases.
+- **SID-OMNI** — GPL-3.0. Chiptune Omnichord: chord buttons, strum plate, SID-style lead and bass, Game Boy-style drums, with browser emulator. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://olegmedv.github.io/sid-omni/)
+  - [Code](https://github.com/olegmedv/sid-omni)
 
 
 ## Contributing

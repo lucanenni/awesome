@@ -314,6 +314,9 @@
   - [Site](https://anentrypoint.github.io/SMK-420/)
   - [Code](https://github.com/AnEntrypoint/SMK-420)
 - [smk37-emulator](https://github.com/AnEntrypoint/smk37-emulator) — MIT emulator that runs unchanged SMK-37 Elite firmware packages, with a browser page to play them.
+- **RainFM** — GPL-3.0 firmware on SLOOP 2.8.5 with English or Portuguese screens. SMK-37 PRO version with pad, knob and fader mapping; installs only from a macOS terminal and is barely tested on hardware. `.fwsc` in the releases.
+  - [Site](https://hericdk.github.io/RainFM/)
+  - [Code](https://github.com/hericdk/RainFM)
 
 - [altstrument](https://altstrument.org/) — Directory of custom firmware and tools for music hardware (480 devices), including the SMK-37 Pro and Elite.
 - [m-store](https://github.com/jvitkauskas/m-store) — MIT files behind the on-device store for the SMK-37 and FM-1: open-source firmwares mirrored from their authors' tagged GitHub releases with a signed catalogue per model.

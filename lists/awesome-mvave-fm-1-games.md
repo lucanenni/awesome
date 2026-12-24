@@ -271,6 +271,10 @@
   - [Site](https://g0rst.github.io/memetek-fm1/)
   - [Code](https://github.com/g0rst/memetek-fm1)
 - [Sprunked and Godzilla](https://github.com/beezchurgin/Mvave-Fm-1-firmware) — Kid-friendly loop-and-piano fan firmwares using third-party characters and sounds (not affiliated). `.fwsc` files stored base64-encoded, no releases, no source code, no licence declared; back up first.
+- **KOI** — GPL-3.0. Sing and koi fish may come to listen and answer; on the FM-1 it needs a microphone on a USB sound card (see the README), and it plays in the browser too. First release, tried on a single FM-1. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
+  - [Site](https://ephemeralwaves.github.io/koi-fm1/)
+  - [Code](https://github.com/ephemeralwaves/koi-fm1)
+
 
 ## Contributing
 

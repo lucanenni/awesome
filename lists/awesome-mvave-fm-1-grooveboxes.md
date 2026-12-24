@@ -535,7 +535,7 @@
 - [LANTERN](https://github.com/PhillipAmend/lantern) — GPL-3.0 cozy-cyberpunk groovebox: drums plus five instruments, eight sections and song chain. `.fwsc` in the releases; boots and updates on a real FM-1. **AI-assisted** (commit history includes Claude co-authored commits).
 - [BoxBap Groovebox](https://github.com/ChrisKincaid/boxbap-groovebap) — GPL-3.0. Four-track groovebox with bass, harmony and melody engines, a sample drum track and step editor with ratchets; software-tested, not yet on hardware. No packaged release.
 - [PlayLoop FM BT](https://github.com/debmasta/playloop-fm) — GPL-3.0. Fork of PlayLoop FM with Bluetooth audio out, more punch-in effects and firmware update from a phone over BLE. Downloads in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
-- [Soundclash](https://github.com/imijes/Soundclash) — Dub groove machine with a sound-system clash game and an optional sample bank. `.fwsc` in the releases. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
+- [DUB CLASH](https://github.com/imijes/DUB-CLASH) (formerly Soundclash) — Dub groove machine with a sound-system clash game and an optional sample bank. `.fwsc` in the releases. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits).
 - [GRANULAR-1](https://github.com/psharp5/granular-1) — GPL-3.0. Groovebox with granulator, glitch drum set and hardware watchdog. `.fwsc` in the releases.
 - **IDMachine** — PULSE, an IDM groovebox and drum synth with eight polymetric ring tracks, step locks and generative mode; Felucca fork. `.fwsc` in the releases. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Site](https://mikepodolak.github.io/IDMachine/)
@@ -628,6 +628,9 @@
 - [Canoe](https://github.com/caseybryan/canoe) — GPL-3.0. Felucca fork for kids: drum grid, loops, songs with verse and chorus. No packaged release. **AI-assisted** (commit history includes Claude co-authored commits).
 - [Willware](https://github.com/hatboysam/willware) — GPL-3.0. Felucca fork for very young kids: pick a music style, three tracks play by themselves and every key of the fourth is in scale. No packaged release.
 - [Topo](https://github.com/apelley42-blip/topo) — GPL-3.0. Felucca fork adding a TOPO engine with distinct modes, ratchet glitches and shifting probabilities. No packaged release.
+- **RainFM** — GPL-3.0 firmware on SLOOP 2.8.5 with English or Portuguese screens. FM-1 and SMK-37 PRO files are not interchangeable; the README says the web installer is not yet tested on a real FM-1. `.fwsc` in the releases.
+  - [Site](https://hericdk.github.io/RainFM/)
+  - [Code](https://github.com/hericdk/RainFM)
 
 
 ## Contributing
