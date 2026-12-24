@@ -141,7 +141,6 @@ Projects that fm1-editor.com, mutant.cloud and altstrument did not list, or list
 
 ### Development, emulators and hardware
 
-- [FM-1 Squeeze](https://github.com/pfkellogg/fm1-squeeze) (formerly FM-1 Shrink) — MIT tool to fit oversized Felucca and fm1-base builds. AI-assisted.
 - [ac791n-fft](https://github.com/micrubdev/ac791n-fft) — Apache-2.0 Rust FFT spectrum analyzer library. **AI-assisted**.
 - [fm1-firmware-review](https://github.com/lucasegea/fm1-firmware-review) — MIT source-safety review service (Spanish report); not a hardware test. **AI-assisted**.
 - [Trombone Trainer](https://github.com/Phantazometha-Studios/trombone_trainer) — GPL-3.0 trombone practice firmware, not tried on hardware. **AI-assisted**.
