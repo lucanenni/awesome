@@ -100,7 +100,7 @@ Unofficial firmware can brick the unit: check licence, flash chip support and te
 
 ## Not in the Indexes
 
-Projects that fm1-editor.com, mutant.cloud and altstrument did not list, or listed under another address, when checked on 2026-12-24. Recovery ones are under [Recovery](#recovery).
+Projects that none of the directories under [Where to Find Firmware and Tools](#where-to-find-firmware-and-tools) listed (the GitHub topic aside), or listed under another address, when checked on 2026-12-25. Recovery ones are under [Recovery](#recovery).
 
 ### Grooveboxes and drum machines
 

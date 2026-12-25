@@ -68,7 +68,7 @@ Unofficial firmware can brick the unit: check licence, supported model (Elite, P
 
 ## Not in the Indexes
 
-Projects not found on altstrument, mutant.cloud (SMK-37 filter), Awesome SMK-37, The Firmware Hub or Lapin's list when last compared (December 2026). Recovery ones are under [Recovery](#recovery).
+Projects not found in any of the directories under [Where to Find Firmware and Tools](#where-to-find-firmware-and-tools) when last compared (December 2026). Recovery ones are under [Recovery](#recovery).
 
 ### Firmware
 
