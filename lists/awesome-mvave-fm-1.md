@@ -104,7 +104,6 @@ Projects that fm1-editor.com, mutant.cloud and altstrument did not list, or list
 
 ### Grooveboxes and drum machines
 
-- [WARP-8](https://github.com/davidpryan/drum-8) — GPL-3.0 drum machine, a LOOM-8 fork with Hortator drum models; simulator tests only.
 - [zp12-fm1-ucun](https://github.com/turbo399/zp12-fm1-ucun) — ZP12 2.5 build for units with UCUN flash; ZIPs only, no licence.
 - [ACID FM](https://github.com/norfolkhacker/acid-fm) — IDM / braindance fork of JIANT FM, in development ([site](https://norfolkhacker.github.io/acid-fm/)).
 
@@ -124,16 +123,11 @@ Projects that fm1-editor.com, mutant.cloud and altstrument did not list, or list
 - [fel-tracker](https://github.com/tristanosuriani/fel-tracker) — Felucca-based tracker.
 - [SlowMorph](https://github.com/r7819smith-oss/slowmorph) — Slow morphing between 2–8 samples ([site](https://r7819smith-oss.github.io/slowmorph/)).
 
-### Games and fm1-dock
-
-- [Fizzy-Fm](https://github.com/Tehennete/Fizzy-Fm) — GPL-3.0 wavetable synth, as fm1-dock module or firmware; **not yet played on a real FM-1**, no release.
-
 ### Editors and apps
 
 - [FM1 Controller](https://www.zalmanim.com/2026/09/21/fm1-controller-vst3-mvave-fm-1-editor/) — Free Windows VST3/standalone editor with all 155 DX7 parameters.
 - [mwave-fm1-linux-vst](https://github.com/speakingcolors/mwave-fm1-linux-vst) — AGPL-3.0 Linux controller plugin, early ([site](https://speakingcolors.github.io/mwave-fm1-linux-vst/)).
 - [Pocket Six](https://github.com/nokill-pedal-co/pocket-six) — Browser six-operator FM synth that loads DX7 banks ([play](https://nokill-pedal-co.github.io/pocket-six/)).
-- [BreakLab](https://github.com/turbo399/breaklab-workbench) — GPL-3.0 break slicer and sample-pack editor, no release.
 - [FeluccaSynth](https://github.com/ErichHeinemann/FeluccaSynth) — MIT Akai MPC plugin with Felucca engines, no release.
 - [FM-1 Recorder](https://github.com/toonvank/fm1-recorder) — GPL-3.0 Linux recorder for firmwares with USB audio.
 
@@ -142,7 +136,6 @@ Projects that fm1-editor.com, mutant.cloud and altstrument did not list, or list
 - [ac791n-fft](https://github.com/micrubdev/ac791n-fft) — Apache-2.0 Rust FFT spectrum analyzer library. **AI-assisted**.
 - [fm1-firmware-review](https://github.com/lucasegea/fm1-firmware-review) — MIT source-safety review service (Spanish report); not a hardware test. **AI-assisted**.
 - [FM-1 Bootloader check](https://fm-1.drewr.dev/bootloader-check/) — Note on firmwares that can trap users with a changed bootloader.
-- [SLOOP web emulator](https://sabliran.github.io/sloop-web-emu/) — SLOOP or Felucca in the browser ([source](https://github.com/sabliran/sloop-web-emu)).
 - [FM-1 for Android](https://github.com/NaustudentX18/fm1-android) — APK of the fm1-emu emulator; no source or licence.
 - [m-accelerator](https://github.com/jvitkauskas/m-accelerator) — CC0 coprocessor and microSD board design, **unbuilt and untested**.
 - [FMX](https://github.com/kronicd/mvave_fm1_m_chip) — Internal expansion board design, **unbuilt and untested**, no licence.

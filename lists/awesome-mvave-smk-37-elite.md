@@ -72,15 +72,10 @@ Projects not found on altstrument, mutant.cloud (SMK-37 filter), Awesome SMK-37,
 
 ### Firmware
 
-- [mdsmk](https://github.com/konsumer/mdsmk) — GPL-3.0 fork of Mutable Dreams built for both the FM-1 and the SMK-37.
 - [Coracle](https://github.com/slicetwo/Coracle) — GPL-3.0 fork of Skiff, built from source for the SMK-37; **AI-assisted**; listed on mutant.cloud for the FM-1 only.
-- [PERF-1 SMK](https://github.com/deamonSLINKY/PERF-1-SMK) — GPL-3.0 beta groovebox for the SMK-37 Pro ([installer](https://deamonslinky.github.io/PERF-1-SMK/)).
 - [SMK-420](https://github.com/AnEntrypoint/SMK-420) — GPL-3.0 firmware built on Melodee; no packaged release.
-- [MIDI HA](https://github.com/JeanJunior18/midiha) — Turns the SMK-37 Pro into a Home Assistant remote over Bluetooth; no release.
-- [SMK37 RHODES MK1](https://github.com/michelcury7-dev/smk37_open) — SMK37 OPEN with an electric-piano layer; packages are GitHub Actions artifacts.
 - [SMK37 Pro Custom](https://github.com/samuelsousaaraujo/smk37-pro-custom) — Experimental SMK37 OPEN mod for controlling a Yamaha MODX+; **not tested on hardware**, the author says not to install it yet.
 - [JT-80x0 Fingered Portamento](https://github.com/vincenzzograpelli-cell/fm1-fingered-portamento) — GPL-3.0 JT-80x0 variant, in development; listed on mutant.cloud for the FM-1 only.
-- [GM-37](https://github.com/Luxman69/GM37) — GPL-3.0 synth for the SMK-37 Pro, never tried on a real keyboard; no release, **AI-assisted**.
 - [Orrery](https://github.com/jaak-stjaaques/Orrery) — GPL-3.0 clockwork solar-system synth with SMK-37 builds, tested by the author on an FM-1 only; **AI-assisted**.
 
 ### Apps and tools
@@ -89,8 +84,6 @@ Projects not found on altstrument, mutant.cloud (SMK-37 filter), Awesome SMK-37,
 - [SMK Lab](https://chancethemaker.github.io/smklab/) — Hub of ChanceTheMaker's SMK-37 firmware, browser studios and simulators ([source](https://github.com/ChanceTheMaker/smklab)).
 - [SMK-37 Pro Chord Lab](https://github.com/leoportogtr86/smk37-pro-chord-lab) — Portuguese web studio for chords and progressions, run on a computer.
 - [SMK37 Companion](https://github.com/matheusvini-art/SMK37PRO) — Android app for SoundFonts, drum pads and pad lighting on the SMK-37 Pro; no release.
-- [SMK37 Grain](https://github.com/davideperico/Smk37-grain) — Italian-language granular synth in one HTML file, played from an Android phone.
-- [Biosphere37](https://sunyux.github.io/biosphere37/) — Browser visual synth controlled by the keyboard ([source](https://github.com/sunyux/biosphere37)).
 - [KeyLab](https://dsimpson-man.github.io/keylab/) — Chinese-first music-theory learning site, SMK-37 Pro support in progress ([source](https://github.com/Dsimpson-man/keylab)).
 - [Cardputer Live Arranger](https://github.com/weslyng/Cardputer_Live_Arranger) — Accompaniment workstation on an M5Stack Cardputer, controlled from an SMK-37 Pro.
 
