@@ -103,6 +103,7 @@ Unofficial and unsupported: back up your presets and read each project's flashin
 ## Preset Tools
 
 - [GP Presets Converter](https://github.com/ezra-svg-alt/GP-Presets-Converter) — MIT fork of an earlier converter that converts `.prst` presets between the GP-50 and the GP-5 and recomputes the CRC-8 checksum so Valeton Suite accepts the result; a Windows batch file is included. The README says some effect on/off states may still differ after conversion. **AI-assisted** (commit history includes Claude co-authored commits).
+- [GP-5 ↔ GP-200 Patch Converter](https://github.com/jadebeer/gp5-gp200-patch-converter) — GPL-3.0 browser tool that converts `.prst` patches between the GP-5 and GP-200 and reports what was copied, adjusted, swapped or lost. It does not connect to the pedal (load the file with Valeton's software); one converted patch in each direction was tested on real hardware. **AI-assisted** (commit history includes Claude co-authored commits). [Site](https://jadebeer.github.io/gp5-gp200-patch-converter/).
 - [Valeton GP-5 preset studio](https://github.com/dennyscottjupiter-spec/valeton-suite) — Claude Code project that builds `.prst` presets from a song or band name, to load with the Android Valeton Suite; the repository includes a CLAUDE.md and a presets index. No licence. **AI-assisted** (commit history includes Claude co-authored commits).
 
 ## Community and Reviews
