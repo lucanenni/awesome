@@ -21,6 +21,7 @@
 
 ## Editor Software
 
+- [PocketLab](https://github.com/Wrdn28/pocketlab) — MIT unofficial editor for the Pocket Master over USB MIDI or Bluetooth ([web app](https://pocketlab-two.vercel.app/); Electron desktop app for Windows, Linux and macOS): signal chain editing, NAM and IR loading, preset management with JSON backup. No release.
 - **Pocket Master Custom Firmware (CFW)** — Unofficial community firmware (CFW, marked stable) that runs on top of the official V1.3.3 and installs as a single update file; from CFW 1.0 its companion app (web, Windows and Android) also has a built-in firmware updater; its web app is a CFW variant of SonicMaster. It adds two scenes (snapshots) per preset switchable from the pedal or by MIDI CC with spillover, a STOMP mode, MIDI tap tempo, six screen themes with brightness, 10 Clone (NAM) and 10 user IR slots that survive updates, 30-character names, and, from CFW 0.9, six new delays, five new reverbs, a real chorus in FX2, a lighter DSP that no longer freezes when overloaded, and a Global EQ with all seven models; CFW 1.1 adds a new on-pedal interface (chain or name home screen with IN/OUT meters, new menu, tuner and save screens), scene editing from the pedal, four named Global EQ preset slots and a real factory reset; TONE3000 tones can be loaded straight into the Clone and IR slots. A companion web app (installable, with a phone layout) backs up and restores the whole pedal, and a NAM converter and a full user manual are published. Going back to the stock V1.3.3 is documented and was tested (user IRs and Clones must be re-uploaded; presets are kept). The author warns it is tested only on their own units, may brick other hardware revisions, and can void the warranty.
   - [Site](https://pocketmaster-cfw.guitar-training-generator.com/) — Project page with releases, install steps, and disclaimer.
   - [Manual](https://pocketmaster-cfw.guitar-training-generator.com/manual/) — User manual covering every feature.
@@ -88,6 +89,7 @@
 
 ## Community and Reviews
 
+- altstrument: [Pocket Master](https://altstrument.org/devices/sonicake-pocket-master) — Directory pages of third-party firmware and tools.
 - [Loopy Pro forum: Pocket Master as an iOS interface for guitar](https://forum.loopypro.com/discussion/comment/1381998/) — Forum post from a user running the Pocket Master as the audio interface of an iPad.
 - [Sonicake Pocket Master — The Gear Forum](https://thegearforum.com/threads/sonicake-pocket-master.9254/) — General discussion thread covering build quality, headphone output, Bluetooth MIDI (working via switchers as of firmware 1.3.3), inconsistent amp-model quality, and the consensus that stock presets are weak out of the box.
 - [Received my Sonicake Pocket Master today. VERY disappointed. — Squier-Talk](https://squier-talk.com/threads/received-my-sonicake-pocket-master-today-very-disappointed.211570/) — Critical user report describing harsh/metallic overdrive and distortion tones and excessive noise requiring a high noise-gate setting; a useful counterpoint to the more positive reviews below.

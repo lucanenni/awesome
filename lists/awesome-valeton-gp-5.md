@@ -82,6 +82,8 @@ Unofficial and unsupported: back up your presets and read each project's flashin
 
 ## Controllers and Hardware
 
+- [GP-HUB](https://rvalladares.com/gp5/gphub/) — Firmware for the ESP32-2432S028R ("Cheap Yellow Display") board that links an M-VAVE Chocolate to a GP-5 or GP-50 over Bluetooth and can pose as the pedal so that an editor app connects through it. Ready-to-flash images only (four screen rotations), no source and no licence statement; nothing is written to the pedal.
+- [GP-5 STM32 MIDI Controller](https://github.com/vardelean/GP5_STM_V1) — DIY USB host MIDI footswitch controller for the GP-5 on an STM32G0B1 microcontroller, with preset, CTL and tap tempo control and hardware and operating guides (MIT per the README). Build it from source; no release.
 - [Tonex Controller](https://github.com/Builty/TonexOneController) — Apache-2.0 ESP32-S3 controller and display for the IK Multimedia Tonex One and Tonex Pedal that also supports the GP-5: select its 20 presets from a touch screen, WiFi, wired or Bluetooth footswitches or MIDI. Listed in more detail in the [Awesome M-VAVE Chocolate](awesome-mvave-chocolate.md) list.
 - [Chocotone](https://solispensa.github.io/Chocotone/) — MIT ESP32 and ESP32-S3 BLE and USB MIDI controller configured from a web editor, aimed at the Sonicake Pocket Master and the GP-5 ([source](https://github.com/solispensa/Chocotone)). The README calls the current release a beta.
 - [GP-5 WIDI bridge](https://github.com/ktemelkov/valeton_gp5_widi_bridge) — MIT Arduino firmware for an ESP32-S3 that powers the GP-5 over USB-OTG and turns a BLE footswitch such as the M-VAVE Chocolate into the Control Change preset messages the pedal needs; it needs soldering to the USB-OTG pads.
@@ -105,6 +107,8 @@ Unofficial and unsupported: back up your presets and read each project's flashin
 
 ## Community and Reviews
 
+- altstrument: [GP-5](https://altstrument.org/devices/valeton-gp-5) — Directory pages of third-party firmware and tools.
+- [Guides for the GP-5/50 and Chocolate (rvalladares)](https://rvalladares.com/gp5/) — Step-by-step guides to connect the original Chocolate and the Chocolate Plus to the GP-5 or GP-50 over Bluetooth, USB or MIDI.
 - [Guitar World: Valeton GP-5 review](https://www.guitarworld.com/gear/effects-pedals/valeton-gp-5-review) — Review calling it a bargain, with notes on Bluetooth connection and a Windows 11 driver issue.
 - [Sound On Sound: Valeton GP-5 review](https://www.soundonsound.com/reviews/valeton-gp-5) — Review of the pedal's sound and value.
 - [Bonedo: Kleiner Alleskönner: Valeton GP-5](https://www.bonedo.de/?p=2543723) — German review that explains editing over Bluetooth through the Valeton Suite app.

@@ -87,6 +87,7 @@
 
 ## Community and Guides
 
+- [Guides for the GP-5/50 and Chocolate (rvalladares)](https://rvalladares.com/gp5/) — Step-by-step guides to connect the original Chocolate and the Chocolate Plus to the GP-5 or GP-50 over Bluetooth, USB or MIDI.
 - [Step-by-step tutorial: Chocolate as a cheap MIDI Bluetooth footswitch for Fractal (Fractal Audio Forum)](https://forum.fractalaudio.com/threads/step-by-step-tutorial-cheap-40-midi-bluetooth-trs-footswitch-for-fractal-m-vave-chocolate.186861/) — Walkthrough of using the Chocolate with a Fractal unit.
 - [MIDI "Chocolate" controller with the MOD Dwarf (MOD Audio Forum)](https://forum.mod.audio/t/midi-chocolate-controller-with-the-mod-dwarf-an-introduction/7003) — Introduction to controlling a MOD Dwarf with the Chocolate.
 - [M-Vave/Cuvave Chocolate and Chocolate Plus for MIDI control (V-Guitar Forums)](https://www.vguitarforums.com/smf/index.php?topic=38822.0) — Discussion of both models for MIDI control.

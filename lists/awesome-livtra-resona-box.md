@@ -66,6 +66,7 @@
 
 ## Community and Reviews
 
+- altstrument: [RESONA BOX](https://altstrument.org/devices/livtra-resona-box) — Directory pages of third-party firmware and tools.
 - [LIVTRA RESONA BOX (VGuitar Forums)](https://www.vguitarforums.com/smf/index.php?topic=40277.0) — Community thread on the Resona Box.
 
 ## Videos

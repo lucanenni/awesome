@@ -38,6 +38,7 @@
 
 ## Community and Reviews
 
+- altstrument: [AdrenaLinn III](https://altstrument.org/devices/roger-linn-design-adrenalinn-iii) — Directory pages of third-party firmware and tools.
 - [MusicRadar: Roger Linn AdrenaLinn III review](https://www.musicradar.com/reviews/guitars/roger-linn-adrenalinn-iii-199983) — Positive review praising ease of use, sound quality, and the synced drumbeats; calls it something that "might unleash your creativity."
 - [Sound on Sound review](https://www.soundonsound.com/reviews/roger-linn-adrenalinn-iii-axon-pu100-emerson-williams-bluestone-pro) — In-depth review noting improved amp models, four new modulation effects (Auto Pan, Wah Pedal, Fixed Filter, Sci-Fi), and MIDI-triggerable drums; concludes "there's nothing like the AdrenaLinn in the hardware market" for rhythmic effects, though it's not the obvious choice for standard rock guitar tones.
 - [Harmony Central expert review](https://www.harmonycentral.com/expert-reviews/roger-linn-design-adrenalinn-iii) — Expert review of the unit's features and performance.

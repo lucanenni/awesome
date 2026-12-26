@@ -131,6 +131,7 @@
 
 ## Community and Documentation
 
+- altstrument: [MX5](https://altstrument.org/devices/headrush-mx5), [Gigboard](https://altstrument.org/devices/headrush-gigboard), [Pedalboard](https://altstrument.org/devices/headrush-pedalboard), [Core](https://altstrument.org/devices/headrush-core), [Prime](https://altstrument.org/devices/headrush-prime), [Flex Prime](https://altstrument.org/devices/headrush-flex-prime) — Directory pages of third-party firmware and tools.
 - [Unofficial HeadRush Guide](https://headrushforum.com/uploads/short-url/wRN5oo1DDF5P5Z7Ss9TKsxfH3Za.pdf) — Community guide with advice on routing, connections, amplifiers, and live setups.
 - [GIGBOARDHINTS](https://boguz.github.io/gigboardhints/) — Fan-made page ([source](https://github.com/boguz/gigboardhints), 2023) about the real gear behind the "gear" inside the HeadRush units; the author says it is unaffiliated and still incomplete.
 - [HeadRush ManualsLib](https://www.manualslib.com/brand/headrush/) — Archive of HeadRush manuals and guides, useful for older models.

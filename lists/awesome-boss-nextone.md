@@ -43,6 +43,7 @@
 
 ## Community and Reviews
 
+- altstrument: [Nextone](https://altstrument.org/devices/boss-nextone) — Directory pages of third-party firmware and tools.
 - [Boss Nextone Special review — Guitar World](https://guitarworld.com/reviews/boss-nextone-special-review) — Review of the two-channel 80-watt Special, which the reviewer says sounds, operates and weighs like a traditional tube combo.
 - [Boss Nextone Special Test — Bonedo (German)](https://www.bonedo.de/artikel/boss-nextone-special-test) — Test rated 4/5, praising the sound flexibility, the editor and the power attenuator, and noting the single input on the front panel.
 - [Boss Nextone Stage — Sound On Sound](https://www.soundonsound.com/reviews/boss-nextone-stage) — Review of the Stage.

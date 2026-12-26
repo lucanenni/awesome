@@ -65,6 +65,7 @@
 
 ## Community and Reviews
 
+- altstrument: [GP-150](https://altstrument.org/devices/valeton-gp-150) — Directory pages of third-party firmware and tools.
 - [Premier Guitar: Valeton GP-150 & GP-180 announcement](https://www.premierguitar.com/news/valeton-gp-150-gp-180) — News on the release of the two multi-effects processors.
 - [Premier Guitar: GP-150 & GP-180 demo](https://www.premierguitar.com/videos/pg-plays/valeton-gp-150-gp-180) — Video by Tom Butwin on what the two units share and where they differ.
 - [Andertons: GP-150 vs. GP-180](https://blog.andertons.co.uk/learn/valeton-gp-150-vs-gp-180) — Where the two fit in Valeton's lineup and which suits you better.

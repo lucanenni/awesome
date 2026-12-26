@@ -31,6 +31,7 @@
 
 ## Community and Reviews
 
+- altstrument: [BandBox](https://altstrument.org/devices/jbl-bandbox) — Directory pages of third-party firmware and tools.
 - [Sound On Sound: JBL BandBox Trio](https://www.soundonsound.com/reviews/jbl-bandbox-trio) — Review noting, among other things, that there is no footswitch jack, so loops are controlled from the panel.
 - [Guitar World: BandBox Trio review](https://www.guitarworld.com/gear/combo-amps/jbl-bandbox-trio-review) — Hands-on review of the Trio.
 - [Guitar World: BandBox Solo review](https://www.guitarworld.com/gear/combo-amps/jbl-bandbox-solo-review) — Hands-on review of the Solo, including how the pitch shifter affects Bluetooth audio only.

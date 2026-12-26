@@ -36,6 +36,7 @@
 
 ## Community and Reviews
 
+- altstrument: [Cube Baby](https://altstrument.org/devices/m-vave-cube-baby) — Directory pages of third-party firmware and tools, mostly for the guitar model.
 - [Cuvave/M-Vave Cube Baby AC (Acoustic) para Violão – Review Completo](https://www.youtube.com/watch?v=ASpURJcq_9M) — Full Portuguese-language review by Julio Caliman (158K views) testing whether the pedal is worth it for acoustic guitar.
 - [Cuvave/M-Vave Cube Baby AC: Teste de IR's Nylon e Aço!](https://www.youtube.com/watch?v=I5qLkAcvJkI) — Follow-up video by Julio Caliman testing several impulse responses on both nylon- and steel-string acoustic guitar.
 - [CUVAVE CUBE BABY ACUSTICO – SEGREDOS REVELADOS!](https://www.youtube.com/watch?v=sw_TBoZ-Kqc) — In-depth Portuguese-language walkthrough by Nando Moraes (392K views) covering setup and tips to improve acoustic guitar tone.
