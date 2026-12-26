@@ -44,6 +44,7 @@
 - [VFX Firmware Effects Extractor](https://ricardojlrufino.github.io/vfx-firmware-effects-extractor/) — GPL-3.0 browser tool that extracts the factory effects and cabinets from GP-150 and GP-180 firmware as `.vfx` files ([source](https://github.com/ricardojlrufino/vfx-firmware-effects-extractor)).
 - [ToneFX VFX Effects SDK](https://github.com/ricardojlrufino/tonefx-vfx-effects-sdk) — MIT kit to write effects in C and build them for the GP-150, GP-180 and other pedals, with publishing on [ToneFX Hub](https://tonefx-hub.com/). Alpha; loading effects needs unofficial firmware, which can brick the pedal and voids the warranty.
 - [GP200 Studio: GP-150 and GP-180 page](https://gp200studio.com/guide/gp-150-gp-180) — Browser patch editor (Chrome or Edge) from the GP-200 project: open and edit `.prst` files, read and back up the 200 patches; live edits and writing are experimental and can lose a patch. Its authors say it has not been tried on a real GP-150 or GP-180 ([source](https://github.com/kabir0st/gp200-studio)).
+- [PedalChat](https://github.com/francescorizzo-cyber/patchpilot) — Closed-source chat-based AI editor for Android, Windows, macOS and Linux whose release notes add GP-150 and GP-180 support as new and beta. The pedals its README says were tested on real hardware are Zoom models; after a 7-day trial the full version costs €4.99. **AI-assisted** (Claude co-authored commits). [Site](https://francescorizzo-cyber.github.io/patchpilot/).
 
 ## NAM and TONE3000
 
