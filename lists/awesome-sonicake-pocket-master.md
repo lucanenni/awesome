@@ -78,6 +78,7 @@
 - [PocketHead](https://sampledhead-dot.github.io/pockethead/) — Spanish web app that creates presets from a text description, using Google Gemini with your own API key, and exports `.prst` files to load with Sonicake Manager or SONICLINK (firmware 1.3.x). **AI-assisted** (commit history includes Claude co-authored commits).
 - [Pocket Master Desktop](https://pedroacrz.github.io/pocket-master-download/) — Unofficial Portuguese-language editor for Windows, macOS and Linux (USB or Bluetooth): signal chain, AI tone creation, tuner, looper, preset backup. Installers only, no source code; unsigned, so run at your own risk.
 - [FX-Kit](https://github.com/somotechsrl/FX-Kit) — GPL-3.0 offline guitar kit for Linux and Windows 11 (Italian) with synchronized drums, which selects and edits Pocket Master patches over USB MIDI and can be driven by an M-VAVE Chocolate. **AI-assisted** (commit history includes Claude co-authored commits).
+- [RiffRelay](https://github.com/Warhead500metalmonster/RiffRelay) — Unofficial Windows app (Turkish interface) that plays the Pocket Master's USB audio through your headphones with low latency, so Discord can share it, with tuner, metronome, slow-down and A-B loop for play-along, and WAV recording; it does not edit presets. No licence declared. **AI-assisted** (Claude co-authored commits).
 
 ## NAM and TONE3000
 
