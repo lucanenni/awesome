@@ -79,6 +79,7 @@ Unofficial and unsupported: back up your presets and read each project's flashin
   - [Site](https://asmodeliy.github.io/pedalcue/) — Project page and browser demo with a simulated pedal.
   - [Code](https://github.com/asmodeliy/pedalcue) — Source and [releases](https://github.com/asmodeliy/pedalcue/releases) (APK).
 - [GP-5 / GP-50 Editor (rvalladares)](https://rvalladares.com/gp5/gpeditor/) — Unofficial web editor over Web Bluetooth, the base for other editors such as GP Editor Offline.
+- [MIDI SysEx WebDebug](https://ricardojlrufino.github.io/midi-sysex-webdebug/valeton.html) — Browser page (Web MIDI, Portuguese) that captures, groups and labels SysEx messages to document a pedal's protocol, with a Valeton variant that acknowledges each object the pedal sends; for protocol work, not for editing tones. No licence declared. **AI-assisted** (commit history includes Claude co-authored commits). [Source](https://github.com/ricardojlrufino/midi-sysex-webdebug).
 
 ## Controllers and Hardware
 
