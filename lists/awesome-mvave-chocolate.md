@@ -98,7 +98,7 @@
 - [Chocolate Live Looper](https://github.com/C0nstvntinZ/Chocolate-Live-Looper) — Ableton Live control surface for the Chocolate Plus (Russian docs): two pedal groups for clip launching and the Looper, with a CubeSuite profile and a test set. The author says importing the profile and playback in Live still need checking on hardware. Free for musicians; selling the script or presets needs permission.
 - [nano-ipad-controller](https://github.com/jjlbpaiva/nano-ipad-controller) — MIT Portuguese-language web app for iPad that turns the Chocolate into a Bluetooth footswitch for the Neural DSP Nano Cortex. **AI-assisted** (commit history includes Claude co-authored commits).
 - [Frost](https://github.com/freelender/frost-gp5) — MIT preview custom firmware for the Valeton GP-5 whose release notes say a Chocolate Plus switched on near the pedal connects over Bluetooth by itself, with no cable or pairing; while it is connected, no other app can use Bluetooth MIDI. See the Valeton GP-5 list. **AI-assisted** (commit history includes Claude co-authored commits).
-- [FX-Kit](https://github.com/somotechsrl/FX-Kit) — GPL-3.0 offline guitar kit for Linux and Windows 11 (Italian) that uses a USB Chocolate as controller and can write and restore its profile (not the Chocolate Plus or Bluetooth). **AI-assisted** (commit history includes Claude co-authored commits).
+- [FX-Kit](https://github.com/somotechsrl/FX-Kit) — GPL-3.0 offline guitar kit (Italian) for Linux, Windows 11, Intel Macs and Raspberry Pi that uses a USB Chocolate as controller and can write and restore its profile (not the Chocolate Plus or Bluetooth). **AI-assisted** (commit history includes Claude co-authored commits).
 
 ## Notes
 
