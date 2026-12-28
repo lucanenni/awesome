@@ -71,6 +71,7 @@ Unofficial and unsupported: back up your presets and read each project's flashin
   - [Site](https://assistente-de-timbres-valeton-gp-5.vercel.app) — Hosted app.
   - [Code](https://github.com/TaveiraDev/Assistente-de-Timbres---Valeton-GP5-e-Pocket-Master) — Source repository.
 - [gp5-editor-IA](https://github.com/tomy1976/gp5-editor-IA) — Single-page web editor for the GP-5 with AI help, as one HTML file with no README or licence.
+- [GP-STUDIO](https://github.com/HnoSistems/GP-STUDIO) — Spanish-language Web MIDI prototype for the GP-5 (Chrome or Edge on a computer, served locally): reads the 100 preset names and the active preset, selects presets (Program Change, or the app's SysEx with a confirmation box because the README ties it to the pedal freezing), switches blocks on and off live, and has a SysEx builder and monitor. It does not back up or write presets. No licence, no release.
 - [GP-5 Companion PWA](https://github.com/PPaolo95/gp5-preset-simulator) — Italian-language offline mobile app that simulates a GP-5-style rig for preparing presets and playing live (a three-button Verse/Chorus/Solo mode, a tuner and SnapTone/NAM slots). The README does not say it talks to the pedal. No licence.
 - [PedalChat](https://github.com/francescorizzo-cyber/patchpilot) — Chat-based AI editor for Zoom, Boss, Valeton and NUX pedals on Android, Windows, macOS and Linux. The README lists the GP-5 as coming, read-only for now; the pedals it says were tested on real hardware are Zoom models. Licence not detected. [Site](https://francescorizzo-cyber.github.io/patchpilot/).
 - [Control Touch updater](https://github.com/giaikkigt/control-touch-atualizador) — Portuguese-language site with a browser (Web Serial) updater for Control Touch ESP32 touch screens made for the Nano Cortex and the GP-5; firmware files and manuals are in the repository. **AI-assisted** (commit history includes Claude co-authored commits). [Site](https://controltouchbr.com.br).
@@ -94,6 +95,7 @@ Unofficial and unsupported: back up your presets and read each project's flashin
   - [ESP32 variant](https://github.com/ktemelkov/valeton-gp5-link-ESP32) — MIT ESP32-C3 version ([site](https://ktemelkov.github.io/valeton-gp5-link-ESP32/)).
   - [In-guitar switch](https://github.com/ktemelkov/valeton_gp5_in_guitar_switch) — MIT earlier ESP32-C3 version.
 - [Esp32S3-GP5](https://github.com/layerswing/Esp32S3-GP5) — GPL-3.0 Arduino sketch that sends SysEx from an ESP32-S3 to the GP-5. Minimal README.
+- [ValetonGP5_RaspberryHub](https://github.com/cfgarcia1903/ValetonGP5_RaspberryHub) — Python scripts (mido) that make a Raspberry Pi a bridge between an M-VAVE Chocolate Plus and the GP-5, reading the preset names over SysEx. One-line README with no setup notes; no licence, no release, not shown tested on hardware.
 
 ## NAM and TONE3000
 
