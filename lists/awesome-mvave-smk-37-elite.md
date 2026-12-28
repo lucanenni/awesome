@@ -59,6 +59,7 @@ Unofficial firmware can brick the unit: check licence, supported model (Elite, P
 
 ## Documentation and Reverse Engineering
 
+- [FM-1 Firmware Developers' Wiki](https://fm1-dev.github.io/wiki/) — Community-written reference for custom firmware authors on the FM-1 and SMK-37: hardware, boot chain, package format, installing, recovery and programming, with each fact tagged by its source. Text CC BY-SA 4.0 ([source](https://github.com/fm1-dev/wiki)). **AI-assisted** (commit history includes Claude co-authored commits).
 - [smk-37-pro-docs](https://github.com/jonathaslacerda/smk-37-pro-docs) — Community technical documentation covering firmware (`.fwsc` format, JieLi SoC extraction), hardware (DAC, battery charger, SoC datasheets), and SysEx implementation; explicitly notes the SMK-37 Elite, MKE-P37, and Donner Starrykey 37 Play as variants sharing the same platform with differing firmware binaries.
 - [SMK-37 Pro notes (Gist)](https://gist.github.com/probonopd/18b3ed65a69d0229eb630c47d7e316dc) — Independent technical notes on the device.
 - [JieLi new firmware format](https://kagaimiq.github.io/jielie/datafmt/newfw.html) — Background documentation on the JieLi `.fwsc` firmware format referenced by the SMK-37 reverse-engineering docs.
