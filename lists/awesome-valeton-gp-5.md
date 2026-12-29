@@ -40,7 +40,7 @@ Unofficial and unsupported: back up your presets and read each project's flashin
 - [Dreamcatcher](https://github.com/OpenGP5/Dreamcatcher) — MIT ambient OpenGP5 firmware: a micro-looper, a glitch delay that smears into reverb, granular effects and a reverb.
 - [OpenGP5 firmware template](https://github.com/OpenGP5/firmware-template) — MIT-0 starting point for your own firmware, which builds, tests and releases itself on GitHub.
 - [OpenGP5 Emulator](https://github.com/jopdorp/OpenGP5-Emulator) — MIT desktop simulator that runs OpenGP5 effects on your computer (live window on Linux with JACK) and exercises parts of the stock GP-5 and GP-50 firmware. No release.
-- **Frost** — MIT preview firmware built on OpenGP5: a nine-slot signal chain with 115 effect and amp blocks, converted NAM A2 captures (it does not run native NAM), 42 custom cabinet IR positions, 60 editable presets, songs and setlists, USB MIDI, USB audio, Bluetooth MIDI and (new and experimental) Bluetooth audio, plus browser tools for live editing, backups and firmware installation. The release notes add that a Chocolate Plus connects to the pedal over Bluetooth by itself. The README warns that heavy chains can exceed the DSP budget. **AI-assisted** (commit history includes Claude co-authored commits).
+- **Frost** — MIT preview firmware built on OpenGP5: a nine-slot signal chain with 115 effect and amp blocks, native NAM A2 Lite captures (up to 55; none included), 42 custom cabinet IR positions, 60 editable presets, songs and setlists, USB MIDI, USB audio, Bluetooth MIDI and (new and experimental) Bluetooth audio, plus browser tools for live editing, backups and firmware installation. The release notes add that a Chocolate Plus connects to the pedal over Bluetooth by itself. The README warns that heavy chains can exceed the DSP budget. **AI-assisted** (commit history includes Claude co-authored commits).
   - [Site](https://freelender.github.io/frost-gp5/) — Frost Studio, the browser editor and firmware installer.
   - [Code](https://github.com/freelender/frost-gp5) — Source repository, guides and releases.
 - [Frost RU](https://github.com/lmarkdemon-cmyk/Frost-RU-GP5) — Russian-language build of Frost (based on an earlier Frost and OpenGP5): Russian interface, 87 effects, up to nine blocks, clip indicators and an Android remote app over Bluetooth MIDI (APK in the releases). No licence file.
@@ -104,7 +104,7 @@ Unofficial and unsupported: back up your presets and read each project's flashin
 
 - [Use TONE3000 NAM Captures on Valeton GP Pedals](https://www.tone3000.com/blog/tone3000-valeton-nam-guide) — TONE3000 guide to converting and loading NAM captures on Valeton GP pedals via SnapTone and the companion software.
 - [NAM A2 to A1 converter](https://github.com/drewmerc302/nam-a2a1-converter) — Desktop app (Windows, macOS, Linux; optional NVIDIA acceleration) that distills NAM A2 captures into A1 files for devices that accept only A1, including the GP-5, GP-50 and GP-150. No licence file.
-- [NAM Loader](https://github.com/OpenGP5/NAM-Loader) and [Frost](https://github.com/freelender/frost-gp5) — Custom firmwares above that load A2 captures (natively in NAM Loader, as converted models in Frost) instead of Valeton's SnapTone format.
+- [NAM Loader](https://github.com/OpenGP5/NAM-Loader) and [Frost](https://github.com/freelender/frost-gp5) — Custom firmwares above that load A2 captures (Frost plays their A2 Lite part) instead of Valeton's SnapTone format.
 
 ## Preset Tools
 
