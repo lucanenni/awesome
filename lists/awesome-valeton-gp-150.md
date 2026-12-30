@@ -66,7 +66,7 @@
 
 ## Reverse Engineering
 
-- [gp150-htfw](https://github.com/egorcipa8-debug/gp150-htfw) — MIT-licensed notes and tools on the Valeton HTFW firmware container (CRC-16/MODBUS region checksums, LZO1X payload packing), reverse-engineered from GP-150 images.
+- [gp150-htfw](https://github.com/weertyixa/gp150-htfw) — MIT toolkit on the Valeton HTFW firmware container, reverse-engineered from GP-150 images: findings, tools to unpack, compare and repack images, a GP-150 Studio firmware editor and an emulator that runs a firmware image you supply (Windows quick start; no vendor firmware included). The findings report one rebuilt image with replaced graphics accepted by Valeton's updater and working on a GP-150; that does not cover other patches, and **flashing modified firmware can brick the pedal**. **AI-assisted** (commit history includes Claude co-authored commits).
 - [Valeton-GP180-Rev-Eng](https://github.com/majabojarska/Valeton-GP180-Rev-Eng) — GPL-3.0 notes, resources, and artifacts on reverse engineering the GP-180, which shares the platform family; useful background for the SysEx protocol.
 
 ## Community and Reviews
