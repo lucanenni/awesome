@@ -29,6 +29,7 @@ The firmware (including the 2.0 upgrade) came bundled with **J-Edit**, Johnson's
 
 ## Community and Reviews
 
+- [altstrument: J-Station](https://altstrument.org/devices/johnson-j-station) — Directory page of third-party tools for the unit.
 - [Remembering the Johnson J-Station](https://mrguitar.net/remembering-the-johnson-j-station/) — Owner's retrospective with sound clips and a long comment thread on J-Edit and updates.
 - [Sound on Sound review](https://www.soundonsound.com/reviews/johnson-j-station) — Contemporary review.
 - [Audiofanzine user reviews](https://en.audiofanzine.com/portable-guitar-amp-simulator/johnson-amplification/J-Station/user_reviews/) — Owner ratings and comments.
